@@ -6,7 +6,7 @@
   "category": "Open Archival Index",
   "operator": "The Archive of American Radio (AAR)",
   "foundedYear": 2024,
-  "auditedAt": "2026-11-01",
+  "auditedAt": "2026-12-21",
   "pricing": {
     "model": "free",
     "monthlyUsd": 0,
@@ -17,7 +17,7 @@
   },
   "catalog": {
     "broadcastCount": 233000,
-    "seriesCount": 3054,
+    "seriesCount": 3468,
     "distinctRecordings": 142800,
     "dateSpan": "1926–1982",
     "onlineStreamablePct": 100
@@ -25,7 +25,7 @@
   "metrics": {
     "playableBroadcasts": 233000,
     "catalogBroadcasts": 233000,
-    "seriesCount": 3054,
+    "seriesCount": 3468,
     "vttSubtitleCount": 231400,
     "specCount": 14,
     "totalSpecs": 14,
@@ -71,10 +71,12 @@
   "specNotes": {
     "uuid_index": "Canonical UUID & short RID per broadcast/recording (/listen?id={id}, radioindex.org-ids) for universal stream & subtitle resolution.",
     "sha256_dedup": "Cryptographic SHA-256 stream digests across all mirrors; preserves separate East/West Coast network broadcasts.",
-    "vtt_subtitles": "231,400+ full-length faster-whisper VAD WebVTT (.vtt) subtitle files synced in-player and downloadable.",
+    "vtt_subtitles": "231,400+ full-length faster-whisper VAD WebVTT (.vtt) subtitle files synced in-player (Karaoke, Highlight, Reading, Script, and Cinema styles with clickable word-level seek) and downloadable.",
     "newspaper_scans": "Direct citations to scanned newspaper radio logs (Chronicling America, Fulton History, JJonz, Variety, Broadcasting).",
     "studio_scripts": "Original studio continuity and production scripts linked via radioindex.org-scripts.",
-    "schema_jsonld": "Full Schema.org RadioEpisode & RadioSeries JSON-LD + OpenGraph on every broadcast route."
+    "schema_jsonld": "Full Schema.org RadioEpisode & RadioSeries JSON-LD + OpenGraph on every broadcast route.",
+    "podcast_rss": "Dedicated per-series podcast RSS 2.0 feeds (/rss?series={uuid}) across 3,468 shows.",
+    "open_json_api": "Public JSON endpoints (/data/*, /rows/*), OpenAPI & MCP descriptors (/rows/openapi-descriptor, /rows/mcp-descriptor), /llms.txt, /AGENTS.md, and /.well-known/api-catalog with zero AI crawler blocks."
   },
   "capabilities": {
     "primary_source_verification": {
@@ -92,7 +94,7 @@
     "vtt_transcripts": {
       "level": "verified",
       "score": 99,
-      "summary": "100% full-length audio WebVTT (.vtt) transcripts generated with faster-whisper + VAD filtering and synchronized in the Now Playing drawer.",
+      "summary": "100% full-length audio WebVTT (.vtt) transcripts generated with faster-whisper + VAD filtering, synced word-by-word across 5 player reading styles, clickable to seek, and full-text searchable.",
       "evidenceQuote": "\"Always pass the entire full-length .vtt transcript from start to finish... synchronized word/phrase cues served via radioindex.org-subtitles.\""
     },
     "master_provenance": {
@@ -110,7 +112,7 @@
     "open_api_export": {
       "level": "verified",
       "score": 98,
-      "summary": "Deterministic query-string routes (/search?series=, /listen?id=, /rss?series=), HTML fragments (/api/fragments), and open Git-backed data repos.",
+      "summary": "Canonical query-string routes (/listen?series={uuid}, /listen?id={uuid}, /rss?series={uuid}), public JSON representations (/rows/*), OpenAPI/MCP descriptors, /llms.txt, /AGENTS.md, and open Git-backed data repos.",
       "evidenceQuote": "\"Public URLs are a top-level route plus a query string only (/search?series=, /listen?id=, /rss?series=); data lives in open git repos.\""
     },
     "ad_free_playback": {

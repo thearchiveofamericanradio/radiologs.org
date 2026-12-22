@@ -79,7 +79,7 @@
     "primary_source_verification": {
       "level": "partial",
       "score": 48,
-      "summary": "Lists known air dates for 7,821 of 10,741 broadcasts (72.8%) and flags unknown dates, but links zero primary newspaper log scans and carries show-level network/span errors (e.g., Lux Radio Theatre labeled NBC Red; Barrie Craig marked Unknown).",
+      "summary": "Lists known air dates for 7,821 of 10,741 broadcasts (72.8%) and flags 2,920 undated (27.2%), but links zero primary newspaper log scans and carries show-level network/span errors (The Lux Radio Theatre labeled NBC Red despite its 1936–1954 CBS run; Philo Vance labeled NBC 1945; Barrie Craig labeled Unknown/Unknown).",
       "evidenceQuote": "\"Where the original date is not known we give our best estimate, and say that it is one. Air dates known: 7,821 of 10,741.\""
     },
     "cast_credit_accuracy": {
@@ -109,7 +109,7 @@
     "open_api_export": {
       "level": "partial",
       "score": 30,
-      "summary": "Emits Schema.org RadioEpisode, RadioSeries, and Person JSON-LD on HTML pages, but has zero podcast RSS feeds, zero MP3 downloads, zero public JSON API, 404 on /llms.txt and MCP, and blocks AI crawlers in robots.txt.",
+      "summary": "Emits Schema.org RadioEpisode, RadioSeries, and Person JSON-LD on HTML pages, but has zero podcast RSS feeds, zero MP3 downloads, zero public JSON API, 404 on /llms.txt and MCP, and blocks /api/, /search, and 30+ AI crawlers in robots.txt.",
       "evidenceQuote": "\"robots.txt: Content-Signal: search=yes,ai-train=no,use=reference; Disallow: /api/; Disallow: / for GPTBot, ClaudeBot, anthropic-ai, Google-Extended, CCBot.\""
     },
     "ad_free_playback": {
@@ -139,17 +139,17 @@
     {
       "severity": "warning",
       "title": "Narrow 31-Show Catalog (26% Short Paul Harvey Clips) & Missing Classics",
-      "detail": "Only 31 shows total — and 2,839 of the 10,741 episodes (26.4%) are ~4-minute Paul Harvey segments at 32 kbps mono. Includes just 1 Sci-Fi show (2000 Plus, 18 episodes) and 1 Western (Gunsmoke), with zero Dimension X, X Minus One, Escape, The Shadow, Lights Out, Inner Sanctum, Jack Benny, or CBS Radio Mystery Theater."
+      "detail": "Only 31 shows total (including 1-episode A. L. Alexander Board of Meditation, 5-episode Abe Burrows, and 6-episode Abbott & Costello Children's Show) — and 2,839 of the 10,741 episodes (26.4%) are ~4-minute Paul Harvey segments at 32 kbps mono. Includes just 1 Sci-Fi show (2000 Plus, 18 eps / 8 hrs) and 1 Western (Gunsmoke), with 0 episodes of Dimension X, X Minus One, Escape, The Shadow, Lights Out, Inner Sanctum, Jack Benny, Fibber McGee & Molly, Philip Marlowe, Have Gun Will Travel, or CBS Radio Mystery Theater."
     },
     {
       "severity": "warning",
       "title": "No Podcast RSS, No Downloads, No Public API, and AI Crawlers Blocked",
-      "detail": "Provides no per-series podcast RSS feeds, no MP3 download links, no per-episode canonical UUIDs or Internet Archive items, 404 on /llms.txt and MCP endpoints, and explicitly disallows /api/ and major AI crawlers (GPTBot, ClaudeBot, anthropic-ai, Google-Extended, CCBot) in robots.txt."
+      "detail": "Provides no per-series podcast RSS feeds, no MP3 download links, no per-episode canonical UUIDs or Internet Archive items, 404 on /llms.txt and MCP endpoints, and explicitly disallows /api/, /search, and 30+ AI crawlers (GPTBot, ClaudeBot, anthropic-ai, Google-Extended, CCBot, Applebot-Extended, Bytespider, MistralAI-Training, meta-externalagent) in robots.txt."
     },
     {
       "severity": "note",
       "title": "Zero Linked Newspaper Scans or Studio Scripts (27% Undated + Network Errors)",
-      "detail": "2,920 of 10,741 broadcasts lack known air dates; no primary newspaper clippings or studio scripts are cited; show tables include historical inaccuracies such as labeling The Lux Radio Theatre 'NBC Red' and Barrie Craig 'Unknown', and /contact still notes the archive email address is not yet set up."
+      "detail": "2,920 of 10,741 broadcasts (27.2%) lack known air dates; no primary newspaper clippings or studio scripts are cited; /stats show tables include historical inaccuracies such as labeling The Lux Radio Theatre 'NBC Red', Philo Vance 'NBC 1945', and Barrie Craig 'Unknown / Unknown'; and /contact still notes the archive email address is not yet set up."
     }
   ],
   "links": {

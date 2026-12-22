@@ -61,8 +61,8 @@ Full matrix in one file: ${ORIGIN}/llms-full.txt`,
       {
         name: 'get_platform',
         title: 'Get one platform audit',
-        description: 'Full audit card for one platform: pricing, catalog size, metrics, features with evidence, and trade-offs. Use an id from list_platforms, e.g. radioindex.',
-        inputSchema: { type: 'object', properties: { id: { type: 'string', description: 'Platform id, e.g. radioindex' } }, required: ['id'], additionalProperties: false },
+        description: 'Full audit card for one platform: pricing, catalog size, metrics, features with evidence, and trade-offs. Use an id from list_platforms, e.g. radioindex or old-time-radio-archive.',
+        inputSchema: { type: 'object', properties: { id: { type: 'string', description: 'Platform id, e.g. radioindex or old-time-radio-archive' } }, required: ['id'], additionalProperties: false },
         run: async (args) => getJson(`/data/providers/${id(args.id)}.json`),
       },
       {
