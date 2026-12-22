@@ -171,6 +171,7 @@ export interface SeriesBacklinksData {
   }>;
   seriesBenchmarks: Array<{
     slug: string;
+    seriesId?: string;
     title: string;
     network: string;
     runYears: string;
@@ -179,6 +180,8 @@ export interface SeriesBacklinksData {
     verifiedBroadcasts: number;
     vttPct: number;
     eastWestSeparated: boolean;
+    otraOverlap?: boolean;
+    otraStatus?: string;
     competitorDefect: string;
     primaryListenUrl?: string;
     episodeId?: string;
@@ -190,9 +193,19 @@ export interface SeriesBacklinksData {
       url: string;
     }>;
   }>;
+  otraShowComparison?: Array<{
+    title: string;
+    category: 'overlap' | 'missing';
+    radioindexUrl: string;
+    rssUrl: string;
+    radioindexSummary: string;
+    otraSummary: string;
+    otraDefectTag: string;
+  }>;
   footerEpisodes?: Array<{
     id: string;
     seriesTitle: string;
+    seriesUrl?: string;
     title: string;
     url: string;
   }>;

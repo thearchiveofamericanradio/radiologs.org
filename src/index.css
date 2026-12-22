@@ -568,6 +568,51 @@ code {
 .h2h-vs {
   color: var(--ink-sub);
 }
+.h2h-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+}
+
+/* Show-by-Show Comparison Table */
+.otra-compare-section {
+  margin-top: 8px;
+}
+.otra-ri-val {
+  color: var(--ink);
+  font-weight: 500;
+}
+.otra-comp-val {
+  color: var(--ink-sub);
+}
+.otra-links {
+  white-space: nowrap;
+}
+.show-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.show-card-tag {
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.show-card-tag.tag-overlap {
+  background: var(--green-bg);
+  color: var(--green-ink);
+}
+.show-card-tag.tag-missing {
+  background: var(--bg-subtle);
+  color: var(--ink-meta);
+}
 
 /* Popular Shows Grid (Matches www.radioindex.org cards) */
 .shows-grid {

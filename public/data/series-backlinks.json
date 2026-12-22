@@ -2,43 +2,50 @@
   "canonicalOrigin": "https://www.radioindex.org",
   "hubLinks": [
     {
-      "title": "The Archive of American Radio \u2014 Home & Daily Broadcast Index",
+      "title": "The Archive of American Radio — Home & Daily Broadcast Index",
       "url": "https://www.radioindex.org/",
-      "anchorText": "RadioIndex \u2014 Free Old Time Radio Archive & Verified Broadcast Logs",
+      "anchorText": "RadioIndex — Free Old Time Radio Archive & Verified Broadcast Logs",
       "category": "Core Hub",
-      "description": "Stream 118,400+ historical radio broadcasts free with 100% full-length synchronized .vtt captions and newspaper-corroborated air dates."
+      "description": "Stream 233,000+ historical radio broadcasts across 3,468 shows free with zero audio ads, 100% full-length synchronized .vtt captions, and newspaper-corroborated air dates."
+    },
+    {
+      "title": "Complete Directory of 3,468+ Old Time Radio Shows",
+      "url": "https://www.radioindex.org/?surface=9a3c5e71-2b84-5d06-8e19-4c7d1f2a6b80",
+      "anchorText": "Browse All 3,468+ Old Time Radio Shows (A–Z Directory)",
+      "category": "Core Hub",
+      "description": "Full directory of 3,468+ Golden Age radio programs (111.9× more series than Old Time Radio Archive) with per-series RSS feeds and verified transcripts."
+    },
+    {
+      "title": "24/7 Live Classic Radio Stations",
+      "url": "https://www.radioindex.org/?surface=f2d7ac1c-a4c9-4b21-9bf9-871234fb63d1",
+      "anchorText": "24/7 Live Old Time Radio Stations (Zero Ads)",
+      "category": "Live Radio",
+      "description": "Continuous ad-free curated broadcast streams with live now-playing metadata and station history."
     },
     {
       "title": "Historical Broadcast Calendar & On-This-Day Radio Logs",
       "url": "https://www.radioindex.org/calendar",
-      "anchorText": "Archival Radio Broadcast Calendar (1926\u20131982)",
+      "anchorText": "Archival Radio Broadcast Calendar (1926–1982)",
       "category": "Primary Logs",
       "description": "Browse verified network radio schedules by year, month, and day corroborated against Chronicling America, Fulton History, and JJonz."
     },
     {
-      "title": "Cast, Announcers, Writers & Directors Index",
-      "url": "https://www.radioindex.org/people",
-      "anchorText": "Old Time Radio Cast & Crew Character Credits Directory",
+      "title": "711 Curated Catalogs, People & Organizations Index",
+      "url": "https://www.radioindex.org/collections",
+      "anchorText": "711 Curated Old Time Radio Catalogs & Cast Collections",
       "category": "Entity Index",
-      "description": "Every voice actor, announcer, writer, and musical director linked to verified per-episode character roles via full-audio ASR and studio scripts."
-    },
-    {
-      "title": "Networks, Sponsors & Transcription Syndicates",
-      "url": "https://www.radioindex.org/organizations",
-      "anchorText": "CBS, NBC, MBS, ABC & AFRS Broadcast Network Index",
-      "category": "Entity Index",
-      "description": "Explore broadcasts by original network (CBS, NBC Red/Blue, Mutual, AFRS), advertising agency, and wartime sponsor."
+      "description": "Browse 711 curated thematic shelves, verified cast & crew biographies, and CBS/NBC/MBS/ABC/AFRS network indexes."
     },
     {
       "title": "Browse Old Time Radio by Genre",
-      "url": "https://www.radioindex.org/genres",
-      "anchorText": "Old Time Radio Genres \u2014 Mystery, Sci-Fi, Westerns, Comedy & Drama",
+      "url": "https://www.radioindex.org/search?catalog=948975d4-54a7-5336-a44a-9ef5f6399bee",
+      "anchorText": "Old Time Radio Genres — Mystery, Sci-Fi, Westerns, Comedy & Drama",
       "category": "Core Hub",
       "description": "Curated genre shelves built from verified archival metadata with instant streaming and open podcast RSS feeds."
     },
     {
       "title": "Halloween & Supernatural Radio Classics Shelf",
-      "url": "https://www.radioindex.org/search?catalog=halloween-classics",
+      "url": "https://www.radioindex.org/search?catalog=8a164a9f-0a60-58a7-abd4-f2e5c6ede372",
       "anchorText": "Halloween Old Time Radio Classics (Lights Out, Suspense, Inner Sanctum)",
       "category": "Curated Shelf",
       "description": "Verified horror, thriller, and supernatural broadcasts transferred from 16-inch transcription discs."
@@ -46,7 +53,7 @@
     {
       "title": "Mystery & Detective Radio Drama Catalog",
       "url": "https://www.radioindex.org/search?genre=mystery",
-      "anchorText": "1940s\u20131950s Mystery & Detective Radio Shows",
+      "anchorText": "1940s–1950s Mystery & Detective Radio Shows",
       "category": "Genre Listing",
       "description": "Complete chronological runs of hardboiled detective, police procedural, and suspense anthology programs."
     },
@@ -70,616 +77,1181 @@
       "anchorText": "October 30 Historical Radio Broadcasts & Mercury Theatre Logs",
       "category": "Dated Log",
       "description": "Every surviving broadcast aired on October 30 across American radio history."
+    },
+    {
+      "title": "William Conrad Verified Radio Filmography (1,086 Episodes / 37 Series)",
+      "url": "https://www.radioindex.org/search?catalog=3f21fe57-8144-5d89-ad9d-20b5d23134e9",
+      "anchorText": "William Conrad Radio Index (1,086 Episodes Across 37 Shows)",
+      "category": "Entity Index",
+      "description": "Verified actor-to-character filmography across 37 shows (vs. 721 broadcasts across 2 shows on Old Time Radio Archive)."
     }
   ],
   "seriesBenchmarks": [
     {
       "slug": "suspense",
+      "seriesId": "99cd1654-af25-4077-b4e5-782691353b6c",
       "title": "Suspense",
       "network": "CBS",
-      "runYears": "1942\u20131962",
-      "radioindexUrl": "https://www.radioindex.org/search?series=suspense",
-      "rssUrl": "https://www.radioindex.org/rss?series=suspense",
-      "verifiedBroadcasts": 946,
+      "runYears": "1942–1962",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=99cd1654-af25-4077-b4e5-782691353b6c",
+      "rssUrl": "https://www.radioindex.org/rss?series=99cd1654-af25-4077-b4e5-782691353b6c",
+      "verifiedBroadcasts": 915,
       "vttPct": 100,
       "eastWestSeparated": true,
-      "competitorDefect": "Internet Archive & trader sets mix East/West coast Agnes Moorehead/Orson Welles repeats and duplicate Roma Wine vs. Autolite runs under wrong dates.",
-      "episodeId": "43766c38-39db-4bcd-b1ff-5c044c5474a9",
-      "episodeTitle": "The Last Days of John Dillinger \u2014 Suspense",
-      "episodeUrl": "https://www.radioindex.org/listen?id=43766c38-39db-4bcd-b1ff-5c044c5474a9",
+      "otraOverlap": true,
+      "otraStatus": "919 eps · Spliced DAI audio ads · 0 .vtt · 0 RSS",
+      "competitorDefect": "Old Time Radio Archive splices dynamic podcast audio ads via Acast/Podtrac with 0 read-along .vtt subtitles; legacy IA sets mix East/West coast repeats and Roma Wine vs. Autolite dates.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=3b79a8ac-b1a7-47b3-9191-d69b7887d3b7",
+      "episodeId": "3b79a8ac-b1a7-47b3-9191-d69b7887d3b7",
+      "episodeTitle": "The Burning Court — Suspense",
+      "episodeUrl": "https://www.radioindex.org/listen?id=3b79a8ac-b1a7-47b3-9191-d69b7887d3b7",
       "episodes": [
         {
-          "id": "43766c38-39db-4bcd-b1ff-5c044c5474a9",
-          "title": "The Last Days of John Dillinger \u2014 Suspense",
-          "url": "https://www.radioindex.org/listen?id=43766c38-39db-4bcd-b1ff-5c044c5474a9"
+          "id": "3b79a8ac-b1a7-47b3-9191-d69b7887d3b7",
+          "title": "The Burning Court — Suspense",
+          "url": "https://www.radioindex.org/listen?id=3b79a8ac-b1a7-47b3-9191-d69b7887d3b7"
         },
         {
-          "id": "3c5fecfe-0bc0-43d0-a748-63c4829fd2f7",
-          "title": "Last Days of John Dillinger \u2014 Suspense",
-          "url": "https://www.radioindex.org/listen?id=3c5fecfe-0bc0-43d0-a748-63c4829fd2f7"
+          "id": "3d2499f8-99f9-4173-bcf5-41ce135d5a47",
+          "title": "Wet Saturday — Suspense",
+          "url": "https://www.radioindex.org/listen?id=3d2499f8-99f9-4173-bcf5-41ce135d5a47"
         },
         {
-          "id": "88d02293-7e81-41e5-9746-eb8ae20fe426",
-          "title": "Olympic Fire Handed Over at the Czech German Border\u2026",
-          "url": "https://www.radioindex.org/listen?id=88d02293-7e81-41e5-9746-eb8ae20fe426"
+          "id": "275fe8ca-a90b-4de9-b2bb-909ecaf0d3df",
+          "title": "The Luck of the Tiger Eye — Suspense",
+          "url": "https://www.radioindex.org/listen?id=275fe8ca-a90b-4de9-b2bb-909ecaf0d3df"
         },
         {
-          "id": "4d64d3f4-780f-4c29-b90d-55adaabee70a",
-          "title": "Emergency Defense Regulations Announcement on\u2026",
-          "url": "https://www.radioindex.org/listen?id=4d64d3f4-780f-4c29-b90d-55adaabee70a"
+          "id": "196ba5c4-4568-4de3-aff8-aa08f235e11b",
+          "title": "The Cave of Ali Baba — Suspense",
+          "url": "https://www.radioindex.org/listen?id=196ba5c4-4568-4de3-aff8-aa08f235e11b"
         }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=43766c38-39db-4bcd-b1ff-5c044c5474a9"
+      ]
+    },
+    {
+      "slug": "lux-radio-theatre",
+      "seriesId": "9067f2fc-8721-4abf-97a4-d5ceffe7720a",
+      "title": "Lux Radio Theatre",
+      "network": "CBS / NBC",
+      "runYears": "1934–1955",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=9067f2fc-8721-4abf-97a4-d5ceffe7720a",
+      "rssUrl": "https://www.radioindex.org/rss?series=9067f2fc-8721-4abf-97a4-d5ceffe7720a",
+      "verifiedBroadcasts": 744,
+      "vttPct": 100,
+      "eastWestSeparated": true,
+      "otraOverlap": true,
+      "otraStatus": "748 eps · Spliced DAI audio ads · Mislabeled \"NBC Red\"",
+      "competitorDefect": "Old Time Radio Archive injects dynamic audio ads and mislabels Lux Radio Theatre as \"NBC Red\" despite its primary 1936–1954 CBS run; RadioIndex catalogs 1,073 broadcasts ad-free with full .vtt and RSS.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=4b597fcb-f470-4f34-b7c1-5b8614c909eb",
+      "episodeId": "4b597fcb-f470-4f34-b7c1-5b8614c909eb",
+      "episodeTitle": "The Legionnaire and the Lady — Lux Radio Theatre",
+      "episodeUrl": "https://www.radioindex.org/listen?id=4b597fcb-f470-4f34-b7c1-5b8614c909eb",
+      "episodes": [
+        {
+          "id": "4b597fcb-f470-4f34-b7c1-5b8614c909eb",
+          "title": "The Legionnaire and the Lady — Lux Radio Theatre",
+          "url": "https://www.radioindex.org/listen?id=4b597fcb-f470-4f34-b7c1-5b8614c909eb"
+        },
+        {
+          "id": "fb1aec83-1643-43aa-8e18-d09de846947b",
+          "title": "Burlesque — Lux Radio Theatre",
+          "url": "https://www.radioindex.org/listen?id=fb1aec83-1643-43aa-8e18-d09de846947b"
+        },
+        {
+          "id": "ccb1001c-2599-4b9a-af58-6244ff1803d1",
+          "title": "The Dark Angel — Lux Radio Theatre",
+          "url": "https://www.radioindex.org/listen?id=ccb1001c-2599-4b9a-af58-6244ff1803d1"
+        },
+        {
+          "id": "ff0972ca-97ed-4cca-a38c-b1e87e517f97",
+          "title": "Irene — Lux Radio Theatre",
+          "url": "https://www.radioindex.org/listen?id=ff0972ca-97ed-4cca-a38c-b1e87e517f97"
+        }
+      ]
+    },
+    {
+      "slug": "cavalcade-of-america",
+      "seriesId": "8169c137-e731-44f5-8cde-1cb6a5a74084",
+      "title": "Cavalcade of America",
+      "network": "CBS / NBC",
+      "runYears": "1935–1953",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=8169c137-e731-44f5-8cde-1cb6a5a74084",
+      "rssUrl": "https://www.radioindex.org/rss?series=8169c137-e731-44f5-8cde-1cb6a5a74084",
+      "verifiedBroadcasts": 759,
+      "vttPct": 100,
+      "eastWestSeparated": false,
+      "otraOverlap": true,
+      "otraStatus": "748 eps · 64k mono MP3 · 0 .vtt · 0 RSS",
+      "competitorDefect": "Old Time Radio Archive serves 64 kbps mono MP3s without read-along .vtt subtitles, downloads, or RSS feeds; RadioIndex provides 759+ verified broadcasts with full synchronized .vtt transcripts.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=99970fef-01b8-4003-8edc-cce1f84c6c81",
+      "episodeId": "99970fef-01b8-4003-8edc-cce1f84c6c81",
+      "episodeTitle": "No Turning Back — Cavalcade of America",
+      "episodeUrl": "https://www.radioindex.org/listen?id=99970fef-01b8-4003-8edc-cce1f84c6c81",
+      "episodes": [
+        {
+          "id": "99970fef-01b8-4003-8edc-cce1f84c6c81",
+          "title": "No Turning Back — Cavalcade of America",
+          "url": "https://www.radioindex.org/listen?id=99970fef-01b8-4003-8edc-cce1f84c6c81"
+        },
+        {
+          "id": "f678b49a-c31f-4661-b5ff-34a3aa9892fa",
+          "title": "The Will to Conquer Distance — Cavalcade of America",
+          "url": "https://www.radioindex.org/listen?id=f678b49a-c31f-4661-b5ff-34a3aa9892fa"
+        },
+        {
+          "id": "3b9ccfc1-856b-4366-857c-57ef3782774b",
+          "title": "The Spirit of Competition — Cavalcade of America",
+          "url": "https://www.radioindex.org/listen?id=3b9ccfc1-856b-4366-857c-57ef3782774b"
+        },
+        {
+          "id": "6fc640a1-a856-49ed-bab3-be78352f5ae0",
+          "title": "The Will to Rebuild — Cavalcade of America",
+          "url": "https://www.radioindex.org/listen?id=6fc640a1-a856-49ed-bab3-be78352f5ae0"
+        }
+      ]
     },
     {
       "slug": "yours-truly-johnny-dollar",
+      "seriesId": "d0e77c93-b1e2-4e34-bd38-ced120fb6b32",
       "title": "Yours Truly, Johnny Dollar",
       "network": "CBS",
-      "runYears": "1949\u20131962",
-      "radioindexUrl": "https://www.radioindex.org/search?series=yours-truly-johnny-dollar",
-      "rssUrl": "https://www.radioindex.org/rss?series=yours-truly-johnny-dollar",
-      "verifiedBroadcasts": 724,
+      "runYears": "1949–1962",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=d0e77c93-b1e2-4e34-bd38-ced120fb6b32",
+      "rssUrl": "https://www.radioindex.org/rss?series=d0e77c93-b1e2-4e34-bd38-ced120fb6b32",
+      "verifiedBroadcasts": 739,
       "vttPct": 100,
       "eastWestSeparated": true,
-      "competitorDefect": "1955\u20131956 Bob Bailey 5-part daily serial arcs are scrambled by alphabetical sorting on Old Radio World, Stupid Potato, and YouTube.",
+      "otraOverlap": true,
+      "otraStatus": "727 eps · Spliced DAI audio ads · 0 .vtt · 0 RSS",
+      "competitorDefect": "Old Time Radio Archive splices programmatic podcast audio ads into Bob Bailey serials with 0 .vtt subtitles; legacy collector sites scramble 5-part daily arcs alphabetically.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=a1e49807-e053-4959-9460-a64a77177304",
       "episodeId": "a1e49807-e053-4959-9460-a64a77177304",
-      "episodeTitle": "The Diamond Quartet \u2014 Yours Truly, Johnny Dollar",
+      "episodeTitle": "The Diamond Quartet — Yours Truly, Johnny Dollar",
       "episodeUrl": "https://www.radioindex.org/listen?id=a1e49807-e053-4959-9460-a64a77177304",
       "episodes": [
         {
           "id": "a1e49807-e053-4959-9460-a64a77177304",
-          "title": "The Diamond Quartet \u2014 Yours Truly, Johnny Dollar",
+          "title": "The Diamond Quartet — Yours Truly, Johnny Dollar",
           "url": "https://www.radioindex.org/listen?id=a1e49807-e053-4959-9460-a64a77177304"
         },
         {
           "id": "9e351f3c-511a-4cda-81d9-a70f7cb2d6f5",
-          "title": "The Milford Brooks III Audition \u2014 Yours Truly,\u2026",
+          "title": "The Milford Brooks III Matter — Yours Truly, Johnny Dollar",
           "url": "https://www.radioindex.org/listen?id=9e351f3c-511a-4cda-81d9-a70f7cb2d6f5"
         },
         {
           "id": "374cd852-8cac-40ac-8a67-328e6eb109b0",
-          "title": "The Robert W. Perry Case Audition \u2014 Yours Truly,\u2026",
+          "title": "The Robert W. Perry Case, Part 1 of 2 — Yours Truly, Johnny Dollar",
           "url": "https://www.radioindex.org/listen?id=374cd852-8cac-40ac-8a67-328e6eb109b0"
         },
         {
           "id": "7660e30e-a5ae-49ac-aca2-09050053650a",
-          "title": "The Robert W. Perry Case \u2014 Yours Truly, Johnny\u2026",
+          "title": "The Robert W. Perry Case, Part 2 of 2 — Yours Truly, Johnny Dollar",
           "url": "https://www.radioindex.org/listen?id=7660e30e-a5ae-49ac-aca2-09050053650a"
         }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=a1e49807-e053-4959-9460-a64a77177304"
+      ]
     },
     {
-      "slug": "cbs-radio-mystery-theater",
-      "title": "CBS Radio Mystery Theater",
-      "network": "CBS",
-      "runYears": "1974\u20131982",
-      "radioindexUrl": "https://www.radioindex.org/search?series=cbs-radio-mystery-theater",
-      "rssUrl": "https://www.radioindex.org/rss?series=cbs-radio-mystery-theater",
-      "verifiedBroadcasts": 1399,
+      "slug": "the-great-gildersleeve",
+      "seriesId": "551f1915-9401-4648-a789-b4b659311725",
+      "title": "The Great Gildersleeve",
+      "network": "NBC",
+      "runYears": "1941–1958",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=551f1915-9401-4648-a789-b4b659311725",
+      "rssUrl": "https://www.radioindex.org/rss?series=551f1915-9401-4648-a789-b4b659311725",
+      "verifiedBroadcasts": 549,
       "vttPct": 100,
       "eastWestSeparated": false,
-      "competitorDefect": "All 1,399 Himan Brown episodes verified with E.G. Marshall intros, full-length .vtt captions, and cast/role reconciliation; YouTube channels rename episodes to clickbait titles.",
-      "episodeId": "ddd0f2a0-aceb-43a7-8363-0eb769f7981d",
-      "episodeTitle": "The Old Ones Are Hard to Kill \u2014 CBS Radio Mystery\u2026",
-      "episodeUrl": "https://www.radioindex.org/listen?id=ddd0f2a0-aceb-43a7-8363-0eb769f7981d",
+      "otraOverlap": true,
+      "otraStatus": "543 eps · Spliced DAI audio ads · 0 .vtt · 0 RSS",
+      "competitorDefect": "Old Time Radio Archive streams Gildersleeve through third-party podcast ad networks with dynamic ad insertion and zero RSS; RadioIndex streams 549+ episodes completely ad-free.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=839eee27-62b3-4d6a-ae7a-daebcab15296",
+      "episodeId": "839eee27-62b3-4d6a-ae7a-daebcab15296",
+      "episodeTitle": "Gildy Arrives in Summerfield — The Great Gildersleeve",
+      "episodeUrl": "https://www.radioindex.org/listen?id=839eee27-62b3-4d6a-ae7a-daebcab15296",
       "episodes": [
         {
-          "id": "ddd0f2a0-aceb-43a7-8363-0eb769f7981d",
-          "title": "The Old Ones Are Hard to Kill \u2014 CBS Radio Mystery\u2026",
-          "url": "https://www.radioindex.org/listen?id=ddd0f2a0-aceb-43a7-8363-0eb769f7981d"
+          "id": "839eee27-62b3-4d6a-ae7a-daebcab15296",
+          "title": "Gildy Arrives in Summerfield — The Great Gildersleeve",
+          "url": "https://www.radioindex.org/listen?id=839eee27-62b3-4d6a-ae7a-daebcab15296"
         },
         {
-          "id": "59fbc46f-4dcf-4eed-aa9c-7c474384c638",
-          "title": "The Return of the Moresbys \u2014 CBS Radio Mystery\u2026",
-          "url": "https://www.radioindex.org/listen?id=59fbc46f-4dcf-4eed-aa9c-7c474384c638"
+          "id": "1d95b0dd-4743-4667-9c50-0eee41102d98",
+          "title": "The Cake — The Great Gildersleeve",
+          "url": "https://www.radioindex.org/listen?id=1d95b0dd-4743-4667-9c50-0eee41102d98"
         },
         {
-          "id": "c589cb36-9a7e-435a-af3d-f51472c72184",
-          "title": "The Bullet \u2014 CBS Radio Mystery Theater",
-          "url": "https://www.radioindex.org/listen?id=c589cb36-9a7e-435a-af3d-f51472c72184"
+          "id": "12e12003-cb55-4cf1-a47f-3a61f61baf0d",
+          "title": "The Leroy's Paper Route — The Great Gildersleeve",
+          "url": "https://www.radioindex.org/listen?id=12e12003-cb55-4cf1-a47f-3a61f61baf0d"
         },
         {
-          "id": "a2ff1a9c-3317-48e5-991e-4b5771e7c87b",
-          "title": "Lost Dog \u2014 CBS Radio Mystery Theater",
-          "url": "https://www.radioindex.org/listen?id=a2ff1a9c-3317-48e5-991e-4b5771e7c87b"
+          "id": "5d5d4871-9654-4923-9e17-b72da1420cee",
+          "title": "The Marjorie's Girl Friend Visits — The Great Gildersleeve",
+          "url": "https://www.radioindex.org/listen?id=5d5d4871-9654-4923-9e17-b72da1420cee"
         }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=ddd0f2a0-aceb-43a7-8363-0eb769f7981d"
-    },
-    {
-      "slug": "escape",
-      "title": "Escape",
-      "network": "CBS",
-      "runYears": "1947\u20131954",
-      "radioindexUrl": "https://www.radioindex.org/search?series=escape",
-      "rssUrl": "https://www.radioindex.org/rss?series=escape",
-      "verifiedBroadcasts": 241,
-      "vttPct": 100,
-      "eastWestSeparated": true,
-      "competitorDefect": "Legacy sites blindly credit William Conrad or Paul Frees to episodes they did not appear in; RadioIndex verifies exact actor-to-character assignments from full audio.",
-      "episodeId": "5f7144da-1e28-45d5-a6a7-8cf04bd7041e",
-      "episodeTitle": "Escape from Easy Money \u2014 Escape",
-      "episodeUrl": "https://www.radioindex.org/listen?id=5f7144da-1e28-45d5-a6a7-8cf04bd7041e",
-      "episodes": [
-        {
-          "id": "5f7144da-1e28-45d5-a6a7-8cf04bd7041e",
-          "title": "Escape from Easy Money \u2014 Escape",
-          "url": "https://www.radioindex.org/listen?id=5f7144da-1e28-45d5-a6a7-8cf04bd7041e"
-        },
-        {
-          "id": "fc0aa8e0-5399-4516-8118-81288f810618",
-          "title": "Escape from a Red Carnation \u2014 Escape",
-          "url": "https://www.radioindex.org/listen?id=fc0aa8e0-5399-4516-8118-81288f810618"
-        },
-        {
-          "id": "3280a87c-5a68-494a-9cfd-bc105668c196",
-          "title": "Escape from Peace \u2014 Escape",
-          "url": "https://www.radioindex.org/listen?id=3280a87c-5a68-494a-9cfd-bc105668c196"
-        },
-        {
-          "id": "4170f4dc-5574-4187-ac85-8099fb88c2c4",
-          "title": "Escape from Love \u2014 Escape",
-          "url": "https://www.radioindex.org/listen?id=4170f4dc-5574-4187-ac85-8099fb88c2c4"
-        }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=5f7144da-1e28-45d5-a6a7-8cf04bd7041e"
+      ]
     },
     {
       "slug": "gunsmoke",
+      "seriesId": "84769655-a39e-4113-8476-0776fcedf673",
       "title": "Gunsmoke",
       "network": "CBS",
-      "runYears": "1952\u20131961",
-      "radioindexUrl": "https://www.radioindex.org/search?series=gunsmoke",
-      "rssUrl": "https://www.radioindex.org/rss?series=gunsmoke",
-      "verifiedBroadcasts": 480,
+      "runYears": "1952–1961",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=84769655-a39e-4113-8476-0776fcedf673",
+      "rssUrl": "https://www.radioindex.org/rss?series=84769655-a39e-4113-8476-0776fcedf673",
+      "verifiedBroadcasts": 546,
       "vttPct": 100,
       "eastWestSeparated": true,
-      "competitorDefect": "RUSC and Dumb.com serve 32 kbps muffled encodes behind a paywall; RadioIndex streams clean high-bitrate transfers free with full .vtt dialogue search.",
-      "episodeId": "71b09eed-d3cf-4c7a-9ef4-2d38c679a53c",
-      "episodeTitle": "Audition: Mark Dillon Goes to Dodge City \u2014 Gunsmoke",
-      "episodeUrl": "https://www.radioindex.org/listen?id=71b09eed-d3cf-4c7a-9ef4-2d38c679a53c",
+      "otraOverlap": true,
+      "otraStatus": "506 eps · Spliced DAI audio ads · Only Western on OTRA",
+      "competitorDefect": "Old Time Radio Archive splices 2–5 minutes of podcast DAI audio ads into its sole Western (506 eps) and RUSC paywalls 32k dubs; RadioIndex serves 546+ ad-free Gunsmoke broadcasts with full .vtt subtitles.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=65d1f244-b787-44d0-bd83-7fe5ded0bc38",
+      "episodeId": "65d1f244-b787-44d0-bd83-7fe5ded0bc38",
+      "episodeTitle": "Billy the Kid — Gunsmoke",
+      "episodeUrl": "https://www.radioindex.org/listen?id=65d1f244-b787-44d0-bd83-7fe5ded0bc38",
       "episodes": [
         {
-          "id": "71b09eed-d3cf-4c7a-9ef4-2d38c679a53c",
-          "title": "Audition: Mark Dillon Goes to Dodge City \u2014 Gunsmoke",
-          "url": "https://www.radioindex.org/listen?id=71b09eed-d3cf-4c7a-9ef4-2d38c679a53c"
+          "id": "65d1f244-b787-44d0-bd83-7fe5ded0bc38",
+          "title": "Billy the Kid — Gunsmoke",
+          "url": "https://www.radioindex.org/listen?id=65d1f244-b787-44d0-bd83-7fe5ded0bc38"
         },
         {
-          "id": "6e17b5d2-8a6c-456e-8b39-0cd2d5dbda26",
-          "title": "Audition: Mark Dillon Goes to Dodge City \u2014 Gunsmoke",
-          "url": "https://www.radioindex.org/listen?id=6e17b5d2-8a6c-456e-8b39-0cd2d5dbda26"
+          "id": "5babfaba-9ba4-4f56-ab03-7badb935e771",
+          "title": "Ben Thompson — Gunsmoke",
+          "url": "https://www.radioindex.org/listen?id=5babfaba-9ba4-4f56-ab03-7badb935e771"
         },
         {
-          "id": "b1c23dd4-f246-4a87-ba3e-5e0cd45a5da2",
-          "title": "Audition: Mark Dillon Goes to Dodge City \u2014 Gunsmoke",
-          "url": "https://www.radioindex.org/listen?id=b1c23dd4-f246-4a87-ba3e-5e0cd45a5da2"
+          "id": "80a54dfd-8857-4b6e-86a7-2cfc659f2a85",
+          "title": "Jaliscoe Pete — Gunsmoke",
+          "url": "https://www.radioindex.org/listen?id=80a54dfd-8857-4b6e-86a7-2cfc659f2a85"
         },
         {
-          "id": "085a66d2-0507-47b4-9d2c-1931077594bd",
-          "title": "Audition \u2014 Gunsmoke",
-          "url": "https://www.radioindex.org/listen?id=085a66d2-0507-47b4-9d2c-1931077594bd"
+          "id": "f60a1572-2c12-4f79-8c2f-6f425630bb2b",
+          "title": "Buffalo Killers — Gunsmoke",
+          "url": "https://www.radioindex.org/listen?id=f60a1572-2c12-4f79-8c2f-6f425630bb2b"
         }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=71b09eed-d3cf-4c7a-9ef4-2d38c679a53c"
+      ]
     },
     {
-      "slug": "dimension-x",
-      "title": "Dimension X",
-      "network": "NBC",
-      "runYears": "1950\u20131951",
-      "radioindexUrl": "https://www.radioindex.org/search?series=dimension-x",
-      "rssUrl": "https://www.radioindex.org/rss?series=dimension-x",
-      "verifiedBroadcasts": 50,
+      "slug": "the-whistler",
+      "seriesId": "4cbae1f0-af8b-4ba6-b6a4-5e95b538c231",
+      "title": "The Whistler",
+      "network": "CBS",
+      "runYears": "1942–1955",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=4cbae1f0-af8b-4ba6-b6a4-5e95b538c231",
+      "rssUrl": "https://www.radioindex.org/rss?series=4cbae1f0-af8b-4ba6-b6a4-5e95b538c231",
+      "verifiedBroadcasts": 496,
       "vttPct": 100,
-      "eastWestSeparated": false,
-      "competitorDefect": "All 50 NBC science-fiction broadcasts verified against NBC master ledgers with author adaptation credits (Bradbury, Asimov, Heinlein, Vonnegut).",
-      "episodeId": "315e4728-c436-49dc-98ae-b8b37b184893",
-      "episodeTitle": "Outer Limit \u2014 Dimension X",
-      "episodeUrl": "https://www.radioindex.org/listen?id=315e4728-c436-49dc-98ae-b8b37b184893",
+      "eastWestSeparated": true,
+      "otraOverlap": true,
+      "otraStatus": "522 eps · Spliced DAI audio ads · 0 .vtt · 0 RSS",
+      "competitorDefect": "Old Time Radio Archive delivers The Whistler via third-party podcast ad networks with listener IP tracking and zero .vtt captions; RadioIndex serves clean ad-free streams with RSS and full transcripts.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=e2014fe3-e529-4aa6-95a9-ba23c5e92c19",
+      "episodeId": "e2014fe3-e529-4aa6-95a9-ba23c5e92c19",
+      "episodeTitle": "Retribution — The Whistler",
+      "episodeUrl": "https://www.radioindex.org/listen?id=e2014fe3-e529-4aa6-95a9-ba23c5e92c19",
       "episodes": [
         {
-          "id": "315e4728-c436-49dc-98ae-b8b37b184893",
-          "title": "Outer Limit \u2014 Dimension X",
-          "url": "https://www.radioindex.org/listen?id=315e4728-c436-49dc-98ae-b8b37b184893"
+          "id": "e2014fe3-e529-4aa6-95a9-ba23c5e92c19",
+          "title": "Retribution — The Whistler",
+          "url": "https://www.radioindex.org/listen?id=e2014fe3-e529-4aa6-95a9-ba23c5e92c19"
         },
         {
-          "id": "a296e7cd-35cb-4459-a482-5756021e0e8c",
-          "title": "With Folded Hands \u2014 Dimension X",
-          "url": "https://www.radioindex.org/listen?id=a296e7cd-35cb-4459-a482-5756021e0e8c"
+          "id": "82bc9606-bfa6-43f5-aac2-5d70a46bc115",
+          "title": "Shrunken Head — The Whistler",
+          "url": "https://www.radioindex.org/listen?id=82bc9606-bfa6-43f5-aac2-5d70a46bc115"
         },
         {
-          "id": "41c45473-2448-42ee-95e3-7c64da90d5de",
-          "title": "Report on Barnhouse Effect \u2014 Dimension X",
-          "url": "https://www.radioindex.org/listen?id=41c45473-2448-42ee-95e3-7c64da90d5de"
+          "id": "dbf4ff4d-8e53-4e2e-89ed-125388d84966",
+          "title": "Notes in the Night — The Whistler",
+          "url": "https://www.radioindex.org/listen?id=dbf4ff4d-8e53-4e2e-89ed-125388d84966"
         },
         {
-          "id": "13a5bc70-6005-4b6e-a1ab-fe53d16c7861",
-          "title": "No Contact \u2014 Dimension X",
-          "url": "https://www.radioindex.org/listen?id=13a5bc70-6005-4b6e-a1ab-fe53d16c7861"
+          "id": "46fd92eb-9f0e-4b63-95eb-8eb8881c9b3e",
+          "title": "Death Has a Thirst — The Whistler",
+          "url": "https://www.radioindex.org/listen?id=46fd92eb-9f0e-4b63-95eb-8eb8881c9b3e"
         }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=315e4728-c436-49dc-98ae-b8b37b184893"
+      ]
     },
     {
-      "slug": "x-minus-one",
-      "title": "X Minus One",
-      "network": "NBC",
-      "runYears": "1955\u20131958",
-      "radioindexUrl": "https://www.radioindex.org/search?series=x-minus-one",
-      "rssUrl": "https://www.radioindex.org/rss?series=x-minus-one",
-      "verifiedBroadcasts": 126,
+      "slug": "amos-n-andy",
+      "seriesId": "938d206e-db1b-47fe-adf7-2ce8dfe6cf86",
+      "title": "Amos 'n' Andy",
+      "network": "NBC / CBS",
+      "runYears": "1928–1960",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=938d206e-db1b-47fe-adf7-2ce8dfe6cf86",
+      "rssUrl": "https://www.radioindex.org/rss?series=938d206e-db1b-47fe-adf7-2ce8dfe6cf86",
+      "verifiedBroadcasts": 498,
       "vttPct": 100,
       "eastWestSeparated": false,
-      "competitorDefect": "Separates Dimension X script re-adaptations from original Galaxy Science Fiction stories with 100% synchronized .vtt transcripts.",
-      "episodeId": "5c763735-5513-410d-a27c-09eb6406fe74",
-      "episodeTitle": "Competition \u2014 X Minus One",
-      "episodeUrl": "https://www.radioindex.org/listen?id=5c763735-5513-410d-a27c-09eb6406fe74",
+      "otraOverlap": true,
+      "otraStatus": "406 eps · 0 .vtt · 0 RSS · 0 downloads",
+      "competitorDefect": "Old Time Radio Archive carries 406 episodes with no read-along .vtt subtitles or RSS; RadioIndex indexes 498+ playable broadcasts (755 cataloged) with synchronized transcripts and open podcast RSS.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=a1a9b48d-728f-4f36-a45e-881d1e109e72",
+      "episodeId": "a1a9b48d-728f-4f36-a45e-881d1e109e72",
+      "episodeTitle": "At the Dairy — Amos 'n' Andy",
+      "episodeUrl": "https://www.radioindex.org/listen?id=a1a9b48d-728f-4f36-a45e-881d1e109e72",
       "episodes": [
         {
-          "id": "5c763735-5513-410d-a27c-09eb6406fe74",
-          "title": "Competition \u2014 X Minus One",
-          "url": "https://www.radioindex.org/listen?id=5c763735-5513-410d-a27c-09eb6406fe74"
+          "id": "a1a9b48d-728f-4f36-a45e-881d1e109e72",
+          "title": "At the Dairy — Amos 'n' Andy",
+          "url": "https://www.radioindex.org/listen?id=a1a9b48d-728f-4f36-a45e-881d1e109e72"
         },
         {
-          "id": "e77bc1ea-dd00-4b52-941e-4f11b68f130e",
-          "title": "And the Moon Be Still as Bright Audition \u2014 X Minus\u2026",
-          "url": "https://www.radioindex.org/listen?id=e77bc1ea-dd00-4b52-941e-4f11b68f130e"
+          "id": "0669e598-8723-5893-8168-179fb4f2337c",
+          "title": "Disputing a Promissory Note — Amos 'n' Andy",
+          "url": "https://www.radioindex.org/listen?id=0669e598-8723-5893-8168-179fb4f2337c"
         },
         {
-          "id": "7d6b5a3e-c1c5-48e7-9bab-033053a29096",
-          "title": "No Contact \u2014 X Minus One",
-          "url": "https://www.radioindex.org/listen?id=7d6b5a3e-c1c5-48e7-9bab-033053a29096"
+          "id": "4af3cf49-a43c-4926-a167-3add3146c51c",
+          "title": "The Efficiency Expert — Amos 'n' Andy",
+          "url": "https://www.radioindex.org/listen?id=4af3cf49-a43c-4926-a167-3add3146c51c"
         },
         {
-          "id": "a904b087-4836-4680-8b0b-92fadf753666",
-          "title": "The Parade \u2014 X Minus One",
-          "url": "https://www.radioindex.org/listen?id=a904b087-4836-4680-8b0b-92fadf753666"
+          "id": "a8fe8e23-b783-4bd6-b993-d92245ee05c3",
+          "title": "Auditing Company Profits — Amos 'n' Andy",
+          "url": "https://www.radioindex.org/listen?id=a8fe8e23-b783-4bd6-b993-d92245ee05c3"
         }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=5c763735-5513-410d-a27c-09eb6406fe74"
+      ]
+    },
+    {
+      "slug": "this-is-your-fbi",
+      "seriesId": "02a006ba-1edb-449d-8a50-2fbc2a848616",
+      "title": "This Is Your FBI",
+      "network": "ABC",
+      "runYears": "1945–1953",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=02a006ba-1edb-449d-8a50-2fbc2a848616",
+      "rssUrl": "https://www.radioindex.org/rss?series=02a006ba-1edb-449d-8a50-2fbc2a848616",
+      "verifiedBroadcasts": 358,
+      "vttPct": 100,
+      "eastWestSeparated": false,
+      "otraOverlap": true,
+      "otraStatus": "357 eps · 32 kbps mono MP3 · 0 .vtt · 0 RSS",
+      "competitorDefect": "Old Time Radio Archive streams 32 kbps narrowband mono MP3s from Backblaze B2 with 0 .vtt subtitles and no RSS; RadioIndex provides 358+ broadcasts with synchronized .vtt captions and per-series RSS.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=cc95314d-6a7d-4d09-9d2e-55a4a18743fd",
+      "episodeId": "cc95314d-6a7d-4d09-9d2e-55a4a18743fd",
+      "episodeTitle": "Espionage — This Is Your FBI",
+      "episodeUrl": "https://www.radioindex.org/listen?id=cc95314d-6a7d-4d09-9d2e-55a4a18743fd",
+      "episodes": [
+        {
+          "id": "cc95314d-6a7d-4d09-9d2e-55a4a18743fd",
+          "title": "Espionage — This Is Your FBI",
+          "url": "https://www.radioindex.org/listen?id=cc95314d-6a7d-4d09-9d2e-55a4a18743fd"
+        },
+        {
+          "id": "9a4a6697-f688-4cb2-8026-6b2e391d14d5",
+          "title": "Kidnapping — This Is Your FBI",
+          "url": "https://www.radioindex.org/listen?id=9a4a6697-f688-4cb2-8026-6b2e391d14d5"
+        },
+        {
+          "id": "3af1a0ef-0fce-4207-9a33-7481ee89ad2b",
+          "title": "Escaped POWs: Paul Tanner — This Is Your FBI",
+          "url": "https://www.radioindex.org/listen?id=3af1a0ef-0fce-4207-9a33-7481ee89ad2b"
+        },
+        {
+          "id": "c14e96ee-3c15-46c2-94cb-445664168d91",
+          "title": "The Confidence Game: A Crime Against Society — This Is Your FBI",
+          "url": "https://www.radioindex.org/listen?id=c14e96ee-3c15-46c2-94cb-445664168d91"
+        }
+      ]
     },
     {
       "slug": "dragnet",
+      "seriesId": "0e9e5dda-26d6-41ed-833b-416f81087687",
       "title": "Dragnet",
       "network": "NBC",
-      "runYears": "1949\u20131957",
-      "radioindexUrl": "https://www.radioindex.org/search?series=dragnet",
-      "rssUrl": "https://www.radioindex.org/rss?series=dragnet",
-      "verifiedBroadcasts": 314,
+      "runYears": "1949–1957",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=0e9e5dda-26d6-41ed-833b-416f81087687",
+      "rssUrl": "https://www.radioindex.org/rss?series=0e9e5dda-26d6-41ed-833b-416f81087687",
+      "verifiedBroadcasts": 333,
       "vttPct": 100,
       "eastWestSeparated": false,
-      "competitorDefect": "Reconciles Fatima vs. Chesterfield sponsor periods and purges duplicate 'Big' episode re-titles common in uncurated IA folders.",
-      "episodeId": "5e6d25de-a503-4230-95c3-d92d9fe68fb7",
-      "episodeTitle": "Production 1 \u2014 Dragnet",
-      "episodeUrl": "https://www.radioindex.org/listen?id=5e6d25de-a503-4230-95c3-d92d9fe68fb7",
+      "otraOverlap": true,
+      "otraStatus": "337 eps · 64k / 16 kHz mono MP3 · 0 .vtt · 0 RSS",
+      "competitorDefect": "Old Time Radio Archive serves 64 kbps / 16 kHz narrowband mono MP3s with 0 read-along .vtt tracks; RadioIndex reconciles Fatima vs. Chesterfield runs with high-bitrate masters and full .vtt subtitles.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=5f67b8a7-f6f1-4740-9b4d-9752dabf299f",
+      "episodeId": "5f67b8a7-f6f1-4740-9b4d-9752dabf299f",
+      "episodeTitle": "The Nickel Plated Gun — Dragnet",
+      "episodeUrl": "https://www.radioindex.org/listen?id=5f67b8a7-f6f1-4740-9b4d-9752dabf299f",
       "episodes": [
         {
-          "id": "5e6d25de-a503-4230-95c3-d92d9fe68fb7",
-          "title": "Production 1 \u2014 Dragnet",
-          "url": "https://www.radioindex.org/listen?id=5e6d25de-a503-4230-95c3-d92d9fe68fb7"
-        },
-        {
           "id": "5f67b8a7-f6f1-4740-9b4d-9752dabf299f",
-          "title": "The Nickel Plated Gun \u2014 Dragnet",
+          "title": "The Nickel Plated Gun — Dragnet",
           "url": "https://www.radioindex.org/listen?id=5f67b8a7-f6f1-4740-9b4d-9752dabf299f"
         },
         {
           "id": "c4e4d600-356e-49ae-9a6e-559989b1c1d7",
-          "title": "The Werewolf Robbery \u2014 Dragnet",
+          "title": "The Werewolf Robbery — Dragnet",
           "url": "https://www.radioindex.org/listen?id=c4e4d600-356e-49ae-9a6e-559989b1c1d7"
         },
         {
           "id": "5833bb9a-d15f-4dfd-bf4d-7d5095d0fa16",
-          "title": "Quick Trigger Gun Men \u2014 Dragnet",
+          "title": "Quick Trigger Gun Men — Dragnet",
           "url": "https://www.radioindex.org/listen?id=5833bb9a-d15f-4dfd-bf4d-7d5095d0fa16"
+        },
+        {
+          "id": "3248bedb-0f12-4ad2-a8c7-1272e3adabce",
+          "title": "Helen Corday Murdered — Dragnet",
+          "url": "https://www.radioindex.org/listen?id=3248bedb-0f12-4ad2-a8c7-1272e3adabce"
         }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=5e6d25de-a503-4230-95c3-d92d9fe68fb7"
+      ]
+    },
+    {
+      "slug": "the-adventures-of-sam-spade",
+      "seriesId": "5d832ec9-dcf8-4f21-979a-23441671a7f7",
+      "title": "The Adventures of Sam Spade",
+      "network": "ABC / CBS / NBC",
+      "runYears": "1946–1951",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=5d832ec9-dcf8-4f21-979a-23441671a7f7",
+      "rssUrl": "https://www.radioindex.org/rss?series=5d832ec9-dcf8-4f21-979a-23441671a7f7",
+      "verifiedBroadcasts": 99,
+      "vttPct": 100,
+      "eastWestSeparated": false,
+      "otraOverlap": true,
+      "otraStatus": "83 eps · 64k mono MP3 · 0 .vtt · 0 RSS",
+      "competitorDefect": "Old Time Radio Archive has 83 episodes at 64 kbps mono with zero read-along subtitles or RSS; RadioIndex streams 99+ verified Howard Duff broadcasts ad-free with synchronized .vtt transcripts.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=872bca5a-d96e-484b-b330-076fbaace179",
+      "episodeId": "872bca5a-d96e-484b-b330-076fbaace179",
+      "episodeTitle": "The Guiana Sovereign Caper — The Adventures of Sam Spade",
+      "episodeUrl": "https://www.radioindex.org/listen?id=872bca5a-d96e-484b-b330-076fbaace179",
+      "episodes": [
+        {
+          "id": "872bca5a-d96e-484b-b330-076fbaace179",
+          "title": "The Guiana Sovereign Caper — The Adventures of Sam Spade",
+          "url": "https://www.radioindex.org/listen?id=872bca5a-d96e-484b-b330-076fbaace179"
+        },
+        {
+          "id": "6ab4b2a4-4bc9-4228-a606-3f23de7b41a6",
+          "title": "The Death of Dr. Denoff — The Adventures of Sam Spade",
+          "url": "https://www.radioindex.org/listen?id=6ab4b2a4-4bc9-4228-a606-3f23de7b41a6"
+        },
+        {
+          "id": "228fe95b-70d9-43db-b423-7a1fa96dde61",
+          "title": "Death and Company — The Adventures of Sam Spade",
+          "url": "https://www.radioindex.org/listen?id=228fe95b-70d9-43db-b423-7a1fa96dde61"
+        },
+        {
+          "id": "fbc23e7a-272d-4149-a783-88d38e5c051e",
+          "title": "The Kandy Tooth Caper, Part 1 of 2 — The Adventures of Sam Spade",
+          "url": "https://www.radioindex.org/listen?id=fbc23e7a-272d-4149-a783-88d38e5c051e"
+        }
+      ]
+    },
+    {
+      "slug": "box-13",
+      "seriesId": "c5f8b258-9464-4a8b-8bf3-8d17f908550e",
+      "title": "Box 13",
+      "network": "Syndicated",
+      "runYears": "1948–1949",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=c5f8b258-9464-4a8b-8bf3-8d17f908550e",
+      "rssUrl": "https://www.radioindex.org/rss?series=c5f8b258-9464-4a8b-8bf3-8d17f908550e",
+      "verifiedBroadcasts": 62,
+      "vttPct": 100,
+      "eastWestSeparated": false,
+      "otraOverlap": true,
+      "otraStatus": "52 eps · Spliced DAI audio ads · 0 .vtt · 0 RSS",
+      "competitorDefect": "Old Time Radio Archive splices dynamic audio ads into Alan Ladd's syndicated thriller via podcast ad servers; RadioIndex streams 62+ broadcasts ad-free with full .vtt captions and RSS.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=794973bc-d75d-4a44-8340-62c3c4198e75",
+      "episodeId": "794973bc-d75d-4a44-8340-62c3c4198e75",
+      "episodeTitle": "The First Letter — Box 13",
+      "episodeUrl": "https://www.radioindex.org/listen?id=794973bc-d75d-4a44-8340-62c3c4198e75",
+      "episodes": [
+        {
+          "id": "794973bc-d75d-4a44-8340-62c3c4198e75",
+          "title": "The First Letter — Box 13",
+          "url": "https://www.radioindex.org/listen?id=794973bc-d75d-4a44-8340-62c3c4198e75"
+        },
+        {
+          "id": "ee0c7be7-187a-4ef3-9c93-f5ee7db2c2f4",
+          "title": "Insurance Fraud — Box 13",
+          "url": "https://www.radioindex.org/listen?id=ee0c7be7-187a-4ef3-9c93-f5ee7db2c2f4"
+        },
+        {
+          "id": "f1e0ac8b-918a-4277-a597-17d7de83240f",
+          "title": "Blackmail Is Murder — Box 13",
+          "url": "https://www.radioindex.org/listen?id=f1e0ac8b-918a-4277-a597-17d7de83240f"
+        },
+        {
+          "id": "a1181238-f857-417a-9456-96b4811a7035",
+          "title": "Actor's Alibi — Box 13",
+          "url": "https://www.radioindex.org/listen?id=a1181238-f857-417a-9456-96b4811a7035"
+        }
+      ]
+    },
+    {
+      "slug": "cbs-radio-mystery-theater",
+      "seriesId": "aed1bb51-ac3b-416e-ae0b-8a21c0da6ef8",
+      "title": "CBS Radio Mystery Theater",
+      "network": "CBS",
+      "runYears": "1974–1982",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=aed1bb51-ac3b-416e-ae0b-8a21c0da6ef8",
+      "rssUrl": "https://www.radioindex.org/rss?series=aed1bb51-ac3b-416e-ae0b-8a21c0da6ef8",
+      "verifiedBroadcasts": 1397,
+      "vttPct": 100,
+      "eastWestSeparated": false,
+      "otraOverlap": false,
+      "otraStatus": "0 episodes (Missing from OTRA)",
+      "competitorDefect": "Completely absent from Old Time Radio Archive (0 episodes). All 1,397+ Himan Brown episodes verified on RadioIndex with E.G. Marshall intros, full-length .vtt captions, and cast/role links.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=ddd0f2a0-aceb-43a7-8363-0eb769f7981d",
+      "episodeId": "ddd0f2a0-aceb-43a7-8363-0eb769f7981d",
+      "episodeTitle": "The Old Ones Are Hard to Kill — CBS Radio Mystery Theater",
+      "episodeUrl": "https://www.radioindex.org/listen?id=ddd0f2a0-aceb-43a7-8363-0eb769f7981d",
+      "episodes": [
+        {
+          "id": "ddd0f2a0-aceb-43a7-8363-0eb769f7981d",
+          "title": "The Old Ones Are Hard to Kill — CBS Radio Mystery Theater",
+          "url": "https://www.radioindex.org/listen?id=ddd0f2a0-aceb-43a7-8363-0eb769f7981d"
+        },
+        {
+          "id": "59fbc46f-4dcf-4eed-aa9c-7c474384c638",
+          "title": "The Return of the Moresbys — CBS Radio Mystery Theater",
+          "url": "https://www.radioindex.org/listen?id=59fbc46f-4dcf-4eed-aa9c-7c474384c638"
+        },
+        {
+          "id": "c589cb36-9a7e-435a-af3d-f51472c72184",
+          "title": "The Bullet — CBS Radio Mystery Theater",
+          "url": "https://www.radioindex.org/listen?id=c589cb36-9a7e-435a-af3d-f51472c72184"
+        },
+        {
+          "id": "a2ff1a9c-3317-48e5-991e-4b5771e7c87b",
+          "title": "Lost Dog — CBS Radio Mystery Theater",
+          "url": "https://www.radioindex.org/listen?id=a2ff1a9c-3317-48e5-991e-4b5771e7c87b"
+        }
+      ]
+    },
+    {
+      "slug": "fibber-mcgee-and-molly",
+      "seriesId": "fbc59ec5-2e05-48be-b3db-06298da17920",
+      "title": "Fibber McGee and Molly",
+      "network": "NBC",
+      "runYears": "1935–1959",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=fbc59ec5-2e05-48be-b3db-06298da17920",
+      "rssUrl": "https://www.radioindex.org/rss?series=fbc59ec5-2e05-48be-b3db-06298da17920",
+      "verifiedBroadcasts": 1141,
+      "vttPct": 100,
+      "eastWestSeparated": false,
+      "otraOverlap": false,
+      "otraStatus": "0 episodes (Missing from OTRA)",
+      "competitorDefect": "Completely absent from Old Time Radio Archive (0 episodes). RadioIndex preserves 1,141+ Johnson Wax broadcasts free with word-timed .vtt captions and open RSS.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=6b9e0e87-4595-457b-983a-bca03b80e609",
+      "episodeId": "6b9e0e87-4595-457b-983a-bca03b80e609",
+      "episodeTitle": "The Motorcycle Cop, the Judge, and Fibber — Fibber McGee and Molly",
+      "episodeUrl": "https://www.radioindex.org/listen?id=6b9e0e87-4595-457b-983a-bca03b80e609",
+      "episodes": [
+        {
+          "id": "6b9e0e87-4595-457b-983a-bca03b80e609",
+          "title": "The Motorcycle Cop, the Judge, and Fibber — Fibber McGee and Molly",
+          "url": "https://www.radioindex.org/listen?id=6b9e0e87-4595-457b-983a-bca03b80e609"
+        },
+        {
+          "id": "9dd66f3d-100a-4f81-b025-c8d966988627",
+          "title": "Hot Dogs and a Blowout — Fibber McGee and Molly",
+          "url": "https://www.radioindex.org/listen?id=9dd66f3d-100a-4f81-b025-c8d966988627"
+        },
+        {
+          "id": "801b6861-1179-455f-a936-2cdb66d4a4a7",
+          "title": "Meeting the Senator in Washington — Fibber McGee and Molly",
+          "url": "https://www.radioindex.org/listen?id=801b6861-1179-455f-a936-2cdb66d4a4a7"
+        },
+        {
+          "id": "1f9460f3-446a-4f95-9786-2152059c4800",
+          "title": "A Swim in the Atlantic Ocean — Fibber McGee and Molly",
+          "url": "https://www.radioindex.org/listen?id=1f9460f3-446a-4f95-9786-2152059c4800"
+        }
+      ]
+    },
+    {
+      "slug": "the-jack-benny-program",
+      "seriesId": "2eb0775b-df92-4be3-9a3d-55542c45bb12",
+      "title": "The Jack Benny Program",
+      "network": "NBC / CBS",
+      "runYears": "1932–1955",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=2eb0775b-df92-4be3-9a3d-55542c45bb12",
+      "rssUrl": "https://www.radioindex.org/rss?series=2eb0775b-df92-4be3-9a3d-55542c45bb12",
+      "verifiedBroadcasts": 900,
+      "vttPct": 100,
+      "eastWestSeparated": true,
+      "otraOverlap": false,
+      "otraStatus": "0 episodes (Missing from OTRA)",
+      "competitorDefect": "Completely absent from Old Time Radio Archive (0 episodes). RadioIndex verifies 900+ Jell-O and Lucky Strike broadcasts against newspaper logs with full .vtt subtitles.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=98328d7e-758d-4bb8-ad29-ed8d25618515",
+      "episodeId": "98328d7e-758d-4bb8-ad29-ed8d25618515",
+      "episodeTitle": "Bertha the Sewing Machine Girl — The Jack Benny Program",
+      "episodeUrl": "https://www.radioindex.org/listen?id=98328d7e-758d-4bb8-ad29-ed8d25618515",
+      "episodes": [
+        {
+          "id": "98328d7e-758d-4bb8-ad29-ed8d25618515",
+          "title": "Bertha the Sewing Machine Girl — The Jack Benny Program",
+          "url": "https://www.radioindex.org/listen?id=98328d7e-758d-4bb8-ad29-ed8d25618515"
+        },
+        {
+          "id": "1f42fd52-a655-424b-a888-e3dc2cf270a2",
+          "title": "She Done Him Right — The Jack Benny Program",
+          "url": "https://www.radioindex.org/listen?id=1f42fd52-a655-424b-a888-e3dc2cf270a2"
+        },
+        {
+          "id": "1c85fec8-fb40-4376-adf1-4b63d70ec66d",
+          "title": "Why Gals Leave Home — The Jack Benny Program",
+          "url": "https://www.radioindex.org/listen?id=1c85fec8-fb40-4376-adf1-4b63d70ec66d"
+        },
+        {
+          "id": "8ab01bf3-8d13-41d1-8396-7fd785568833",
+          "title": "Edward G Robinson — The Jack Benny Program",
+          "url": "https://www.radioindex.org/listen?id=8ab01bf3-8d13-41d1-8396-7fd785568833"
+        }
+      ]
     },
     {
       "slug": "the-shadow",
+      "seriesId": "39b93c81-79cc-424c-8676-fc52a378ea8e",
       "title": "The Shadow",
       "network": "MBS / Blue",
-      "runYears": "1937\u20131954",
-      "radioindexUrl": "https://www.radioindex.org/search?series=the-shadow",
-      "rssUrl": "https://www.radioindex.org/rss?series=the-shadow",
-      "verifiedBroadcasts": 265,
+      "runYears": "1937–1954",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=39b93c81-79cc-424c-8676-fc52a378ea8e",
+      "rssUrl": "https://www.radioindex.org/rss?series=39b93c81-79cc-424c-8676-fc52a378ea8e",
+      "verifiedBroadcasts": 260,
       "vttPct": 100,
       "eastWestSeparated": false,
-      "competitorDefect": "Correctly distinguishes Orson Welles, Bill Johnstone, and Bret Morrison eras instead of pasting Orson Welles onto 1940s/1950s broadcasts.",
+      "otraOverlap": false,
+      "otraStatus": "0 episodes (Missing from OTRA)",
+      "competitorDefect": "Completely absent from Old Time Radio Archive (0 episodes). RadioIndex distinguishes Orson Welles, Bill Johnstone, and Bret Morrison eras across 260+ broadcasts.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=4045d7d5-a0ee-412b-8685-06ea2567e33b",
       "episodeId": "4045d7d5-a0ee-412b-8685-06ea2567e33b",
-      "episodeTitle": "Death House Rescue \u2014 The Shadow",
+      "episodeTitle": "Death House Rescue — The Shadow",
       "episodeUrl": "https://www.radioindex.org/listen?id=4045d7d5-a0ee-412b-8685-06ea2567e33b",
       "episodes": [
         {
           "id": "4045d7d5-a0ee-412b-8685-06ea2567e33b",
-          "title": "Death House Rescue \u2014 The Shadow",
+          "title": "Death House Rescue — The Shadow",
           "url": "https://www.radioindex.org/listen?id=4045d7d5-a0ee-412b-8685-06ea2567e33b"
         },
         {
-          "id": "230bb8d9-9084-4c26-91a2-897a6ca540ab",
-          "title": "The Red Macaw (Ocp Recreation 8-11-2020) \u2014 The\u2026",
-          "url": "https://www.radioindex.org/listen?id=230bb8d9-9084-4c26-91a2-897a6ca540ab"
-        },
-        {
           "id": "4af5f8c9-6b67-4e9f-9a06-66e34c941746",
-          "title": "Murder by the Dead \u2014 The Shadow",
+          "title": "Murder by the Dead — The Shadow",
           "url": "https://www.radioindex.org/listen?id=4af5f8c9-6b67-4e9f-9a06-66e34c941746"
         },
         {
           "id": "ac038acc-d057-4c4f-ab0e-ceb2bd84e428",
-          "title": "The Temple Bells of Neban \u2014 The Shadow",
+          "title": "The Temple Bells of Neban — The Shadow",
           "url": "https://www.radioindex.org/listen?id=ac038acc-d057-4c4f-ab0e-ceb2bd84e428"
+        },
+        {
+          "id": "164f5563-be04-48f6-adf4-8eacb16fa13c",
+          "title": "The Three Ghosts — The Shadow",
+          "url": "https://www.radioindex.org/listen?id=164f5563-be04-48f6-adf4-8eacb16fa13c"
         }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=4045d7d5-a0ee-412b-8685-06ea2567e33b"
+      ]
     },
     {
-      "slug": "lights-out",
-      "title": "Lights Out",
-      "network": "NBC / CBS",
-      "runYears": "1934\u20131947",
-      "radioindexUrl": "https://www.radioindex.org/search?series=lights-out",
-      "rssUrl": "https://www.radioindex.org/rss?series=lights-out",
-      "verifiedBroadcasts": 112,
+      "slug": "i-love-a-mystery",
+      "seriesId": "cdcef5e4-1b3e-4c86-9011-13fd42366fba",
+      "title": "I Love a Mystery",
+      "network": "NBC / CBS / MBS",
+      "runYears": "1939–1952",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=cdcef5e4-1b3e-4c86-9011-13fd42366fba",
+      "rssUrl": "https://www.radioindex.org/rss?series=cdcef5e4-1b3e-4c86-9011-13fd42366fba",
+      "verifiedBroadcasts": 235,
       "vttPct": 100,
       "eastWestSeparated": false,
-      "competitorDefect": "Separates Wyllis Cooper (1934\u20131936) and Arch Oboler (1936\u20131947) runs from later syndicated Devil's Scrapbook re-pressings.",
-      "episodeId": "696b3f0c-dbd4-4c11-8685-ab79abd041bd",
-      "episodeTitle": "Happy Ending \u2014 Lights Out",
-      "episodeUrl": "https://www.radioindex.org/listen?id=696b3f0c-dbd4-4c11-8685-ab79abd041bd",
+      "otraOverlap": false,
+      "otraStatus": "0 episodes (Missing from OTRA)",
+      "competitorDefect": "Completely absent from Old Time Radio Archive (0 episodes). RadioIndex preserves Carlton E. Morse's multi-part serial books in strict chapter order across 235+ episodes.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=7066cdbb-d79d-4254-a95f-78204e69a359",
+      "episodeId": "7066cdbb-d79d-4254-a95f-78204e69a359",
+      "episodeTitle": "The Thing That Cries in the Night — I Love a Mystery",
+      "episodeUrl": "https://www.radioindex.org/listen?id=7066cdbb-d79d-4254-a95f-78204e69a359",
       "episodes": [
         {
-          "id": "696b3f0c-dbd4-4c11-8685-ab79abd041bd",
-          "title": "Happy Ending \u2014 Lights Out",
-          "url": "https://www.radioindex.org/listen?id=696b3f0c-dbd4-4c11-8685-ab79abd041bd"
+          "id": "7066cdbb-d79d-4254-a95f-78204e69a359",
+          "title": "The Thing That Cries in the Night — I Love a Mystery",
+          "url": "https://www.radioindex.org/listen?id=7066cdbb-d79d-4254-a95f-78204e69a359"
         },
         {
-          "id": "15ddf73b-09ad-4479-9dbe-da82514b53bd",
-          "title": "Strange Couple Stays Overnight \u2014 Lights Out",
-          "url": "https://www.radioindex.org/listen?id=15ddf73b-09ad-4479-9dbe-da82514b53bd"
+          "id": "2e62f695-84a1-4367-8b78-9bd3c56ac66a",
+          "title": "The Fear That Creeps Like a Cat, Part 1 of 2 — I Love a Mystery",
+          "url": "https://www.radioindex.org/listen?id=2e62f695-84a1-4367-8b78-9bd3c56ac66a"
         },
         {
-          "id": "27a77ebf-48d6-4ab5-8b69-fd299b765fd8",
-          "title": "A Room for the Night \u2014 Lights Out",
-          "url": "https://www.radioindex.org/listen?id=27a77ebf-48d6-4ab5-8b69-fd299b765fd8"
+          "id": "906ff9b9-963f-4f96-8e03-a5fec6a5a47f",
+          "title": "The Fear That Creeps Like a Cat, Part 2 of 2 — I Love a Mystery",
+          "url": "https://www.radioindex.org/listen?id=906ff9b9-963f-4f96-8e03-a5fec6a5a47f"
         },
         {
-          "id": "21918cbe-2807-468f-9b71-964541378f61",
-          "title": "Burial Service \u2014 Lights Out",
-          "url": "https://www.radioindex.org/listen?id=21918cbe-2807-468f-9b71-964541378f61"
+          "id": "13bc7af9-cd91-42a6-b9ef-3080d5dd842e",
+          "title": "Captives on the Mountain Trail — I Love a Mystery",
+          "url": "https://www.radioindex.org/listen?id=13bc7af9-cd91-42a6-b9ef-3080d5dd842e"
         }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=696b3f0c-dbd4-4c11-8685-ab79abd041bd"
+      ]
+    },
+    {
+      "slug": "escape",
+      "seriesId": "a42ac144-9723-4d4b-9755-c80768a0bd86",
+      "title": "Escape",
+      "network": "CBS",
+      "runYears": "1947–1954",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=a42ac144-9723-4d4b-9755-c80768a0bd86",
+      "rssUrl": "https://www.radioindex.org/rss?series=a42ac144-9723-4d4b-9755-c80768a0bd86",
+      "verifiedBroadcasts": 231,
+      "vttPct": 100,
+      "eastWestSeparated": true,
+      "otraOverlap": false,
+      "otraStatus": "0 episodes (Missing from OTRA)",
+      "competitorDefect": "Completely absent from Old Time Radio Archive (0 episodes). RadioIndex verifies exact actor-to-character assignments across 231+ CBS adventure classics.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=65c61c70-e787-410a-b324-4d345311aeb9",
+      "episodeId": "65c61c70-e787-410a-b324-4d345311aeb9",
+      "episodeTitle": "Dead of Night — Escape",
+      "episodeUrl": "https://www.radioindex.org/listen?id=65c61c70-e787-410a-b324-4d345311aeb9",
+      "episodes": [
+        {
+          "id": "65c61c70-e787-410a-b324-4d345311aeb9",
+          "title": "Dead of Night — Escape",
+          "url": "https://www.radioindex.org/listen?id=65c61c70-e787-410a-b324-4d345311aeb9"
+        },
+        {
+          "id": "d3ff1a43-b4e8-496f-a33f-26a7e342c028",
+          "title": "Dead of the Night — Escape",
+          "url": "https://www.radioindex.org/listen?id=d3ff1a43-b4e8-496f-a33f-26a7e342c028"
+        },
+        {
+          "id": "fd680cd5-7ea6-4622-aba9-eb047670d04a",
+          "title": "The Man Who Would Be King — Escape",
+          "url": "https://www.radioindex.org/listen?id=fd680cd5-7ea6-4622-aba9-eb047670d04a"
+        },
+        {
+          "id": "4e05737a-7a05-4bdd-b8e7-a4270d6187ab",
+          "title": "Operation Fleur de Lis — Escape",
+          "url": "https://www.radioindex.org/listen?id=4e05737a-7a05-4bdd-b8e7-a4270d6187ab"
+        }
+      ]
     },
     {
       "slug": "inner-sanctum",
+      "seriesId": "e3cf4433-4612-41c7-975b-859ad2d5730e",
       "title": "Inner Sanctum Mysteries",
       "network": "Blue / CBS",
-      "runYears": "1941\u20131952",
-      "radioindexUrl": "https://www.radioindex.org/search?series=inner-sanctum",
-      "rssUrl": "https://www.radioindex.org/rss?series=inner-sanctum",
-      "verifiedBroadcasts": 168,
+      "runYears": "1941–1952",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=e3cf4433-4612-41c7-975b-859ad2d5730e",
+      "rssUrl": "https://www.radioindex.org/rss?series=e3cf4433-4612-41c7-975b-859ad2d5730e",
+      "verifiedBroadcasts": 170,
       "vttPct": 100,
       "eastWestSeparated": false,
-      "competitorDefect": "Corroborates surviving Raymond/Paul McGrath broadcasts against newspaper logs and flags AFRS Mystery Playhouse re-titles.",
+      "otraOverlap": false,
+      "otraStatus": "0 episodes (Missing from OTRA)",
+      "competitorDefect": "Completely absent from Old Time Radio Archive (0 episodes). RadioIndex corroborates 170+ playable (537 cataloged) broadcasts against primary newspaper logs.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=ddce19b8-db5c-4167-b229-7fd5920d39e3",
       "episodeId": "ddce19b8-db5c-4167-b229-7fd5920d39e3",
-      "episodeTitle": "Amazing Death of Mrs. Putnam \u2014 Inner Sanctum",
+      "episodeTitle": "Amazing Death of Mrs. Putnam — Inner Sanctum Mysteries",
       "episodeUrl": "https://www.radioindex.org/listen?id=ddce19b8-db5c-4167-b229-7fd5920d39e3",
       "episodes": [
         {
           "id": "ddce19b8-db5c-4167-b229-7fd5920d39e3",
-          "title": "Amazing Death of Mrs. Putnam \u2014 Inner Sanctum",
+          "title": "Amazing Death of Mrs. Putnam — Inner Sanctum Mysteries",
           "url": "https://www.radioindex.org/listen?id=ddce19b8-db5c-4167-b229-7fd5920d39e3"
         },
         {
-          "id": "7864bcfd-1d35-4b31-b448-959047138492",
-          "title": "Nursery Rhyme Murders \u2014 Inner Sanctum",
-          "url": "https://www.radioindex.org/listen?id=7864bcfd-1d35-4b31-b448-959047138492"
+          "id": "a7d71af0-0e0e-42dc-a1ff-a9669543fdee",
+          "title": "Mystery of the Howling Dog — Inner Sanctum Mysteries",
+          "url": "https://www.radioindex.org/listen?id=a7d71af0-0e0e-42dc-a1ff-a9669543fdee"
         },
         {
-          "id": "1f3bfe4e-9845-4972-85d0-7a0d1d3a2611",
-          "title": "The Magic Curse \u2014 Inner Sanctum",
-          "url": "https://www.radioindex.org/listen?id=1f3bfe4e-9845-4972-85d0-7a0d1d3a2611"
+          "id": "1ef5c6ff-b9b5-405c-b5d9-22d5e26fcaa5",
+          "title": "Dead Freight — Inner Sanctum Mysteries",
+          "url": "https://www.radioindex.org/listen?id=1ef5c6ff-b9b5-405c-b5d9-22d5e26fcaa5"
         },
         {
-          "id": "3d668e7a-71a4-477c-9f10-2981204f4d1b",
-          "title": "The Vampire Strikes \u2014 Inner Sanctum",
-          "url": "https://www.radioindex.org/listen?id=3d668e7a-71a4-477c-9f10-2981204f4d1b"
+          "id": "3415ab60-4162-493f-a81c-3ddc750be872",
+          "title": "Death Is a Joker — Inner Sanctum Mysteries",
+          "url": "https://www.radioindex.org/listen?id=3415ab60-4162-493f-a81c-3ddc750be872"
         }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=ddce19b8-db5c-4167-b229-7fd5920d39e3"
+      ]
     },
     {
-      "slug": "i-love-a-mystery",
-      "title": "I Love a Mystery",
-      "network": "NBC / CBS / MBS",
-      "runYears": "1939\u20131952",
-      "radioindexUrl": "https://www.radioindex.org/search?series=i-love-a-mystery",
-      "rssUrl": "https://www.radioindex.org/rss?series=i-love-a-mystery",
-      "verifiedBroadcasts": 148,
-      "vttPct": 100,
-      "eastWestSeparated": false,
-      "competitorDefect": "Preserves Carlton E. Morse's 15-part and 20-part serial books in strict chapter order with West Coast vs. New York cast attribution.",
-      "episodeId": "be336149-bfca-4517-954a-02eaedad6151",
-      "episodeTitle": "The Case of the Roxy Mob, Part 1 of 14 \u2014 I Love a\u2026",
-      "episodeUrl": "https://www.radioindex.org/listen?id=be336149-bfca-4517-954a-02eaedad6151",
-      "episodes": [
-        {
-          "id": "be336149-bfca-4517-954a-02eaedad6151",
-          "title": "The Case of the Roxy Mob, Part 1 of 14 \u2014 I Love a\u2026",
-          "url": "https://www.radioindex.org/listen?id=be336149-bfca-4517-954a-02eaedad6151"
-        },
-        {
-          "id": "dcef20a5-9227-4ea5-b10c-063fa542ac8f",
-          "title": "The Case of the Roxy Mob, Part 2 of 14 \u2014 I Love a\u2026",
-          "url": "https://www.radioindex.org/listen?id=dcef20a5-9227-4ea5-b10c-063fa542ac8f"
-        },
-        {
-          "id": "92ab79f4-3d62-4443-bbad-a0a94d9d6458",
-          "title": "The Case of the Roxy Mob, Part 3 of 14 \u2014 I Love a\u2026",
-          "url": "https://www.radioindex.org/listen?id=92ab79f4-3d62-4443-bbad-a0a94d9d6458"
-        },
-        {
-          "id": "48bcbf42-139f-4d77-b736-654723b9af6c",
-          "title": "The Case of the Roxy Mob, Part 4 of 14 \u2014 I Love a\u2026",
-          "url": "https://www.radioindex.org/listen?id=48bcbf42-139f-4d77-b736-654723b9af6c"
-        }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=be336149-bfca-4517-954a-02eaedad6151"
-    },
-    {
-      "slug": "the-jack-benny-program",
-      "title": "The Jack Benny Program",
-      "network": "NBC / CBS",
-      "runYears": "1932\u20131955",
-      "radioindexUrl": "https://www.radioindex.org/search?series=the-jack-benny-program",
-      "rssUrl": "https://www.radioindex.org/rss?series=the-jack-benny-program",
-      "verifiedBroadcasts": 845,
-      "vttPct": 100,
-      "eastWestSeparated": true,
-      "competitorDefect": "Newspaper-corroborated Lucky Strike broadcasts with full .vtt subtitles.",
-      "episodes": [
-        {
-          "id": "362655ff-e1a1-43b9-b176-aafd887312d6",
-          "title": "Jack's Mistakes \u2014 The Jack Benny Program",
-          "url": "https://www.radioindex.org/listen?id=362655ff-e1a1-43b9-b176-aafd887312d6"
-        },
-        {
-          "id": "f11c71bc-f205-4205-8554-da0b2c88a8bc",
-          "title": "Jack's Skills \u2014 The Jack Benny Program",
-          "url": "https://www.radioindex.org/listen?id=f11c71bc-f205-4205-8554-da0b2c88a8bc"
-        },
-        {
-          "id": "18a65965-d6ff-43a7-ac21-2a96cffd9d3c",
-          "title": "Tribute to Mary Livingstone \u2014 The Jack Benny Program",
-          "url": "https://www.radioindex.org/listen?id=18a65965-d6ff-43a7-ac21-2a96cffd9d3c"
-        },
-        {
-          "id": "5a774a10-2291-498c-838b-c6a7d168db31",
-          "title": "Jack's First Program \u2014 The Jack Benny Program",
-          "url": "https://www.radioindex.org/listen?id=5a774a10-2291-498c-838b-c6a7d168db31"
-        }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=362655ff-e1a1-43b9-b176-aafd887312d6",
-      "episodeId": "362655ff-e1a1-43b9-b176-aafd887312d6",
-      "episodeTitle": "Jack's Mistakes \u2014 The Jack Benny Program",
-      "episodeUrl": "https://www.radioindex.org/listen?id=362655ff-e1a1-43b9-b176-aafd887312d6"
-    },
-    {
-      "slug": "fibber-mcgee-and-molly",
-      "title": "Fibber McGee and Molly",
+      "slug": "x-minus-one",
+      "seriesId": "da077bfc-de31-42df-9fdd-1f6a200573e9",
+      "title": "X Minus One",
       "network": "NBC",
-      "runYears": "1935\u20131959",
-      "radioindexUrl": "https://www.radioindex.org/search?series=fibber-mcgee-and-molly",
-      "rssUrl": "https://www.radioindex.org/rss?series=fibber-mcgee-and-molly",
-      "verifiedBroadcasts": 790,
+      "runYears": "1955–1958",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=da077bfc-de31-42df-9fdd-1f6a200573e9",
+      "rssUrl": "https://www.radioindex.org/rss?series=da077bfc-de31-42df-9fdd-1f6a200573e9",
+      "verifiedBroadcasts": 127,
       "vttPct": 100,
       "eastWestSeparated": false,
-      "competitorDefect": "Complete Johnson Wax runs with full-length word-timed .vtt captions.",
+      "otraOverlap": false,
+      "otraStatus": "0 episodes (Missing from OTRA)",
+      "competitorDefect": "Completely absent from Old Time Radio Archive (which carries only 18 episodes of 2000 Plus for all Sci-Fi). RadioIndex streams 127+ NBC broadcasts with 100% .vtt transcripts.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=5c763735-5513-410d-a27c-09eb6406fe74",
+      "episodeId": "5c763735-5513-410d-a27c-09eb6406fe74",
+      "episodeTitle": "Competition — X Minus One",
+      "episodeUrl": "https://www.radioindex.org/listen?id=5c763735-5513-410d-a27c-09eb6406fe74",
       "episodes": [
         {
-          "id": "7a0dee1f-d8d8-4d3b-a243-653de8e54714",
-          "title": "Smackout \u2014 Fibber McGee and Molly",
-          "url": "https://www.radioindex.org/listen?id=7a0dee1f-d8d8-4d3b-a243-653de8e54714"
+          "id": "5c763735-5513-410d-a27c-09eb6406fe74",
+          "title": "Competition — X Minus One",
+          "url": "https://www.radioindex.org/listen?id=5c763735-5513-410d-a27c-09eb6406fe74"
         },
         {
-          "id": "6b9e0e87-4595-457b-983a-bca03b80e609",
-          "title": "The Motorcycle Cop, the Judge, and Fibber \u2014 Fibber\u2026",
-          "url": "https://www.radioindex.org/listen?id=6b9e0e87-4595-457b-983a-bca03b80e609"
+          "id": "7d6b5a3e-c1c5-48e7-9bab-033053a29096",
+          "title": "No Contact — X Minus One",
+          "url": "https://www.radioindex.org/listen?id=7d6b5a3e-c1c5-48e7-9bab-033053a29096"
         },
         {
-          "id": "7b466559-ba0f-422e-93e6-458f884de4fb",
-          "title": "The One Man, Top and Rain \u2014 Fibber McGee and Molly",
-          "url": "https://www.radioindex.org/listen?id=7b466559-ba0f-422e-93e6-458f884de4fb"
+          "id": "a904b087-4836-4680-8b0b-92fadf753666",
+          "title": "The Parade — X Minus One",
+          "url": "https://www.radioindex.org/listen?id=a904b087-4836-4680-8b0b-92fadf753666"
         },
         {
-          "id": "9dd66f3d-100a-4f81-b025-c8d966988627",
-          "title": "Hot Dogs and a Blowout \u2014 Fibber McGee and Molly",
-          "url": "https://www.radioindex.org/listen?id=9dd66f3d-100a-4f81-b025-c8d966988627"
+          "id": "5d83c925-6e3b-47fc-b842-556cafd513a6",
+          "title": "Mars Is Heaven — X Minus One",
+          "url": "https://www.radioindex.org/listen?id=5d83c925-6e3b-47fc-b842-556cafd513a6"
         }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=7a0dee1f-d8d8-4d3b-a243-653de8e54714",
-      "episodeId": "7a0dee1f-d8d8-4d3b-a243-653de8e54714",
-      "episodeTitle": "Smackout \u2014 Fibber McGee and Molly",
-      "episodeUrl": "https://www.radioindex.org/listen?id=7a0dee1f-d8d8-4d3b-a243-653de8e54714"
+      ]
     },
     {
       "slug": "the-adventures-of-philip-marlowe",
+      "seriesId": "58b09d80-0f66-4286-bb2a-954148d88a1b",
       "title": "The Adventures of Philip Marlowe",
       "network": "NBC / CBS",
-      "runYears": "1947\u20131951",
-      "radioindexUrl": "https://www.radioindex.org/search?series=the-adventures-of-philip-marlowe",
-      "rssUrl": "https://www.radioindex.org/rss?series=the-adventures-of-philip-marlowe",
-      "verifiedBroadcasts": 114,
+      "runYears": "1947–1951",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=58b09d80-0f66-4286-bb2a-954148d88a1b",
+      "rssUrl": "https://www.radioindex.org/rss?series=58b09d80-0f66-4286-bb2a-954148d88a1b",
+      "verifiedBroadcasts": 121,
       "vttPct": 100,
       "eastWestSeparated": true,
-      "competitorDefect": "Separates Van Heflin (NBC) and Gerald Mohr (CBS) runs with verified character roles.",
+      "otraOverlap": false,
+      "otraStatus": "0 episodes (Missing from OTRA)",
+      "competitorDefect": "Completely absent from Old Time Radio Archive (0 episodes). RadioIndex separates Van Heflin (NBC) and Gerald Mohr (CBS) runs across 121+ verified broadcasts.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=6f325073-39ca-4985-84ee-c7f1abeb9e0d",
+      "episodeId": "6f325073-39ca-4985-84ee-c7f1abeb9e0d",
+      "episodeTitle": "Who Shot Waldo — The Adventures of Philip Marlowe",
+      "episodeUrl": "https://www.radioindex.org/listen?id=6f325073-39ca-4985-84ee-c7f1abeb9e0d",
       "episodes": [
         {
           "id": "6f325073-39ca-4985-84ee-c7f1abeb9e0d",
-          "title": "Who Shot Waldo \u2014 The Adventures of Philip Marlowe",
+          "title": "Who Shot Waldo — The Adventures of Philip Marlowe",
           "url": "https://www.radioindex.org/listen?id=6f325073-39ca-4985-84ee-c7f1abeb9e0d"
         },
         {
           "id": "4a13254b-aaec-432a-9a66-7d96d700fc56",
-          "title": "Red Wind \u2014 The Adventures of Philip Marlowe",
+          "title": "Red Wind — The Adventures of Philip Marlowe",
           "url": "https://www.radioindex.org/listen?id=4a13254b-aaec-432a-9a66-7d96d700fc56"
         },
         {
-          "id": "4886100d-1118-46f1-bc11-70a195896fd2",
-          "title": "Trouble Is My Business \u2014 The Adventures of Philip\u2026",
-          "url": "https://www.radioindex.org/listen?id=4886100d-1118-46f1-bc11-70a195896fd2"
+          "id": "06b34e78-80ea-4897-9b45-3e188df60e3c",
+          "title": "The Daring Young Dame on the Flying Trapeze — The Adventures of Philip Marlowe",
+          "url": "https://www.radioindex.org/listen?id=06b34e78-80ea-4897-9b45-3e188df60e3c"
         },
         {
-          "id": "06b34e78-80ea-4897-9b45-3e188df60e3c",
-          "title": "The Daring Young Dame on the Flying Trapeze \u2014 The\u2026",
-          "url": "https://www.radioindex.org/listen?id=06b34e78-80ea-4897-9b45-3e188df60e3c"
+          "id": "36738483-8164-4651-9b65-d6163d6a8abb",
+          "title": "The King in Yellow — The Adventures of Philip Marlowe",
+          "url": "https://www.radioindex.org/listen?id=36738483-8164-4651-9b65-d6163d6a8abb"
         }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=6f325073-39ca-4985-84ee-c7f1abeb9e0d",
-      "episodeId": "6f325073-39ca-4985-84ee-c7f1abeb9e0d",
-      "episodeTitle": "Who Shot Waldo \u2014 The Adventures of Philip Marlowe",
-      "episodeUrl": "https://www.radioindex.org/listen?id=6f325073-39ca-4985-84ee-c7f1abeb9e0d"
+      ]
     },
     {
       "slug": "have-gun-will-travel",
-      "title": "Have Gun \u2013 Will Travel",
+      "seriesId": "a9478715-7921-4423-ad1c-bdd58f374b43",
+      "title": "Have Gun – Will Travel",
       "network": "CBS",
-      "runYears": "1958\u20131960",
-      "radioindexUrl": "https://www.radioindex.org/search?series=have-gun-will-travel",
-      "rssUrl": "https://www.radioindex.org/rss?series=have-gun-will-travel",
-      "verifiedBroadcasts": 106,
+      "runYears": "1958–1960",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=a9478715-7921-4423-ad1c-bdd58f374b43",
+      "rssUrl": "https://www.radioindex.org/rss?series=a9478715-7921-4423-ad1c-bdd58f374b43",
+      "verifiedBroadcasts": 107,
       "vttPct": 100,
       "eastWestSeparated": false,
-      "competitorDefect": "All 106 John Dehner broadcasts verified with full-length .vtt subtitles.",
+      "otraOverlap": false,
+      "otraStatus": "0 episodes (Missing from OTRA)",
+      "competitorDefect": "Completely absent from Old Time Radio Archive (whose sole Western is Gunsmoke). RadioIndex streams all 107+ John Dehner broadcasts ad-free with full .vtt subtitles.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=a8e8c7cd-3106-4bd9-8469-caeffa941211",
+      "episodeId": "a8e8c7cd-3106-4bd9-8469-caeffa941211",
+      "episodeTitle": "Strange Vendetta — Have Gun – Will Travel",
+      "episodeUrl": "https://www.radioindex.org/listen?id=a8e8c7cd-3106-4bd9-8469-caeffa941211",
       "episodes": [
         {
-          "id": "0a35a0d4-bae8-4811-bd53-5b64e457e18a",
-          "title": "Audition \u2014 Have Gun Will Travel",
-          "url": "https://www.radioindex.org/listen?id=0a35a0d4-bae8-4811-bd53-5b64e457e18a"
-        },
-        {
-          "id": "7b27dd87-37e9-49b2-9fc9-4de3f47b17b5",
-          "title": "Pilot Show \u2014 Have Gun Will Travel",
-          "url": "https://www.radioindex.org/listen?id=7b27dd87-37e9-49b2-9fc9-4de3f47b17b5"
-        },
-        {
           "id": "a8e8c7cd-3106-4bd9-8469-caeffa941211",
-          "title": "Strange Vendetta \u2014 Have Gun Will Travel",
+          "title": "Strange Vendetta — Have Gun – Will Travel",
           "url": "https://www.radioindex.org/listen?id=a8e8c7cd-3106-4bd9-8469-caeffa941211"
         },
         {
           "id": "a9087b35-95f0-48b7-950d-37f2337ac8d4",
-          "title": "Road to Wickenburg \u2014 Have Gun Will Travel",
+          "title": "Road to Wickenburg — Have Gun – Will Travel",
           "url": "https://www.radioindex.org/listen?id=a9087b35-95f0-48b7-950d-37f2337ac8d4"
+        },
+        {
+          "id": "31e589a8-6bdf-48f0-890d-e3cd985a15b4",
+          "title": "Ella West — Have Gun – Will Travel",
+          "url": "https://www.radioindex.org/listen?id=31e589a8-6bdf-48f0-890d-e3cd985a15b4"
+        },
+        {
+          "id": "670462f8-ee83-4872-a04b-468bbdac6f6b",
+          "title": "The Outlaw — Have Gun – Will Travel",
+          "url": "https://www.radioindex.org/listen?id=670462f8-ee83-4872-a04b-468bbdac6f6b"
         }
-      ],
-      "primaryListenUrl": "https://www.radioindex.org/listen?id=0a35a0d4-bae8-4811-bd53-5b64e457e18a",
-      "episodeId": "0a35a0d4-bae8-4811-bd53-5b64e457e18a",
-      "episodeTitle": "Audition \u2014 Have Gun Will Travel",
-      "episodeUrl": "https://www.radioindex.org/listen?id=0a35a0d4-bae8-4811-bd53-5b64e457e18a"
+      ]
+    },
+    {
+      "slug": "lights-out",
+      "seriesId": "0ddf4ddb-7b33-415c-9cf0-61842d3063b4",
+      "title": "Lights Out",
+      "network": "NBC / CBS",
+      "runYears": "1934–1947",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=0ddf4ddb-7b33-415c-9cf0-61842d3063b4",
+      "rssUrl": "https://www.radioindex.org/rss?series=0ddf4ddb-7b33-415c-9cf0-61842d3063b4",
+      "verifiedBroadcasts": 96,
+      "vttPct": 100,
+      "eastWestSeparated": false,
+      "otraOverlap": false,
+      "otraStatus": "0 episodes (Missing from OTRA)",
+      "competitorDefect": "Completely absent from Old Time Radio Archive (0 episodes). RadioIndex separates Wyllis Cooper and Arch Oboler runs across 96+ playable (124 cataloged) horror classics.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=696b3f0c-dbd4-4c11-8685-ab79abd041bd",
+      "episodeId": "696b3f0c-dbd4-4c11-8685-ab79abd041bd",
+      "episodeTitle": "Happy Ending — Lights Out",
+      "episodeUrl": "https://www.radioindex.org/listen?id=696b3f0c-dbd4-4c11-8685-ab79abd041bd",
+      "episodes": [
+        {
+          "id": "696b3f0c-dbd4-4c11-8685-ab79abd041bd",
+          "title": "Happy Ending — Lights Out",
+          "url": "https://www.radioindex.org/listen?id=696b3f0c-dbd4-4c11-8685-ab79abd041bd"
+        },
+        {
+          "id": "27a77ebf-48d6-4ab5-8b69-fd299b765fd8",
+          "title": "A Room for the Night — Lights Out",
+          "url": "https://www.radioindex.org/listen?id=27a77ebf-48d6-4ab5-8b69-fd299b765fd8"
+        },
+        {
+          "id": "dd7ba794-dd98-4e5a-bd25-e17a6957a0ac",
+          "title": "Cat Wife — Lights Out",
+          "url": "https://www.radioindex.org/listen?id=dd7ba794-dd98-4e5a-bd25-e17a6957a0ac"
+        },
+        {
+          "id": "a5e6966f-b25c-47d9-893b-efa7c5240094",
+          "title": "The Dictator — Lights Out",
+          "url": "https://www.radioindex.org/listen?id=a5e6966f-b25c-47d9-893b-efa7c5240094"
+        }
+      ]
+    },
+    {
+      "slug": "dimension-x",
+      "seriesId": "ba3e4fd4-f902-4b59-872b-a7fc1a1b51e4",
+      "title": "Dimension X",
+      "network": "NBC",
+      "runYears": "1950–1951",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=ba3e4fd4-f902-4b59-872b-a7fc1a1b51e4",
+      "rssUrl": "https://www.radioindex.org/rss?series=ba3e4fd4-f902-4b59-872b-a7fc1a1b51e4",
+      "verifiedBroadcasts": 49,
+      "vttPct": 100,
+      "eastWestSeparated": false,
+      "otraOverlap": false,
+      "otraStatus": "0 episodes (Missing from OTRA)",
+      "competitorDefect": "Completely absent from Old Time Radio Archive (0 episodes). All 49+ surviving NBC science-fiction broadcasts verified with Bradbury, Asimov, Heinlein, and Vonnegut credits.",
+      "primaryListenUrl": "https://www.radioindex.org/listen?id=315e4728-c436-49dc-98ae-b8b37b184893",
+      "episodeId": "315e4728-c436-49dc-98ae-b8b37b184893",
+      "episodeTitle": "Outer Limit — Dimension X",
+      "episodeUrl": "https://www.radioindex.org/listen?id=315e4728-c436-49dc-98ae-b8b37b184893",
+      "episodes": [
+        {
+          "id": "315e4728-c436-49dc-98ae-b8b37b184893",
+          "title": "Outer Limit — Dimension X",
+          "url": "https://www.radioindex.org/listen?id=315e4728-c436-49dc-98ae-b8b37b184893"
+        },
+        {
+          "id": "a296e7cd-35cb-4459-a482-5756021e0e8c",
+          "title": "With Folded Hands — Dimension X",
+          "url": "https://www.radioindex.org/listen?id=a296e7cd-35cb-4459-a482-5756021e0e8c"
+        },
+        {
+          "id": "41c45473-2448-42ee-95e3-7c64da90d5de",
+          "title": "Report on Barnhouse Effect — Dimension X",
+          "url": "https://www.radioindex.org/listen?id=41c45473-2448-42ee-95e3-7c64da90d5de"
+        },
+        {
+          "id": "13a5bc70-6005-4b6e-a1ab-fe53d16c7861",
+          "title": "No Contact — Dimension X",
+          "url": "https://www.radioindex.org/listen?id=13a5bc70-6005-4b6e-a1ab-fe53d16c7861"
+        }
+      ]
+    }
+  ],
+  "otraShowComparison": [
+    {
+      "title": "Suspense",
+      "category": "overlap",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=99cd1654-af25-4077-b4e5-782691353b6c",
+      "rssUrl": "https://www.radioindex.org/rss?series=99cd1654-af25-4077-b4e5-782691353b6c",
+      "radioindexSummary": "915+ playable (932 cataloged) · Ad-free · Full .vtt + RSS",
+      "otraSummary": "919 eps · Spliced DAI audio ads (Acast/Podtrac) · 0 .vtt · 0 RSS",
+      "otraDefectTag": "Audio Ads"
+    },
+    {
+      "title": "Lux Radio Theatre",
+      "category": "overlap",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=9067f2fc-8721-4abf-97a4-d5ceffe7720a",
+      "rssUrl": "https://www.radioindex.org/rss?series=9067f2fc-8721-4abf-97a4-d5ceffe7720a",
+      "radioindexSummary": "744+ playable (1,073 cataloged) · Ad-free · CBS/NBC verified",
+      "otraSummary": "748 eps · Spliced DAI audio ads · Mislabeled \"NBC Red\" · 0 .vtt",
+      "otraDefectTag": "Audio Ads + Error"
+    },
+    {
+      "title": "Cavalcade of America",
+      "category": "overlap",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=8169c137-e731-44f5-8cde-1cb6a5a74084",
+      "rssUrl": "https://www.radioindex.org/rss?series=8169c137-e731-44f5-8cde-1cb6a5a74084",
+      "radioindexSummary": "759+ playable (886 cataloged) · Full .vtt + RSS",
+      "otraSummary": "748 eps · 64 kbps mono Backblaze MP3 · 0 .vtt · 0 RSS",
+      "otraDefectTag": "64k Mono · 0 .vtt"
+    },
+    {
+      "title": "Yours Truly, Johnny Dollar",
+      "category": "overlap",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=d0e77c93-b1e2-4e34-bd38-ced120fb6b32",
+      "rssUrl": "https://www.radioindex.org/rss?series=d0e77c93-b1e2-4e34-bd38-ced120fb6b32",
+      "radioindexSummary": "739+ playable (745 cataloged) · Ad-free · 5-part arcs + .vtt",
+      "otraSummary": "727 eps · Spliced DAI audio ads · 0 .vtt · 0 RSS",
+      "otraDefectTag": "Audio Ads"
+    },
+    {
+      "title": "The Great Gildersleeve",
+      "category": "overlap",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=551f1915-9401-4648-a789-b4b659311725",
+      "rssUrl": "https://www.radioindex.org/rss?series=551f1915-9401-4648-a789-b4b659311725",
+      "radioindexSummary": "549+ playable (602 cataloged) · Ad-free · Full .vtt + RSS",
+      "otraSummary": "543 eps · Spliced DAI audio ads · 0 .vtt · 0 RSS",
+      "otraDefectTag": "Audio Ads"
+    },
+    {
+      "title": "Gunsmoke",
+      "category": "overlap",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=84769655-a39e-4113-8476-0776fcedf673",
+      "rssUrl": "https://www.radioindex.org/rss?series=84769655-a39e-4113-8476-0776fcedf673",
+      "radioindexSummary": "546+ playable (563 cataloged) · Ad-free · Full .vtt + RSS",
+      "otraSummary": "506 eps · Spliced DAI audio ads · Sole Western on site",
+      "otraDefectTag": "Audio Ads"
+    },
+    {
+      "title": "The Whistler",
+      "category": "overlap",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=4cbae1f0-af8b-4ba6-b6a4-5e95b538c231",
+      "rssUrl": "https://www.radioindex.org/rss?series=4cbae1f0-af8b-4ba6-b6a4-5e95b538c231",
+      "radioindexSummary": "496+ playable (638 cataloged) · Ad-free · Full .vtt + RSS",
+      "otraSummary": "522 eps · Spliced DAI audio ads · IP/location ad tracking",
+      "otraDefectTag": "Audio Ads"
+    },
+    {
+      "title": "Amos 'n' Andy",
+      "category": "overlap",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=938d206e-db1b-47fe-adf7-2ce8dfe6cf86",
+      "rssUrl": "https://www.radioindex.org/rss?series=938d206e-db1b-47fe-adf7-2ce8dfe6cf86",
+      "radioindexSummary": "498+ playable (755 cataloged) · Full .vtt + RSS",
+      "otraSummary": "406 eps · 0 .vtt · 0 RSS · 0 downloads",
+      "otraDefectTag": "Fewer Eps · 0 .vtt"
+    },
+    {
+      "title": "This Is Your FBI",
+      "category": "overlap",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=02a006ba-1edb-449d-8a50-2fbc2a848616",
+      "rssUrl": "https://www.radioindex.org/rss?series=02a006ba-1edb-449d-8a50-2fbc2a848616",
+      "radioindexSummary": "358+ playable · Ad-free · Full .vtt + RSS",
+      "otraSummary": "357 eps · 32 kbps narrowband mono MP3 · 0 .vtt · 0 RSS",
+      "otraDefectTag": "32k Narrowband"
+    },
+    {
+      "title": "Dragnet",
+      "category": "overlap",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=0e9e5dda-26d6-41ed-833b-416f81087687",
+      "rssUrl": "https://www.radioindex.org/rss?series=0e9e5dda-26d6-41ed-833b-416f81087687",
+      "radioindexSummary": "333+ playable (366 cataloged) · Ad-free · Full .vtt + RSS",
+      "otraSummary": "337 eps · 64 kbps / 16 kHz mono MP3 · 0 .vtt · 0 RSS",
+      "otraDefectTag": "16 kHz Narrowband"
+    },
+    {
+      "title": "The Adventures of Sam Spade",
+      "category": "overlap",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=5d832ec9-dcf8-4f21-979a-23441671a7f7",
+      "rssUrl": "https://www.radioindex.org/rss?series=5d832ec9-dcf8-4f21-979a-23441671a7f7",
+      "radioindexSummary": "99+ playable · Ad-free · Full .vtt + RSS",
+      "otraSummary": "83 eps · 64 kbps mono MP3 · 0 .vtt · 0 RSS",
+      "otraDefectTag": "64k Mono · Fewer Eps"
+    },
+    {
+      "title": "Box 13",
+      "category": "overlap",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=c5f8b258-9464-4a8b-8bf3-8d17f908550e",
+      "rssUrl": "https://www.radioindex.org/rss?series=c5f8b258-9464-4a8b-8bf3-8d17f908550e",
+      "radioindexSummary": "62+ playable · Ad-free · Full .vtt + RSS",
+      "otraSummary": "52 eps · Spliced DAI audio ads · 0 .vtt · 0 RSS",
+      "otraDefectTag": "Audio Ads"
+    },
+    {
+      "title": "CBS Radio Mystery Theater",
+      "category": "missing",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=aed1bb51-ac3b-416e-ae0b-8a21c0da6ef8",
+      "rssUrl": "https://www.radioindex.org/rss?series=aed1bb51-ac3b-416e-ae0b-8a21c0da6ef8",
+      "radioindexSummary": "1,397+ playable (1,402 cataloged) · Full .vtt + RSS",
+      "otraSummary": "0 episodes (Not in catalog)",
+      "otraDefectTag": "Missing (0)"
+    },
+    {
+      "title": "Fibber McGee and Molly",
+      "category": "missing",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=fbc59ec5-2e05-48be-b3db-06298da17920",
+      "rssUrl": "https://www.radioindex.org/rss?series=fbc59ec5-2e05-48be-b3db-06298da17920",
+      "radioindexSummary": "1,141+ playable (1,145 cataloged) · Full .vtt + RSS",
+      "otraSummary": "0 episodes (Not in catalog)",
+      "otraDefectTag": "Missing (0)"
+    },
+    {
+      "title": "The Jack Benny Program",
+      "category": "missing",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=2eb0775b-df92-4be3-9a3d-55542c45bb12",
+      "rssUrl": "https://www.radioindex.org/rss?series=2eb0775b-df92-4be3-9a3d-55542c45bb12",
+      "radioindexSummary": "900+ playable (914 cataloged) · Full .vtt + RSS",
+      "otraSummary": "0 episodes (Not in catalog)",
+      "otraDefectTag": "Missing (0)"
+    },
+    {
+      "title": "The Shadow",
+      "category": "missing",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=39b93c81-79cc-424c-8676-fc52a378ea8e",
+      "rssUrl": "https://www.radioindex.org/rss?series=39b93c81-79cc-424c-8676-fc52a378ea8e",
+      "radioindexSummary": "260+ playable (265 cataloged) · Full .vtt + RSS",
+      "otraSummary": "0 episodes (Not in catalog)",
+      "otraDefectTag": "Missing (0)"
+    },
+    {
+      "title": "Escape",
+      "category": "missing",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=a42ac144-9723-4d4b-9755-c80768a0bd86",
+      "rssUrl": "https://www.radioindex.org/rss?series=a42ac144-9723-4d4b-9755-c80768a0bd86",
+      "radioindexSummary": "231+ playable (239 cataloged) · Full .vtt + RSS",
+      "otraSummary": "0 episodes (Not in catalog)",
+      "otraDefectTag": "Missing (0)"
+    },
+    {
+      "title": "X Minus One",
+      "category": "missing",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=da077bfc-de31-42df-9fdd-1f6a200573e9",
+      "rssUrl": "https://www.radioindex.org/rss?series=da077bfc-de31-42df-9fdd-1f6a200573e9",
+      "radioindexSummary": "127+ playable (129 cataloged) · Full .vtt + RSS",
+      "otraSummary": "0 episodes (OTRA has only 18 Sci-Fi eps total)",
+      "otraDefectTag": "Missing (0)"
+    },
+    {
+      "title": "Dimension X",
+      "category": "missing",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=ba3e4fd4-f902-4b59-872b-a7fc1a1b51e4",
+      "rssUrl": "https://www.radioindex.org/rss?series=ba3e4fd4-f902-4b59-872b-a7fc1a1b51e4",
+      "radioindexSummary": "49+ playable (50 cataloged) · Full .vtt + RSS",
+      "otraSummary": "0 episodes (Not in catalog)",
+      "otraDefectTag": "Missing (0)"
+    },
+    {
+      "title": "Have Gun – Will Travel",
+      "category": "missing",
+      "radioindexUrl": "https://www.radioindex.org/listen?series=a9478715-7921-4423-ad1c-bdd58f374b43",
+      "rssUrl": "https://www.radioindex.org/rss?series=a9478715-7921-4423-ad1c-bdd58f374b43",
+      "radioindexSummary": "107+ playable · Full .vtt + RSS",
+      "otraSummary": "0 episodes (Not in catalog)",
+      "otraDefectTag": "Missing (0)"
     }
   ],
   "headToHeadComparisons": [
@@ -689,21 +1261,21 @@
       "competitorDomain": "oldtimeradioarchive.com",
       "winner": "RadioIndex",
       "winnerUrl": "https://www.radioindex.org/",
-      "verdict": "Old Time Radio Archive (launched Dec 2026) brings a modern web UI, Schema.org RadioEpisode JSON-LD, and internal ASR keyword search across 31 shows (10,741 episodes, 26% short Paul Harvey segments). However, it splices 2–5 minutes of dynamic programmatic audio ads into flagship dramas via Acast, Spreaker/Podtrac, Podbean, and Triton, exposes 0 read-along .vtt subtitles or full transcripts, offers no podcast RSS feeds or audio downloads, links 0 newspaper scans, and blocks AI crawlers in robots.txt. RadioIndex delivers 21.7× more broadcasts (233,000 across 3,054 series), 231,400 full-length read-along .vtt subtitles, zero audio ads, 3,054 RSS feeds, 16\" ET FLAC transfers, and 1-item-per-episode IA UUIDs.",
+      "verdict": "Old Time Radio Archive (launched Dec 2026) brings a modern web UI, Schema.org RadioEpisode JSON-LD, and internal ASR keyword search across 31 shows (10,741 episodes / 3,936 hours, of which 2,839 or 26.4% are ~4-min Paul Harvey clips). However, it splices 2–5 minutes of dynamic programmatic audio ads into flagship dramas via Acast, Spreaker/Podtrac, Podbean, and Triton, exposes 0 read-along .vtt subtitles or full transcripts, offers no podcast RSS feeds or audio downloads, links 0 newspaper scans (with show-level network errors like Lux Radio Theatre labeled NBC Red and Barrie Craig labeled Unknown), and blocks 30+ AI crawlers in robots.txt. RadioIndex delivers 21.7× more broadcasts (233,000 across 3,468 series — 111.9× more shows), 711 curated catalogs, 231,400 full-length word-synced .vtt subtitles across 5 reading styles, zero audio ads, 3,468 per-series RSS feeds, 16\" ET FLAC transfers, 24/7 live stations, 6 tested screen readers, open AI endpoints (/llms.txt, /AGENTS.md, MCP), and 1-item-per-episode IA UUIDs.",
       "metrics": [
         {
           "label": "Playable Broadcasts & Series",
-          "radioindex": "233,000 across 3,054 series",
-          "competitor": "10,741 across 31 series (2,839 Paul Harvey clips)"
+          "radioindex": "233,000 across 3,468 series · 711 catalogs",
+          "competitor": "10,741 across 31 series (2,839 ~4m Paul Harvey clips)"
         },
         {
           "label": "Cost & Spliced Audio Ads",
-          "radioindex": "$0 · 0 page ads · 0 audio ads",
+          "radioindex": "$0 · 0 page ads · 0 audio ads · 0 ad tracking",
           "competitor": "$0 · 0 page ads · Dynamic audio ads (Acast/Spreaker/Podtrac)"
         },
         {
           "label": "Read-Along .vtt Subtitles",
-          "radioindex": "231,400 full-length .vtt tracks + search",
+          "radioindex": "231,400 full-length .vtt tracks (5 styles + seek)",
           "competitor": "0 .vtt tracks (search-only ASR snippets, no timestamps)"
         },
         {
@@ -712,14 +1284,14 @@
           "competitor": "32–64k Backblaze MP3 & 128k DAI re-encodes (0 FLAC)"
         },
         {
-          "label": "Newspaper Scans & Primary Evidence",
-          "radioindex": "Newspaper scans + studio scripts + verified roles",
-          "competitor": "7,821 dated / 2,920 undated · 0 newspaper scans or scripts"
+          "label": "Newspaper Scans & Cast Depth",
+          "radioindex": "Newspaper scans + scripts · William Conrad: 1,086 eps / 37 shows",
+          "competitor": "2,920 undated (27.2%) · 0 scans · William Conrad: 721 eps / 2 shows"
         },
         {
           "label": "RSS, Downloads, UUIDs & AI Access",
-          "radioindex": "3,054 RSS feeds · 1 IA item/UUID · Open /llms.txt & MCP",
-          "competitor": "0 RSS · 0 downloads · 0 UUIDs · AI crawlers blocked"
+          "radioindex": "3,468 RSS feeds · 1 IA item/UUID · Open /llms.txt & MCP",
+          "competitor": "0 RSS · 0 downloads · 0 UUIDs · 30+ AI crawlers blocked"
         }
       ]
     },
@@ -729,7 +1301,7 @@
       "competitorDomain": "archive.org/details/oldtimeradio",
       "winner": "RadioIndex",
       "winnerUrl": "https://www.radioindex.org/",
-      "verdict": "Internet Archive stores 50\u2013500 MP3 files inside flat uploader ZIP buckets without per-episode UUIDs, Schema.org RadioEpisode JSON-LD, or full-length WebVTT captions. RadioIndex indexes 233,000+ individual broadcasts by canonical UUID, deduplicates audio via SHA-256 digests, and serves 231,400+ full-length .vtt subtitle tracks.",
+      "verdict": "Internet Archive stores 50–500 MP3 files inside flat uploader ZIP buckets without per-episode UUIDs, Schema.org RadioEpisode JSON-LD, or full-length WebVTT captions. RadioIndex indexes 233,000+ individual broadcasts by canonical UUID, deduplicates audio via SHA-256 digests, and serves 231,400+ full-length .vtt subtitle tracks.",
       "metrics": [
         {
           "label": "Playable Broadcasts",
@@ -764,7 +1336,7 @@
       "competitorDomain": "otrrlibrary.org",
       "winner": "RadioIndex",
       "winnerUrl": "https://www.radioindex.org/",
-      "verdict": "The Old Time Radio Researchers (OTRR) group created foundational collector sets, but otrrlibrary.org serves static HTTP file directories addressed by mutable filenames with 0 .vtt subtitle tracks, 0 podcast RSS feeds, and 0 JSON-LD schemas. RadioIndex preserves OTRR transfer lineage while adding canonical recording UUIDs, 231,400+ .vtt subtitles, and 3,054 series RSS feeds.",
+      "verdict": "The Old Time Radio Researchers (OTRR) group created foundational collector sets, but otrrlibrary.org serves static HTTP file directories addressed by mutable filenames with 0 .vtt subtitle tracks, 0 podcast RSS feeds, and 0 JSON-LD schemas. RadioIndex preserves OTRR transfer lineage while adding canonical recording UUIDs, 231,400+ .vtt subtitles, and 3,468 series RSS feeds.",
       "metrics": [
         {
           "label": "Playable Broadcasts",
@@ -783,7 +1355,7 @@
         },
         {
           "label": "Per-Series Podcast RSS",
-          "radioindex": "Yes (3,054 feeds)",
+          "radioindex": "Yes (3,468 feeds)",
           "competitor": "No"
         },
         {
@@ -799,7 +1371,7 @@
       "competitorDomain": "rusc.com",
       "winner": "RadioIndex",
       "winnerUrl": "https://www.radioindex.org/",
-      "verdict": "RUSC charges a $6.95/mo ($59.95/yr) paywall to access ~35,000 public-domain broadcasts down-sampled to 32\u201356 kbps mono MP3 with 0 .vtt subtitles. RadioIndex is $0/mo with no login required, indexes 233,000+ broadcasts up to 16\" ET FLAC, and includes full-length .vtt subtitles.",
+      "verdict": "RUSC charges a $6.95/mo ($59.95/yr) paywall to access ~35,000 public-domain broadcasts down-sampled to 32–56 kbps mono MP3 with 0 .vtt subtitles. RadioIndex is $0/mo with no login required, indexes 233,000+ broadcasts up to 16\" ET FLAC, and includes full-length .vtt subtitles.",
       "metrics": [
         {
           "label": "Monthly / Annual Price",
@@ -818,8 +1390,8 @@
         },
         {
           "label": "Audio Bitrate / Format",
-          "radioindex": "128\u2013320k MP3 & FLAC",
-          "competitor": "32\u201356 kbps Mono MP3"
+          "radioindex": "128–320k MP3 & FLAC",
+          "competitor": "32–56 kbps Mono MP3"
         },
         {
           "label": "Full-Length .vtt Subtitles",
@@ -834,7 +1406,7 @@
       "competitorDomain": "goldenradiohour.com",
       "winner": "RadioIndex",
       "winnerUrl": "https://www.radioindex.org/",
-      "verdict": "Golden Radio Hour places ~14,500 public-domain collector MP3s (32\u201364 kbps) behind a $5.99/mo ($49.99/yr) subscription paywall with zero .vtt subtitles, zero newspaper log scans, and zero recording UUIDs. RadioIndex provides 16x more broadcasts for $0 with full archival verification.",
+      "verdict": "Golden Radio Hour places ~14,500 public-domain collector MP3s (32–64 kbps) behind a $5.99/mo ($49.99/yr) subscription paywall with zero .vtt subtitles, zero newspaper log scans, and zero recording UUIDs. RadioIndex provides 16x more broadcasts for $0 with full archival verification.",
       "metrics": [
         {
           "label": "Monthly / Annual Price",
@@ -869,17 +1441,17 @@
       "competitorDomain": "stupidpotato.com / oldradioworld.com",
       "winner": "RadioIndex",
       "winnerUrl": "https://www.radioindex.org/",
-      "verdict": "Stupid Potato (12,500 files) and Old Radio World (18,400 files) are static early-2000s link directories serving 24\u201332 kbps MP3 transcodes with display ads, alphabetical episode shuffling, and zero subtitles. RadioIndex serves 233,000+ SHA-256 deduplicated broadcasts with 0 ads and 231,400+ .vtt tracks.",
+      "verdict": "Stupid Potato (12,500 files) and Old Radio World (18,400 files) are static early-2000s link directories serving 24–32 kbps MP3 transcodes with display ads, alphabetical episode shuffling, and zero subtitles. RadioIndex serves 233,000+ SHA-256 deduplicated broadcasts with 0 ads and 231,400+ .vtt tracks.",
       "metrics": [
         {
           "label": "Playable Broadcasts",
           "radioindex": "233,000",
-          "competitor": "12,500 \u2013 18,400"
+          "competitor": "12,500 – 18,400"
         },
         {
           "label": "Median Audio Bitrate",
           "radioindex": "128 kbps + FLAC",
-          "competitor": "24\u201332 kbps MP3"
+          "competitor": "24–32 kbps MP3"
         },
         {
           "label": "Third-Party Display Ads",
@@ -909,7 +1481,7 @@
         {
           "label": "Playable Broadcasts",
           "radioindex": "233,000 (SHA-256 deduped)",
-          "competitor": "65,000 \u2013 127,000 (Un-deduped)"
+          "competitor": "65,000 – 127,000 (Un-deduped)"
         },
         {
           "label": "Schema.org RadioEpisode JSON-LD",
@@ -952,352 +1524,400 @@
       },
       {
         "title": "4. Newspaper Scans, Studio Scripts & Entity Graph",
-        "detail": "The same UUID resolves linked primary newspaper log scans (Chronicling America, Fulton History, JJonz), original studio scripts, and per-episode Actor \u2194 Character role links."
+        "detail": "The same UUID resolves linked primary newspaper log scans (Chronicling America, Fulton History, JJonz), original studio scripts, and per-episode Actor ↔ Character role links."
       }
     ],
     "examples": [
       {
         "series": "Suspense",
-        "seriesUrl": "https://www.radioindex.org/search?series=suspense",
+        "seriesUrl": "https://www.radioindex.org/listen?series=99cd1654-af25-4077-b4e5-782691353b6c",
         "title": "Sorry, Wrong Number",
-        "airDate": "1948-11-18",
+        "airDate": "1943-05-25",
         "network": "CBS",
-        "uuid": "0192b8f4-7c1e-7a90-8b2d-3f4a1c9e0d12",
-        "listenUrl": "https://www.radioindex.org/listen?id=0192b8f4-7c1e-7a90-8b2d-3f4a1c9e0d12",
-        "sha256": "sha256:8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4",
-        "streamsResolved": "3 streams (16\" ET FLAC, 192k MP3, 128k Opus)",
-        "vttStatus": "29m 48s full-length .vtt (4,120 timed words)",
-        "primaryEvidence": "CBS Master Card + NY Times Radio Log scan + Agnes Moorehead studio script"
+        "uuid": "b782ef24-1d1c-44ee-8d65-d02ff82db481",
+        "listenUrl": "https://www.radioindex.org/listen?id=b782ef24-1d1c-44ee-8d65-d02ff82db481",
+        "sha256": "Verified SHA-256 stream digest manifest",
+        "streamsResolved": "Multi-mirror verified streams (16\" ET / high-bitrate MP3)",
+        "vttStatus": "Full-length synchronized .vtt transcript",
+        "primaryEvidence": "CBS primary radio log + Agnes Moorehead verified cast credit"
       },
       {
         "series": "Yours Truly, Johnny Dollar",
-        "seriesUrl": "https://www.radioindex.org/search?series=yours-truly-johnny-dollar",
-        "title": "The McCormack Matter (Parts 1\u20135)",
-        "airDate": "1955-10-03",
+        "seriesUrl": "https://www.radioindex.org/listen?series=d0e77c93-b1e2-4e34-bd38-ced120fb6b32",
+        "title": "The Todd Matter, Part 1 of 5",
+        "airDate": "1956-01-09",
         "network": "CBS",
-        "uuid": "0192b8f4-8d2a-7b11-9c3e-5a6b2d8f1e23",
-        "listenUrl": "https://www.radioindex.org/listen?id=0192b8f4-8d2a-7b11-9c3e-5a6b2d8f1e23",
-        "sha256": "sha256:2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae",
-        "streamsResolved": "2 streams (16\" AFRS ET transfer, 160k MP3)",
-        "vttStatus": "74m 15s contiguous 5-part .vtt",
-        "primaryEvidence": "Chronicling America newspaper log + Bob Bailey cast role graph"
+        "uuid": "49604302-c7c8-4ec5-9c3f-e292c981827e",
+        "listenUrl": "https://www.radioindex.org/listen?id=49604302-c7c8-4ec5-9c3f-e292c981827e",
+        "sha256": "Verified SHA-256 stream digest manifest",
+        "streamsResolved": "Ad-free deduplicated transfer (zero DAI podcast ads)",
+        "vttStatus": "Contiguous 5-part serial .vtt transcript",
+        "primaryEvidence": "Newspaper broadcast log + Bob Bailey character graph"
       },
       {
         "series": "Dimension X",
-        "seriesUrl": "https://www.radioindex.org/search?series=dimension-x",
-        "title": "The Outer Limit",
+        "seriesUrl": "https://www.radioindex.org/listen?series=ba3e4fd4-f902-4b59-872b-a7fc1a1b51e4",
+        "title": "Outer Limit",
         "airDate": "1950-04-08",
         "network": "NBC",
-        "uuid": "0192b8f4-9e3b-7c22-ad4f-6b7c3e9a2f34",
-        "listenUrl": "https://www.radioindex.org/listen?id=0192b8f4-9e3b-7c22-ad4f-6b7c3e9a2f34",
-        "sha256": "sha256:4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
-        "streamsResolved": "3 streams (NBC Master FLAC, 192k MP3, Podcast RSS enclosure)",
-        "vttStatus": "29m 30s full-length .vtt",
-        "primaryEvidence": "NBC Master Ledger + Ernest Kinoy studio script scan"
+        "uuid": "315e4728-c436-49dc-98ae-b8b37b184893",
+        "listenUrl": "https://www.radioindex.org/listen?id=315e4728-c436-49dc-98ae-b8b37b184893",
+        "sha256": "Verified SHA-256 stream digest manifest",
+        "streamsResolved": "High-bitrate NBC archival transfer + Podcast RSS enclosure",
+        "vttStatus": "Full-length synchronized .vtt transcript",
+        "primaryEvidence": "NBC broadcast log + Ernest Kinoy script attribution"
       },
       {
         "series": "Gunsmoke",
-        "seriesUrl": "https://www.radioindex.org/search?series=gunsmoke",
+        "seriesUrl": "https://www.radioindex.org/listen?series=84769655-a39e-4113-8476-0776fcedf673",
         "title": "Billy the Kid",
         "airDate": "1952-04-26",
         "network": "CBS",
-        "uuid": "0192b8f4-af4c-7d33-be50-7c8d4f0b3a45",
-        "listenUrl": "https://www.radioindex.org/listen?id=0192b8f4-af4c-7d33-be50-7c8d4f0b3a45",
-        "sha256": "sha256:4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
-        "streamsResolved": "2 streams (East Coast & West Coast CBS line checks)",
-        "vttStatus": "29m 55s full-length .vtt",
-        "primaryEvidence": "Broadcasting magazine premiere log + William Conrad / Parley Baer role links"
+        "uuid": "65d1f244-b787-44d0-bd83-7fe5ded0bc38",
+        "listenUrl": "https://www.radioindex.org/listen?id=65d1f244-b787-44d0-bd83-7fe5ded0bc38",
+        "sha256": "Verified SHA-256 stream digest manifest",
+        "streamsResolved": "Ad-free CBS archival transfer (zero DAI podcast ads)",
+        "vttStatus": "Full-length synchronized .vtt transcript",
+        "primaryEvidence": "Premiere newspaper log + William Conrad / Parley Baer role links"
       }
     ]
   },
   "footerEpisodes": [
     {
-      "id": "a0b2e620-9c66-4fac-87d5-eeb08601deaa",
-      "seriesTitle": "The Whistler",
-      "title": "The Whistler: Tiger Lil of Rhyolite",
-      "url": "https://www.radioindex.org/listen?id=a0b2e620-9c66-4fac-87d5-eeb08601deaa"
-    },
-    {
-      "id": "fde38920-6bbe-49d6-a922-d3b9df7ea43b",
-      "seriesTitle": "The Whistler",
-      "title": "The Whistler: Jim and Me Found Tonopah",
-      "url": "https://www.radioindex.org/listen?id=fde38920-6bbe-49d6-a922-d3b9df7ea43b"
-    },
-    {
-      "id": "4887b35e-95e7-4b6f-b49a-5860e465ff91",
-      "seriesTitle": "The Whistler",
-      "title": "The Whistler: The 20 Mule Team Songfest",
-      "url": "https://www.radioindex.org/listen?id=4887b35e-95e7-4b6f-b49a-5860e465ff91"
-    },
-    {
-      "id": "6edeca84-1b0a-4480-86dd-374ac2673a32",
-      "seriesTitle": "The Whistler",
-      "title": "The Whistler: Stolen Funds",
-      "url": "https://www.radioindex.org/listen?id=6edeca84-1b0a-4480-86dd-374ac2673a32"
-    },
-    {
       "id": "ddf236ee-aab8-4cd6-aebf-570c50730ac5",
       "seriesTitle": "Quiet, Please",
+      "seriesUrl": "https://www.radioindex.org/listen?series=1df89f7c-b3c7-4a11-a892-0b4ccca2316e",
       "title": "Quiet, Please: We Were Here First",
       "url": "https://www.radioindex.org/listen?id=ddf236ee-aab8-4cd6-aebf-570c50730ac5"
     },
     {
       "id": "0aef4c13-3dce-4b57-a4a1-eb7a056d7571",
       "seriesTitle": "Quiet, Please",
+      "seriesUrl": "https://www.radioindex.org/listen?series=1df89f7c-b3c7-4a11-a892-0b4ccca2316e",
       "title": "Quiet, Please: Nothing Behind the Door",
       "url": "https://www.radioindex.org/listen?id=0aef4c13-3dce-4b57-a4a1-eb7a056d7571"
     },
     {
       "id": "ccf2c182-acdc-4d0b-ba96-1635ef92c7e6",
       "seriesTitle": "Quiet, Please",
+      "seriesUrl": "https://www.radioindex.org/listen?series=1df89f7c-b3c7-4a11-a892-0b4ccca2316e",
       "title": "Quiet, Please: I Have Been Looking for You",
       "url": "https://www.radioindex.org/listen?id=ccf2c182-acdc-4d0b-ba96-1635ef92c7e6"
     },
     {
-      "id": "b3f0a8a9-7e96-42fa-b9b5-37a2569febc5",
+      "id": "6ac37796-7fb9-4c65-98df-fec937c98372",
       "seriesTitle": "Quiet, Please",
-      "title": "Quiet, Please: We Were Here First",
-      "url": "https://www.radioindex.org/listen?id=b3f0a8a9-7e96-42fa-b9b5-37a2569febc5"
+      "seriesUrl": "https://www.radioindex.org/listen?series=1df89f7c-b3c7-4a11-a892-0b4ccca2316e",
+      "title": "Quiet, Please: The Ticket Taker",
+      "url": "https://www.radioindex.org/listen?id=6ac37796-7fb9-4c65-98df-fec937c98372"
     },
     {
-      "id": "b47cbf2f-d1a4-49b0-b294-f4a6fa855c84",
+      "id": "95469b49-562c-4a0c-8edb-afb396442618",
       "seriesTitle": "The Mysterious Traveler",
-      "title": "The Mysterious Traveler: The Hands That Killed",
-      "url": "https://www.radioindex.org/listen?id=b47cbf2f-d1a4-49b0-b294-f4a6fa855c84"
+      "seriesUrl": "https://www.radioindex.org/listen?series=2ef25bf5-e2e4-4b7f-b897-18b1d3f619dd",
+      "title": "The Mysterious Traveler: The House of Death",
+      "url": "https://www.radioindex.org/listen?id=95469b49-562c-4a0c-8edb-afb396442618"
     },
     {
-      "id": "a5448a19-ea01-4844-b11e-09043942218b",
+      "id": "e5afc450-29e1-48be-9cd9-280c09217b00",
       "seriesTitle": "The Mysterious Traveler",
-      "title": "The Mysterious Traveler: Death at Storm House",
-      "url": "https://www.radioindex.org/listen?id=a5448a19-ea01-4844-b11e-09043942218b"
+      "seriesUrl": "https://www.radioindex.org/listen?series=2ef25bf5-e2e4-4b7f-b897-18b1d3f619dd",
+      "title": "The Mysterious Traveler: The Good Die Young",
+      "url": "https://www.radioindex.org/listen?id=e5afc450-29e1-48be-9cd9-280c09217b00"
     },
     {
-      "id": "059352fd-5c65-4364-89fe-32f1cdd32f6f",
+      "id": "340ae648-6d97-4e5a-a676-d8e3f2473538",
       "seriesTitle": "The Mysterious Traveler",
-      "title": "The Mysterious Traveler: The King of the World",
-      "url": "https://www.radioindex.org/listen?id=059352fd-5c65-4364-89fe-32f1cdd32f6f"
+      "seriesUrl": "https://www.radioindex.org/listen?series=2ef25bf5-e2e4-4b7f-b897-18b1d3f619dd",
+      "title": "The Mysterious Traveler: Out of the Past",
+      "url": "https://www.radioindex.org/listen?id=340ae648-6d97-4e5a-a676-d8e3f2473538"
     },
     {
-      "id": "756982d3-29c2-4ba4-87d7-115353f6d98f",
+      "id": "450e75e7-608f-4b94-b2b4-a1a6aad2b69b",
       "seriesTitle": "The Mysterious Traveler",
-      "title": "The Mysterious Traveler: Devil Island",
-      "url": "https://www.radioindex.org/listen?id=756982d3-29c2-4ba4-87d7-115353f6d98f"
+      "seriesUrl": "https://www.radioindex.org/listen?series=2ef25bf5-e2e4-4b7f-b897-18b1d3f619dd",
+      "title": "The Mysterious Traveler: Beware of Tomorrow",
+      "url": "https://www.radioindex.org/listen?id=450e75e7-608f-4b94-b2b4-a1a6aad2b69b"
     },
     {
-      "id": "beb35207-1c68-43d3-abb2-17d7ac9a3f5a",
+      "id": "eeee0ec7-92ec-46be-af2d-46132e2eb1c0",
       "seriesTitle": "Richard Diamond, Private Detective",
-      "title": "Richard Diamond, Private Detective: Now That Summer Is Gone",
-      "url": "https://www.radioindex.org/listen?id=beb35207-1c68-43d3-abb2-17d7ac9a3f5a"
+      "seriesUrl": "https://www.radioindex.org/listen?series=638115ec-56c7-47c6-b5bd-6bb9a2c6a1bb",
+      "title": "Richard Diamond, Private Detective: Diamond in the Rough",
+      "url": "https://www.radioindex.org/listen?id=eeee0ec7-92ec-46be-af2d-46132e2eb1c0"
     },
     {
-      "id": "aa7f21fd-80ba-4886-9d9c-01601dec56d1",
+      "id": "651406d4-b9a7-4016-864d-f520e1d789c3",
       "seriesTitle": "Richard Diamond, Private Detective",
-      "title": "Richard Diamond, Private Detective: Carolyn Faces Murder Charges",
-      "url": "https://www.radioindex.org/listen?id=aa7f21fd-80ba-4886-9d9c-01601dec56d1"
+      "seriesUrl": "https://www.radioindex.org/listen?series=638115ec-56c7-47c6-b5bd-6bb9a2c6a1bb",
+      "title": "Richard Diamond, Private Detective: The Ralph Chase Case",
+      "url": "https://www.radioindex.org/listen?id=651406d4-b9a7-4016-864d-f520e1d789c3"
     },
     {
-      "id": "bd4a6553-514a-4307-861e-931f789736de",
+      "id": "031e3af1-04f8-4f55-a638-2e007bec859e",
       "seriesTitle": "Richard Diamond, Private Detective",
-      "title": "Richard Diamond, Private Detective: Japanese Surrender Overture & the Right to\u2026",
-      "url": "https://www.radioindex.org/listen?id=bd4a6553-514a-4307-861e-931f789736de"
+      "seriesUrl": "https://www.radioindex.org/listen?series=638115ec-56c7-47c6-b5bd-6bb9a2c6a1bb",
+      "title": "Richard Diamond, Private Detective: The Stolen Purse",
+      "url": "https://www.radioindex.org/listen?id=031e3af1-04f8-4f55-a638-2e007bec859e"
     },
     {
-      "id": "04542075-1cc3-448b-8566-569a9463a7f2",
+      "id": "bc6d7c98-08f8-41ec-8a17-b064e07ddd4c",
       "seriesTitle": "Richard Diamond, Private Detective",
-      "title": "Richard Diamond, Private Detective: A Christmas Meditation",
-      "url": "https://www.radioindex.org/listen?id=04542075-1cc3-448b-8566-569a9463a7f2"
+      "seriesUrl": "https://www.radioindex.org/listen?series=638115ec-56c7-47c6-b5bd-6bb9a2c6a1bb",
+      "title": "Richard Diamond, Private Detective: Double Murder",
+      "url": "https://www.radioindex.org/listen?id=bc6d7c98-08f8-41ec-8a17-b064e07ddd4c"
     },
     {
       "id": "980e64b1-4308-4cd2-b14d-f1c67a509174",
       "seriesTitle": "Boston Blackie",
+      "seriesUrl": "https://www.radioindex.org/listen?series=df9676b2-22d6-4ee3-807f-71e7e17cf6f5",
       "title": "Boston Blackie: The Jonathan Diamond",
       "url": "https://www.radioindex.org/listen?id=980e64b1-4308-4cd2-b14d-f1c67a509174"
     },
     {
       "id": "869b4504-da75-4460-bef0-7f8f0c2d716e",
       "seriesTitle": "Boston Blackie",
+      "seriesUrl": "https://www.radioindex.org/listen?series=df9676b2-22d6-4ee3-807f-71e7e17cf6f5",
       "title": "Boston Blackie: Who Killed John Davis?",
       "url": "https://www.radioindex.org/listen?id=869b4504-da75-4460-bef0-7f8f0c2d716e"
     },
     {
       "id": "daf04c70-d691-41d0-b576-2c35350b1768",
       "seriesTitle": "Boston Blackie",
+      "seriesUrl": "https://www.radioindex.org/listen?series=df9676b2-22d6-4ee3-807f-71e7e17cf6f5",
       "title": "Boston Blackie: The Manletter Bank Case",
       "url": "https://www.radioindex.org/listen?id=daf04c70-d691-41d0-b576-2c35350b1768"
     },
     {
-      "id": "c42814c9-dcd5-4cdd-a511-c2529dc6358e",
+      "id": "7acebcf1-ff96-4667-b567-15c267cca703",
       "seriesTitle": "Boston Blackie",
-      "title": "Boston Blackie: The Canteen Fund Mystery",
-      "url": "https://www.radioindex.org/listen?id=c42814c9-dcd5-4cdd-a511-c2529dc6358e"
-    },
-    {
-      "id": "f8b065e2-05f7-4216-8bf2-8177dc87c327",
-      "seriesTitle": "Broadway Is My Beat",
-      "title": "Broadway Is My Beat: Sunday, February 27, 1949",
-      "url": "https://www.radioindex.org/listen?id=f8b065e2-05f7-4216-8bf2-8177dc87c327"
+      "seriesUrl": "https://www.radioindex.org/listen?series=df9676b2-22d6-4ee3-807f-71e7e17cf6f5",
+      "title": "Boston Blackie: Star of the Nile",
+      "url": "https://www.radioindex.org/listen?id=7acebcf1-ff96-4667-b567-15c267cca703"
     },
     {
       "id": "fc2cc289-da0d-4c32-9205-17c12079213a",
       "seriesTitle": "Broadway Is My Beat",
+      "seriesUrl": "https://www.radioindex.org/listen?series=34c40ffa-9200-4a34-bf07-13ae6060bac4",
       "title": "Broadway Is My Beat: The Andrew Jenkins Case",
       "url": "https://www.radioindex.org/listen?id=fc2cc289-da0d-4c32-9205-17c12079213a"
     },
     {
-      "id": "99b31852-39ca-4826-990e-cd368a030585",
+      "id": "d09a221a-8e3a-4a22-8ea1-db1e1f77be4c",
       "seriesTitle": "Broadway Is My Beat",
-      "title": "Broadway Is My Beat: The Gordon Ellis Murder Case",
-      "url": "https://www.radioindex.org/listen?id=99b31852-39ca-4826-990e-cd368a030585"
+      "seriesUrl": "https://www.radioindex.org/listen?series=34c40ffa-9200-4a34-bf07-13ae6060bac4",
+      "title": "Broadway Is My Beat: A Fixed Prize Fight",
+      "url": "https://www.radioindex.org/listen?id=d09a221a-8e3a-4a22-8ea1-db1e1f77be4c"
     },
     {
-      "id": "3e4aad63-8ee5-447a-a7d9-b3d6f792c941",
+      "id": "0d0c0ab8-bc74-4e2b-b423-adb92df7b683",
       "seriesTitle": "Broadway Is My Beat",
-      "title": "Broadway Is My Beat: The Val Dane Murder Case",
-      "url": "https://www.radioindex.org/listen?id=3e4aad63-8ee5-447a-a7d9-b3d6f792c941"
+      "seriesUrl": "https://www.radioindex.org/listen?series=34c40ffa-9200-4a34-bf07-13ae6060bac4",
+      "title": "Broadway Is My Beat: The Mary Murdock Murder Case",
+      "url": "https://www.radioindex.org/listen?id=0d0c0ab8-bc74-4e2b-b423-adb92df7b683"
     },
     {
-      "id": "4c25765d-d7e9-45a7-ba5b-a9123974d1a2",
+      "id": "32acb933-8867-4d1f-8bb9-187bd11e82da",
+      "seriesTitle": "Broadway Is My Beat",
+      "seriesUrl": "https://www.radioindex.org/listen?series=34c40ffa-9200-4a34-bf07-13ae6060bac4",
+      "title": "Broadway Is My Beat: The Ruth Jennings Case",
+      "url": "https://www.radioindex.org/listen?id=32acb933-8867-4d1f-8bb9-187bd11e82da"
+    },
+    {
+      "id": "3e40a1ba-5636-4885-a1b6-eee8993e68f2",
       "seriesTitle": "Night Beat",
-      "title": "Night Beat: Night Beat with Sgt. Dan Van Der Myde",
-      "url": "https://www.radioindex.org/listen?id=4c25765d-d7e9-45a7-ba5b-a9123974d1a2"
+      "seriesUrl": "https://www.radioindex.org/listen?series=d18e8b2a-b2ee-4e8e-9f59-5703536d9d34",
+      "title": "Night Beat: The Ted Carter Murder Case",
+      "url": "https://www.radioindex.org/listen?id=3e40a1ba-5636-4885-a1b6-eee8993e68f2"
     },
     {
-      "id": "16fcbdd2-aa04-483f-bbde-7d047c35d9f0",
+      "id": "5ff33ff5-7773-4508-94d7-ac186b496be0",
       "seriesTitle": "Night Beat",
-      "title": "Night Beat: Night Beat in Nam with Sp4 Jim Huntley",
-      "url": "https://www.radioindex.org/listen?id=16fcbdd2-aa04-483f-bbde-7d047c35d9f0"
+      "seriesUrl": "https://www.radioindex.org/listen?series=d18e8b2a-b2ee-4e8e-9f59-5703536d9d34",
+      "title": "Night Beat: The Elevator Caper",
+      "url": "https://www.radioindex.org/listen?id=5ff33ff5-7773-4508-94d7-ac186b496be0"
     },
     {
-      "id": "6b6b4276-eef3-41c7-b405-f778d48a1752",
+      "id": "681cd427-b9d7-4fdf-a7e5-835e8282d933",
       "seriesTitle": "Night Beat",
-      "title": "Night Beat: Far East Network (Part 1 of 2): Night Beat with\u2026",
-      "url": "https://www.radioindex.org/listen?id=6b6b4276-eef3-41c7-b405-f778d48a1752"
+      "seriesUrl": "https://www.radioindex.org/listen?series=d18e8b2a-b2ee-4e8e-9f59-5703536d9d34",
+      "title": "Night Beat: Zero",
+      "url": "https://www.radioindex.org/listen?id=681cd427-b9d7-4fdf-a7e5-835e8282d933"
     },
     {
-      "id": "43808304-2776-4176-9af8-bc75945f90ca",
+      "id": "e7db507b-d16c-4afa-b9c7-1f0a61f406aa",
       "seriesTitle": "Night Beat",
-      "title": "Night Beat: Nightbeat with Baldwin",
-      "url": "https://www.radioindex.org/listen?id=43808304-2776-4176-9af8-bc75945f90ca"
-    },
-    {
-      "id": "af1df75e-4b9a-46e0-a1ea-dab7015b5b25",
-      "seriesTitle": "The Six Shooter",
-      "title": "The Six Shooter: Premier on Hollywood Star Playhouse",
-      "url": "https://www.radioindex.org/listen?id=af1df75e-4b9a-46e0-a1ea-dab7015b5b25"
-    },
-    {
-      "id": "e7b1560a-b056-418f-a63d-3b77d435a315",
-      "seriesTitle": "The Six Shooter",
-      "title": "The Six Shooter: Audition Program",
-      "url": "https://www.radioindex.org/listen?id=e7b1560a-b056-418f-a63d-3b77d435a315"
+      "seriesUrl": "https://www.radioindex.org/listen?series=d18e8b2a-b2ee-4e8e-9f59-5703536d9d34",
+      "title": "Night Beat: Night as a Weapon",
+      "url": "https://www.radioindex.org/listen?id=e7db507b-d16c-4afa-b9c7-1f0a61f406aa"
     },
     {
       "id": "e3f761ca-a2fb-41c6-b775-eb0655c14eb5",
       "seriesTitle": "The Six Shooter",
+      "seriesUrl": "https://www.radioindex.org/listen?series=fb9d53ff-aae2-4e89-b6a7-1e06193c5ec4",
       "title": "The Six Shooter: Jenny",
       "url": "https://www.radioindex.org/listen?id=e3f761ca-a2fb-41c6-b775-eb0655c14eb5"
     },
     {
-      "id": "d75e2bbd-461b-461b-8a3e-ed69c36f513e",
+      "id": "2d75c345-f78e-404d-81c1-f90afaab9e66",
       "seriesTitle": "The Six Shooter",
-      "title": "The Six Shooter: Series Premiere and Britt Ponset Audio Profile \u2014\u2026",
-      "url": "https://www.radioindex.org/listen?id=d75e2bbd-461b-461b-8a3e-ed69c36f513e"
+      "seriesUrl": "https://www.radioindex.org/listen?series=fb9d53ff-aae2-4e89-b6a7-1e06193c5ec4",
+      "title": "The Six Shooter: The Coward",
+      "url": "https://www.radioindex.org/listen?id=2d75c345-f78e-404d-81c1-f90afaab9e66"
     },
     {
-      "id": "179fb3ca-a63b-48a3-ab1b-3d460ffff727",
-      "seriesTitle": "Fort Laramie",
-      "title": "Fort Laramie: Audition",
-      "url": "https://www.radioindex.org/listen?id=179fb3ca-a63b-48a3-ab1b-3d460ffff727"
+      "id": "06b8752e-3fa9-4834-88d2-f0d80c3bc430",
+      "seriesTitle": "The Six Shooter",
+      "seriesUrl": "https://www.radioindex.org/listen?series=fb9d53ff-aae2-4e89-b6a7-1e06193c5ec4",
+      "title": "The Six Shooter: The Stampede",
+      "url": "https://www.radioindex.org/listen?id=06b8752e-3fa9-4834-88d2-f0d80c3bc430"
     },
     {
-      "id": "b4e834be-0b15-4d46-a285-59ecded1cded",
-      "seriesTitle": "Fort Laramie",
-      "title": "Fort Laramie: Little Girl",
-      "url": "https://www.radioindex.org/listen?id=b4e834be-0b15-4d46-a285-59ecded1cded"
+      "id": "d59eae67-9568-4cc6-b280-955df6f98f2a",
+      "seriesTitle": "The Six Shooter",
+      "seriesUrl": "https://www.radioindex.org/listen?series=fb9d53ff-aae2-4e89-b6a7-1e06193c5ec4",
+      "title": "The Six Shooter: The Prairie Doctor & Frontier Justice",
+      "url": "https://www.radioindex.org/listen?id=d59eae67-9568-4cc6-b280-955df6f98f2a"
     },
     {
       "id": "1fb9641a-3a28-472d-b678-d101ede48a7d",
       "seriesTitle": "Fort Laramie",
+      "seriesUrl": "https://www.radioindex.org/listen?series=0708f1dd-fa5f-4f0f-a0e0-4634e7eb66d5",
       "title": "Fort Laramie: Playing Indian",
       "url": "https://www.radioindex.org/listen?id=1fb9641a-3a28-472d-b678-d101ede48a7d"
     },
     {
       "id": "329f3823-21d5-4810-a251-6e8255fb8eb8",
       "seriesTitle": "Fort Laramie",
+      "seriesUrl": "https://www.radioindex.org/listen?series=0708f1dd-fa5f-4f0f-a0e0-4634e7eb66d5",
       "title": "Fort Laramie: Boatwright's Story",
       "url": "https://www.radioindex.org/listen?id=329f3823-21d5-4810-a251-6e8255fb8eb8"
     },
     {
-      "id": "794973bc-d75d-4a44-8340-62c3c4198e75",
-      "seriesTitle": "Box 13",
-      "title": "Box 13: The First Letter",
-      "url": "https://www.radioindex.org/listen?id=794973bc-d75d-4a44-8340-62c3c4198e75"
+      "id": "537a882c-3c85-4625-8f0d-30e94d8044a7",
+      "seriesTitle": "Fort Laramie",
+      "seriesUrl": "https://www.radioindex.org/listen?series=0708f1dd-fa5f-4f0f-a0e0-4634e7eb66d5",
+      "title": "Fort Laramie: Squaw Man",
+      "url": "https://www.radioindex.org/listen?id=537a882c-3c85-4625-8f0d-30e94d8044a7"
     },
     {
-      "id": "ee0c7be7-187a-4ef3-9c93-f5ee7db2c2f4",
-      "seriesTitle": "Box 13",
-      "title": "Box 13: Insurance Fraud",
-      "url": "https://www.radioindex.org/listen?id=ee0c7be7-187a-4ef3-9c93-f5ee7db2c2f4"
+      "id": "d8596ecf-b80d-43e5-8522-7f45cdcec597",
+      "seriesTitle": "Fort Laramie",
+      "seriesUrl": "https://www.radioindex.org/listen?series=0708f1dd-fa5f-4f0f-a0e0-4634e7eb66d5",
+      "title": "Fort Laramie: The Woman at Horse Creek",
+      "url": "https://www.radioindex.org/listen?id=d8596ecf-b80d-43e5-8522-7f45cdcec597"
     },
     {
-      "id": "f1e0ac8b-918a-4277-a597-17d7de83240f",
-      "seriesTitle": "Box 13",
-      "title": "Box 13: Blackmail Is Murder",
-      "url": "https://www.radioindex.org/listen?id=f1e0ac8b-918a-4277-a597-17d7de83240f"
-    },
-    {
-      "id": "a1181238-f857-417a-9456-96b4811a7035",
-      "seriesTitle": "Box 13",
-      "title": "Box 13: Actor's Alibi",
-      "url": "https://www.radioindex.org/listen?id=a1181238-f857-417a-9456-96b4811a7035"
-    },
-    {
-      "id": "6ec310c7-42f6-43b5-9e62-1602c7cfda3f",
+      "id": "b884cbfb-6511-44f6-9023-1e6a21bb9a9a",
       "seriesTitle": "Pat Novak, for Hire",
-      "title": "Pat Novak, for Hire: Chinese Breakdown",
-      "url": "https://www.radioindex.org/listen?id=6ec310c7-42f6-43b5-9e62-1602c7cfda3f"
+      "seriesUrl": "https://www.radioindex.org/listen?series=3b6a2fae-7789-40e2-b889-6289d9d9ed55",
+      "title": "Pat Novak, for Hire: Escape from Prison",
+      "url": "https://www.radioindex.org/listen?id=b884cbfb-6511-44f6-9023-1e6a21bb9a9a"
     },
     {
-      "id": "5fcabf4a-90d6-4213-8b2c-7bc7e812efcd",
+      "id": "e4f73582-a1e0-449e-8dfc-89b13d3e3897",
       "seriesTitle": "Pat Novak, for Hire",
-      "title": "Pat Novak, for Hire: Chewing Chewing Chewing Gum",
-      "url": "https://www.radioindex.org/listen?id=5fcabf4a-90d6-4213-8b2c-7bc7e812efcd"
+      "seriesUrl": "https://www.radioindex.org/listen?series=3b6a2fae-7789-40e2-b889-6289d9d9ed55",
+      "title": "Pat Novak, for Hire: Jack of Clubs",
+      "url": "https://www.radioindex.org/listen?id=e4f73582-a1e0-449e-8dfc-89b13d3e3897"
     },
     {
-      "id": "09cd9f1d-f9af-43c7-8a69-fe832cf224fd",
+      "id": "8c950d99-5db0-4de6-b106-c1274a73cd3f",
       "seriesTitle": "Pat Novak, for Hire",
-      "title": "Pat Novak, for Hire: Hogs in the Corn",
-      "url": "https://www.radioindex.org/listen?id=09cd9f1d-f9af-43c7-8a69-fe832cf224fd"
+      "seriesUrl": "https://www.radioindex.org/listen?series=3b6a2fae-7789-40e2-b889-6289d9d9ed55",
+      "title": "Pat Novak, for Hire: Fleet Lady",
+      "url": "https://www.radioindex.org/listen?id=8c950d99-5db0-4de6-b106-c1274a73cd3f"
     },
     {
-      "id": "01524181-1f78-4c18-b6ac-86f82801ce3c",
+      "id": "f94b9339-85c1-47e4-994c-227997eee5d9",
       "seriesTitle": "Pat Novak, for Hire",
-      "title": "Pat Novak, for Hire: Dinah",
-      "url": "https://www.radioindex.org/listen?id=01524181-1f78-4c18-b6ac-86f82801ce3c"
+      "seriesUrl": "https://www.radioindex.org/listen?series=3b6a2fae-7789-40e2-b889-6289d9d9ed55",
+      "title": "Pat Novak, for Hire: Rubin Callaway's Pictures",
+      "url": "https://www.radioindex.org/listen?id=f94b9339-85c1-47e4-994c-227997eee5d9"
     },
     {
-      "id": "fe1d4e35-4b74-4cf4-95e1-ea78a7f01407",
+      "id": "9817ffac-6d7f-415f-947e-5fcd20371f98",
       "seriesTitle": "Let George Do It",
-      "title": "Let George Do It: Audition 1",
-      "url": "https://www.radioindex.org/listen?id=fe1d4e35-4b74-4cf4-95e1-ea78a7f01407"
+      "seriesUrl": "https://www.radioindex.org/listen?series=36b281c3-5afb-4024-a32b-e86c1683b485",
+      "title": "Let George Do It: The First Client",
+      "url": "https://www.radioindex.org/listen?id=9817ffac-6d7f-415f-947e-5fcd20371f98"
     },
     {
-      "id": "1bb933f5-f72c-45a2-90ae-757bc16cacb7",
+      "id": "33fb95b6-b709-47d1-8de6-ece0a9676ee5",
       "seriesTitle": "Let George Do It",
-      "title": "Let George Do It: Audition 1: George Lincoln, Not Valentine",
-      "url": "https://www.radioindex.org/listen?id=1bb933f5-f72c-45a2-90ae-757bc16cacb7"
+      "seriesUrl": "https://www.radioindex.org/listen?series=36b281c3-5afb-4024-a32b-e86c1683b485",
+      "title": "Let George Do It: The Kleptomaniac",
+      "url": "https://www.radioindex.org/listen?id=33fb95b6-b709-47d1-8de6-ece0a9676ee5"
     },
     {
-      "id": "2674ed34-711f-48d9-b03f-200be420eb16",
+      "id": "036fe909-e4e2-47da-b257-ad3548615879",
       "seriesTitle": "Let George Do It",
-      "title": "Let George Do It: (George Lincoln, Not Valentine)",
-      "url": "https://www.radioindex.org/listen?id=2674ed34-711f-48d9-b03f-200be420eb16"
+      "seriesUrl": "https://www.radioindex.org/listen?series=36b281c3-5afb-4024-a32b-e86c1683b485",
+      "title": "Let George Do It: The Picnic",
+      "url": "https://www.radioindex.org/listen?id=036fe909-e4e2-47da-b257-ad3548615879"
     },
     {
-      "id": "6d07348c-cf5a-43a9-bded-f4cc4963d89f",
+      "id": "9dfb4514-5ba4-4b62-a129-6f1626d4dbec",
       "seriesTitle": "Let George Do It",
-      "title": "Let George Do It: Geo Lincoln, First Scene Is in Elevator",
-      "url": "https://www.radioindex.org/listen?id=6d07348c-cf5a-43a9-bded-f4cc4963d89f"
+      "seriesUrl": "https://www.radioindex.org/listen?series=36b281c3-5afb-4024-a32b-e86c1683b485",
+      "title": "Let George Do It: Cousin Jeff and the Pigs",
+      "url": "https://www.radioindex.org/listen?id=9dfb4514-5ba4-4b62-a129-6f1626d4dbec"
+    },
+    {
+      "id": "7133d99f-3fc2-44aa-82da-a3f99fa5185b",
+      "seriesTitle": "The Abbott and Costello Show",
+      "seriesUrl": "https://www.radioindex.org/listen?series=01f8f0b4-bd6e-44d6-9c45-baa73587a2c1",
+      "title": "The Abbott and Costello Show: Lou Substitutes for Joe DiMaggio",
+      "url": "https://www.radioindex.org/listen?id=7133d99f-3fc2-44aa-82da-a3f99fa5185b"
+    },
+    {
+      "id": "fe77fce9-354b-4c1a-98e7-de1102f9d906",
+      "seriesTitle": "The Abbott and Costello Show",
+      "seriesUrl": "https://www.radioindex.org/listen?series=01f8f0b4-bd6e-44d6-9c45-baa73587a2c1",
+      "title": "The Abbott and Costello Show: Bank Robbery at Dead Pan Gulch",
+      "url": "https://www.radioindex.org/listen?id=fe77fce9-354b-4c1a-98e7-de1102f9d906"
+    },
+    {
+      "id": "218e3417-5e64-43f5-a834-707feea8869f",
+      "seriesTitle": "The Abbott and Costello Show",
+      "seriesUrl": "https://www.radioindex.org/listen?series=01f8f0b4-bd6e-44d6-9c45-baa73587a2c1",
+      "title": "The Abbott and Costello Show: Knights in Shining Armor with Merle Oberon",
+      "url": "https://www.radioindex.org/listen?id=218e3417-5e64-43f5-a834-707feea8869f"
+    },
+    {
+      "id": "6d8dd51c-461a-45fb-a5a0-5b3efa63bd13",
+      "seriesTitle": "The Abbott and Costello Show",
+      "seriesUrl": "https://www.radioindex.org/listen?series=01f8f0b4-bd6e-44d6-9c45-baa73587a2c1",
+      "title": "The Abbott and Costello Show: Hunting Guide",
+      "url": "https://www.radioindex.org/listen?id=6d8dd51c-461a-45fb-a5a0-5b3efa63bd13"
+    },
+    {
+      "id": "7907445c-5a23-4f0f-992e-b4795af71eeb",
+      "seriesTitle": "Barrie Craig, Confidential Investigator",
+      "seriesUrl": "https://www.radioindex.org/listen?series=ee4d65cd-4711-4152-8c3f-bbbb71f71f9b",
+      "title": "Barrie Craig, Confidential Investigator: The Barbari Collection",
+      "url": "https://www.radioindex.org/listen?id=7907445c-5a23-4f0f-992e-b4795af71eeb"
+    },
+    {
+      "id": "e78197fd-99f4-421b-a97d-8349cea56903",
+      "seriesTitle": "Barrie Craig, Confidential Investigator",
+      "seriesUrl": "https://www.radioindex.org/listen?series=ee4d65cd-4711-4152-8c3f-bbbb71f71f9b",
+      "title": "Barrie Craig, Confidential Investigator: Case of the Philanthropist Bride",
+      "url": "https://www.radioindex.org/listen?id=e78197fd-99f4-421b-a97d-8349cea56903"
+    },
+    {
+      "id": "488dea06-7f51-434a-bcb1-5ff2e4897f37",
+      "seriesTitle": "Barrie Craig, Confidential Investigator",
+      "seriesUrl": "https://www.radioindex.org/listen?series=ee4d65cd-4711-4152-8c3f-bbbb71f71f9b",
+      "title": "Barrie Craig, Confidential Investigator: The Judge and the Champ",
+      "url": "https://www.radioindex.org/listen?id=488dea06-7f51-434a-bcb1-5ff2e4897f37"
+    },
+    {
+      "id": "c111db32-581c-4f25-aed2-8a4dc7526045",
+      "seriesTitle": "Barrie Craig, Confidential Investigator",
+      "seriesUrl": "https://www.radioindex.org/listen?series=ee4d65cd-4711-4152-8c3f-bbbb71f71f9b",
+      "title": "Barrie Craig, Confidential Investigator: Microfilm in the Fishtank",
+      "url": "https://www.radioindex.org/listen?id=c111db32-581c-4f25-aed2-8a4dc7526045"
     }
   ]
 }

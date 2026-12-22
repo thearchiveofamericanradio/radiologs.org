@@ -7,6 +7,7 @@
   "scripts": {
     "dev": "vite --port 3000",
     "sync:data": "node scripts/sync-data.mjs",
+    "verify:links": "node scripts/verify-backlinks.mjs",
     "build": "tsc -b && vite build",
     "preview": "vite preview --port 3000"
   },

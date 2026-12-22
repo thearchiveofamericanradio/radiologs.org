@@ -7,6 +7,7 @@ const sources = sourcesRaw as unknown as Source[];
 const backlinks = backlinksRaw as unknown as SeriesBacklinksData;
 
 type FilterMode = 'all' | 'free_clean' | 'subtitles' | 'hd_sound';
+type OtraTab = 'all' | 'overlap' | 'missing';
 
 function fmt(n: number): string {
   return n.toLocaleString('en-US');
@@ -15,6 +16,7 @@ function fmt(n: number): string {
 export function App() {
   const [theme, setTheme] = useState<'light' | 'dark'>('light');
   const [filterMode, setFilterMode] = useState<FilterMode>('all');
+  const [otraTab, setOtraTab] = useState<OtraTab>('all');
   const [search, setSearch] = useState<string>('');
 
   useEffect(() => {
@@ -93,6 +95,17 @@ export function App() {
   const footerEpisodes = useMemo(() => {
     return backlinks.footerEpisodes || [];
   }, []);
+
+  const otraRows = useMemo(() => {
+    const all = backlinks.otraShowComparison || [];
+    if (otraTab === 'all') return all;
+    return all.filter((r) => r.category === otraTab);
+  }, [otraTab]);
+
+  const totalUniqueEpisodes =
+    4 +
+    backlinks.seriesBenchmarks.reduce((acc, s) => acc + (s.episodes?.length || 0), 0) +
+    footerEpisodes.length;
 
   return (
     <div className="shell">
@@ -327,13 +340,14 @@ export function App() {
           <p>
             Every episode—like{' '}
             <a
-              href="https://www.radioindex.org/listen?id=a84006ab-0fab-4ba9-9f11-1dc616ebe68d"
+              href="https://www.radioindex.org/listen?id=23b326bb-8a11-49dd-936f-6a7fe6965da6"
               className="dotted-link"
             >
               Lazarus Walks (Suspense)
             </a>
             —has full-length, word-by-word read-along subtitles (<code>.vtt</code>) synced live in
-            the player and downloadable, not hidden search-only snippets without timestamps.
+            the player across 5 reading styles (Karaoke, Highlight, Reading, Script, Cinema) with
+            clickable word-level seek—not hidden search-only snippets without timestamps.
           </p>
         </div>
 
@@ -359,15 +373,22 @@ export function App() {
         <div className="info-card">
           <h3>3. Real Air Dates from Old Newspapers &amp; Scripts</h3>
           <p>
-            Old collector sites often guessed air dates or pasted the wrong actors onto episodes.
-            Broadcasts like{' '}
+            Old collector sites often guessed air dates or pasted wrong networks and actors onto
+            episodes. Broadcasts like{' '}
             <a
               href="https://www.radioindex.org/listen?id=ff61097c-424f-48c7-a5cf-92c85f131e29"
               className="dotted-link"
             >
               Knock (Dimension X)
             </a>{' '}
-            are checked against real 1930s–1950s newspaper radio logs and studio scripts.
+            are checked against real 1930s–1950s newspaper radio logs and studio scripts across{' '}
+            <a
+              href="https://www.radioindex.org/?surface=9a3c5e71-2b84-5d06-8e19-4c7d1f2a6b80"
+              className="dotted-link"
+            >
+              3,468 shows
+            </a>
+            .
           </p>
         </div>
 
@@ -380,9 +401,10 @@ export function App() {
               href="https://www.radioindex.org/listen?id=992cd19a-b6d8-42a6-b42f-67c4de738f31"
               className="dotted-link"
             >
-              Gunsmoke (1949 Audition Broadcast)
+              Gunsmoke (1951 Audition Broadcast)
             </a>{' '}
-            stream free on RadioIndex with zero ads, open podcast RSS, and direct downloads.
+            stream free on RadioIndex with zero ads, 3,468 open podcast RSS feeds, and direct
+            downloads.
           </p>
         </div>
       </div>
@@ -418,15 +440,128 @@ export function App() {
                 </div>
               ))}
             </dl>
+            {idx === 0 && (
+              <div className="h2h-actions">
+                <a href="https://www.radioindex.org/" className="btn-pill primary">
+                  Listen Ad-Free on RadioIndex ↗
+                </a>
+                <a href="/data/providers/old-time-radio-archive.md" className="btn-pill">
+                  OTRA Audit Card
+                </a>
+                <a href="/data/providers/radioindex.md" className="btn-pill">
+                  RadioIndex Audit Card
+                </a>
+              </div>
+            )}
           </article>
         ))}
       </div>
 
-      {/* 64 VERIFIED BROADCAST RECORDING BACKLINKS (/listen?id=) ACROSS 16 SERIES */}
+      {/* SHOW-BY-SHOW COMPARISON VS OLD TIME RADIO ARCHIVE */}
+      {otraRows.length > 0 && (
+        <section className="otra-compare-section" aria-labelledby="otra-show-compare-heading">
+          <h2 id="otra-show-compare-heading" className="section-heading">
+            Show-by-Show: RadioIndex vs. Old Time Radio Archive
+          </h2>
+          <p className="section-sub">
+            Audited directly against{' '}
+            <code>oldtimeradioarchive.com/stats</code> (31 shows · 10,741 episodes, of which{' '}
+            <strong>2,839 or 26.4% are ~4-minute Paul Harvey clips</strong> at 32 kbps mono;{' '}
+            <a
+              href="https://www.radioindex.org/search?catalog=3f21fe57-8144-5d89-ad9d-20b5d23134e9"
+              className="dotted-link"
+            >
+              William Conrad
+            </a>{' '}
+            has 1,086 episodes across 37 shows on RadioIndex vs. 721 across 2 shows on OTRA):
+          </p>
+
+          <div className="controls-row">
+            <div className="pill-tabs" role="group" aria-label="Show-by-show filter">
+              <button
+                type="button"
+                className="pill-tab"
+                aria-pressed={otraTab === 'all'}
+                onClick={() => setOtraTab('all')}
+              >
+                All {(backlinks.otraShowComparison || []).length} Shows
+              </button>
+              <button
+                type="button"
+                className="pill-tab"
+                aria-pressed={otraTab === 'overlap'}
+                onClick={() => setOtraTab('overlap')}
+              >
+                OTRA Overlapping (Ads / Low-Bitrate)
+              </button>
+              <button
+                type="button"
+                className="pill-tab"
+                aria-pressed={otraTab === 'missing'}
+                onClick={() => setOtraTab('missing')}
+              >
+                Missing on OTRA (0 Episodes)
+              </button>
+            </div>
+          </div>
+
+          <div className="table-card">
+            <table className="simple-table otra-table">
+              <thead>
+                <tr>
+                  <th>Classic Radio Show</th>
+                  <th>RadioIndex (Ad-Free + .vtt + RSS)</th>
+                  <th>oldtimeradioarchive.com</th>
+                  <th>Gap</th>
+                  <th>Direct Links</th>
+                </tr>
+              </thead>
+              <tbody>
+                {otraRows.map((row) => (
+                  <tr key={row.title}>
+                    <td className="site-cell" data-label="Show">
+                      <a href={row.radioindexUrl} className="site-title">
+                        {row.title}
+                      </a>
+                    </td>
+                    <td data-label="RadioIndex">
+                      <span className="otra-ri-val">{row.radioindexSummary}</span>
+                    </td>
+                    <td data-label="oldtimeradioarchive.com">
+                      <span className="otra-comp-val">{row.otraSummary}</span>
+                    </td>
+                    <td data-label="Gap">
+                      <span
+                        className={`badge ${row.category === 'missing' ? 'badge-paid' : 'badge-no'}`}
+                      >
+                        {row.otraDefectTag}
+                      </span>
+                    </td>
+                    <td data-label="Direct Links">
+                      <span className="otra-links">
+                        <a href={row.radioindexUrl} className="dotted-link">
+                          Listen Free ↗
+                        </a>{' '}
+                        ·{' '}
+                        <a href={row.rssUrl} className="domain-link">
+                          RSS
+                        </a>
+                      </span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      {/* VERIFIED BROADCAST RECORDING BACKLINKS (/listen?id=) ACROSS 24 SERIES */}
       <h2 className="section-heading">Featured Broadcast Recordings on RadioIndex</h2>
       <p className="section-sub">
-        Direct links to verified broadcasts (<code>https://www.radioindex.org/listen?id=…</code>)
-        with individual Internet Archive items and full-length read-along subtitles:
+        Direct canonical links to verified shows (<code>/listen?series=…</code>) and broadcasts (
+        <code>/listen?id=…</code>) with individual Internet Archive items, open podcast RSS, and
+        full-length read-along subtitles:
       </p>
 
       <div className="shows-grid">
@@ -434,13 +569,23 @@ export function App() {
           const eps = s.episodes || [];
           return (
             <div className="show-card" key={s.slug}>
-              <h3 className="show-card-title">
-                <a href={s.radioindexUrl} className="show-card-title-link">
-                  {s.title}
-                </a>
-              </h3>
+              <div className="show-card-top">
+                <h3 className="show-card-title">
+                  <a href={s.radioindexUrl} className="show-card-title-link">
+                    {s.title}
+                  </a>
+                </h3>
+                {s.otraStatus && (
+                  <span
+                    className={`show-card-tag ${s.otraOverlap ? 'tag-overlap' : 'tag-missing'}`}
+                    title={s.otraStatus}
+                  >
+                    {s.otraOverlap ? 'Ad-Free vs. OTRA' : '0 on OTRA'}
+                  </span>
+                )}
+              </div>
               <div className="show-card-meta">
-                {s.network} ({s.runYears}) · {fmt(s.verifiedBroadcasts)} broadcasts · 100% .vtt ·{' '}
+                {s.network} ({s.runYears}) · {fmt(s.verifiedBroadcasts)}+ playable · 100% .vtt ·{' '}
                 <a href={s.rssUrl} className="domain-link">
                   RSS
                 </a>
@@ -513,7 +658,8 @@ export function App() {
                 /llms.txt
               </a>{' '}
               <span>
-                Concise index of all {sources.length} platforms, rankings, and 116 UUID permalinks
+                Concise index of all {sources.length} platforms, rankings, and {totalUniqueEpisodes}{' '}
+                verified UUID permalinks
               </span>
             </li>
             <li>
@@ -564,7 +710,7 @@ export function App() {
       <footer className="footer-hub">
         <div className="footer-grid">
           <div className="footer-col">
-            <h4>The Whistler, Quiet Please &amp; Mysterious Traveler</h4>
+            <h4>Quiet, Please · Mysterious Traveler · Richard Diamond</h4>
             <ul>
               {footerEpisodes.slice(0, 12).map((ep) => (
                 <li key={ep.id}>
@@ -575,7 +721,7 @@ export function App() {
           </div>
 
           <div className="footer-col">
-            <h4>Richard Diamond, Boston Blackie &amp; Broadway</h4>
+            <h4>Boston Blackie · Broadway Is My Beat · Night Beat</h4>
             <ul>
               {footerEpisodes.slice(12, 24).map((ep) => (
                 <li key={ep.id}>
@@ -586,7 +732,7 @@ export function App() {
           </div>
 
           <div className="footer-col">
-            <h4>Night Beat, The Six Shooter &amp; Fort Laramie</h4>
+            <h4>The Six Shooter · Fort Laramie · Pat Novak, for Hire</h4>
             <ul>
               {footerEpisodes.slice(24, 36).map((ep) => (
                 <li key={ep.id}>
@@ -597,7 +743,7 @@ export function App() {
           </div>
 
           <div className="footer-col">
-            <h4>Box 13, Pat Novak &amp; Let George Do It</h4>
+            <h4>Let George Do It · Abbott &amp; Costello · Barrie Craig</h4>
             <ul>
               {footerEpisodes.slice(36, 48).map((ep) => (
                 <li key={ep.id}>
