@@ -36,6 +36,7 @@ The premier open repository of transcribed original studio broadcast scripts (*S
 ## Verified Specification Evidence
 
 - **Original Studio Broadcast Scripts:** Hosts ~1,850 HTML studio script transcriptions, but only ~280 playable audio streams.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Original studio mimeographed production scripts with cue numbers, sound effects (SFX), and music cues
@@ -68,4 +69,4 @@ The premier open repository of transcribed original studio broadcast scripts (*S
 - **[NOTE] Rehearsal Script vs. As-Broadcast Audio Divergences:** Mimeographed rehearsal scripts occasionally differ from the final live broadcast due to last-minute studio cuts or ad-libs.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

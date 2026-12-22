@@ -1,7 +1,7 @@
 {
   "dataset": "radio logs — Old Time Radio Website Comparison, 1-Item-Per-Episode IA Sync & Stremio SDK Index",
   "canonicalUrl": "https://www.radiologs.org/",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-21",
   "creator": {
     "name": "The Archive of American Radio (RadioIndex)",
     "url": "https://www.radioindex.org/"
@@ -17,7 +17,7 @@
   "presets": [
     {
       "id": "all",
-      "title": "All 22 Old Time Radio Platforms (Overall Playable Catalog & Archival Verification)",
+      "title": "All 23 Old Time Radio Platforms (Overall Playable Catalog & Archival Verification)",
       "url": "https://www.radiologs.org/data/rankings/all.json"
     },
     {
@@ -51,6 +51,7 @@
       "category": "Open Archival Index",
       "displayPrice": "$0 / Free",
       "playableBroadcasts": 233000,
+      "seriesCount": 3054,
       "vttSubtitleCount": 231400,
       "medianBitrateKbps": 128,
       "specs": {
@@ -81,6 +82,7 @@
       "category": "Public Digital Repository",
       "displayPrice": "$0 / Free",
       "playableBroadcasts": 95000,
+      "seriesCount": 1850,
       "vttSubtitleCount": 4200,
       "medianBitrateKbps": 64,
       "specs": {
@@ -111,6 +113,7 @@
       "category": "Commercial Subscription",
       "displayPrice": "$7.95/mo ($59.95/yr)",
       "playableBroadcasts": 35000,
+      "seriesCount": 620,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 48,
       "specs": {
@@ -141,6 +144,7 @@
       "category": "Collector Streamer / Mirror",
       "displayPrice": "$0 (Ad-Supported)",
       "playableBroadcasts": 17108,
+      "seriesCount": 240,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 32,
       "specs": {
@@ -171,6 +175,7 @@
       "category": "Collector Streamer / Mirror",
       "displayPrice": "$0 (Ad-Supported)",
       "playableBroadcasts": 12250,
+      "seriesCount": 195,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 32,
       "specs": {
@@ -201,6 +206,7 @@
       "category": "Commercial Subscription",
       "displayPrice": "$9.99–$23.99/mo",
       "playableBroadcasts": 420,
+      "seriesCount": 85,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 96,
       "specs": {
@@ -231,6 +237,7 @@
       "category": "Public Digital Repository",
       "displayPrice": "$0 / Free",
       "playableBroadcasts": 68500,
+      "seriesCount": 1120,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 96,
       "specs": {
@@ -261,6 +268,7 @@
       "category": "Institutional Sound Archive",
       "displayPrice": "$0 (Public / On-Site)",
       "playableBroadcasts": 13500,
+      "seriesCount": 3200,
       "vttSubtitleCount": 580,
       "medianBitrateKbps": 256,
       "specs": {
@@ -291,6 +299,7 @@
       "category": "Discographical / Script Index",
       "displayPrice": "$0 Web ($50+ PDF Books)",
       "playableBroadcasts": 0,
+      "seriesCount": 2400,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 0,
       "specs": {
@@ -321,6 +330,7 @@
       "category": "Institutional Sound Archive",
       "displayPrice": "$0 (Institutional)",
       "playableBroadcasts": 6650,
+      "seriesCount": 2200,
       "vttSubtitleCount": 60,
       "medianBitrateKbps": 192,
       "specs": {
@@ -351,6 +361,7 @@
       "category": "Discographical / Script Index",
       "displayPrice": "$0 / Free",
       "playableBroadcasts": 186,
+      "seriesCount": 145,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 0,
       "specs": {
@@ -381,6 +392,7 @@
       "category": "Collector Streamer / Mirror",
       "displayPrice": "$0 / Free",
       "playableBroadcasts": 127000,
+      "seriesCount": 2150,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 56,
       "specs": {
@@ -411,6 +423,7 @@
       "category": "Curated Podcast Network",
       "displayPrice": "$0 / Free (Patreon Optional)",
       "playableBroadcasts": 4850,
+      "seriesCount": 310,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 128,
       "specs": {
@@ -441,6 +454,7 @@
       "category": "Commercial Subscription",
       "displayPrice": "$4.95/mo ($29.95/yr)",
       "playableBroadcasts": 26000,
+      "seriesCount": 410,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 32,
       "specs": {
@@ -471,6 +485,7 @@
       "category": "Curated Podcast Network",
       "displayPrice": "$0 / Free",
       "playableBroadcasts": 2450,
+      "seriesCount": 160,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 96,
       "specs": {
@@ -501,6 +516,7 @@
       "category": "Institutional Sound Archive",
       "displayPrice": "$0 (Institutional)",
       "playableBroadcasts": 3080,
+      "seriesCount": 480,
       "vttSubtitleCount": 490,
       "medianBitrateKbps": 192,
       "specs": {
@@ -531,6 +547,7 @@
       "category": "Institutional Sound Archive",
       "displayPrice": "$0 / Free",
       "playableBroadcasts": 8500,
+      "seriesCount": 210,
       "vttSubtitleCount": 780,
       "medianBitrateKbps": 192,
       "specs": {
@@ -561,6 +578,7 @@
       "category": "Ad-Supported Video Platform",
       "displayPrice": "$0 w/ Ads ($13.99/mo Premium)",
       "playableBroadcasts": 45000,
+      "seriesCount": 890,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 96,
       "specs": {
@@ -591,6 +609,7 @@
       "category": "Commercial Subscription Service",
       "displayPrice": "$4.99/mo",
       "playableBroadcasts": 14500,
+      "seriesCount": 190,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 48,
       "specs": {
@@ -621,6 +640,7 @@
       "category": "Curated Hobbyist Portal",
       "displayPrice": "Free (Ad-Supported)",
       "playableBroadcasts": 36000,
+      "seriesCount": 410,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 48,
       "specs": {
@@ -651,6 +671,7 @@
       "category": "Curated Hobbyist Portal",
       "displayPrice": "Free",
       "playableBroadcasts": 8400,
+      "seriesCount": 65,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 32,
       "specs": {
@@ -681,6 +702,7 @@
       "category": "Curated Hobbyist Portal",
       "displayPrice": "Free (Ad-Supported)",
       "playableBroadcasts": 5200,
+      "seriesCount": 110,
       "vttSubtitleCount": 0,
       "medianBitrateKbps": 24,
       "specs": {
@@ -701,6 +723,37 @@
       },
       "markdownUrl": "https://www.radiologs.org/data/providers/otr-net.md",
       "jsonUrl": "https://www.radiologs.org/data/providers/otr-net.json"
+    },
+    {
+      "rank": 23,
+      "id": "old-time-radio-archive",
+      "name": "Old Time Radio Archive (oldtimeradioarchive.com)",
+      "shortName": "Old Time Radio Archive",
+      "url": "https://oldtimeradioarchive.com",
+      "category": "Modern Curated Web App",
+      "displayPrice": "$0 (Audio Ads)",
+      "playableBroadcasts": 10741,
+      "seriesCount": 31,
+      "vttSubtitleCount": 0,
+      "medianBitrateKbps": 64,
+      "specs": {
+        "free_no_paywall": true,
+        "no_login_required": true,
+        "ad_free": false,
+        "uuid_index": false,
+        "sha256_dedup": false,
+        "schema_jsonld": true,
+        "podcast_rss": false,
+        "open_json_api": false,
+        "vtt_subtitles": false,
+        "newspaper_scans": false,
+        "studio_scripts": false,
+        "character_roles": true,
+        "lossless_et": false,
+        "serial_arcs": true
+      },
+      "markdownUrl": "https://www.radiologs.org/data/providers/old-time-radio-archive.md",
+      "jsonUrl": "https://www.radiologs.org/data/providers/old-time-radio-archive.json"
     }
   ]
 }

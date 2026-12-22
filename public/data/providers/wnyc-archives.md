@@ -36,6 +36,7 @@ Superbly preserved digital archive of America's oldest municipal radio station (
 ## Verified Specification Evidence
 
 - **16" ET Disc / Lossless FLAC Streams:** High-grade municipal lacquer transfers, but scope is limited to NYC civic/musical broadcasts (~1,850 items).
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Original WNYC Municipal Broadcasting System 16" lacquer discs and ¼-inch master tapes
@@ -67,4 +68,4 @@ Superbly preserved digital archive of America's oldest municipal radio station (
 - **[NOTE] Scoped to WNYC / NYC Municipal Broadcasts Only:** Does not host commercial network entertainment series (*Jack Benny*, *Suspense*, *Lux Radio Theatre*) unless they intersected with WNYC.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

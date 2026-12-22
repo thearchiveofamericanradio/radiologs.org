@@ -38,6 +38,7 @@ Large ad-supported MP3 download portal with clean genre/show URL paths, but zero
 - **Zero Mid-Roll or Display Ads:** Pages embed heavy programmatic display banner ad networks.
 - **Per-Episode Actor ↔ Character Graph:** Pastes generic series-level actor bios onto every episode page regardless of whether the actor appeared.
 - **100% Full-Length .vtt Subtitles:** Zero synchronized .vtt subtitles.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Standard OTRR/trader MP3 sets
@@ -48,25 +49,17 @@ Large ad-supported MP3 download portal with clean genre/show URL paths, but zero
 ## Capability Scores & Quoted Evidence
 
 - **primary_source_verification** (partial, score 42/100): Uses trader filename dates without newspaper corroboration.
-  - Evidence: undefined
 - **cast_credit_accuracy** (none, score 15/100): Repeats series-level lead actors on episode pages regardless of actual appearance.
-  - Evidence: undefined
 - **vtt_transcripts** (none, score 0/100): 0% WebVTT captions or full-length transcripts.
-  - Evidence: undefined
 - **master_provenance** (none, score 25/100): Low-bitrate MP3s without transfer lineage.
-  - Evidence: undefined
 - **serial_continuity** (partial, score 55/100): Chronological lists by filename date.
-  - Evidence: undefined
 - **open_api_export** (none, score 15/100): No JSON API or /llms.txt.
-  - Evidence: undefined
 - **ad_free_playback** (none, score 30/100): Cluttered with programmatic display banner ads.
-  - Evidence: undefined
 - **dedup_integrity** (none, score 30/100): Duplicates East/West feeds and syndicated re-titles.
-  - Evidence: undefined
 
 ## Limitations, Trade-Offs & Gotchas
 
 - **[WARNING] Series-Level Cast Pasted onto Individual Episodes:** Credits series lead actors to episodes in which they never appeared, and lacks any synchronized .vtt transcripts.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

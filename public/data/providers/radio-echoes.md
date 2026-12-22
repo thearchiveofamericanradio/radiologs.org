@@ -38,6 +38,7 @@ One of the largest independent collector-run OTR streaming sites, notable for it
 - **SHA-256 Audio Stream Deduplication:** No cryptographic stream deduplication; duplicate and mislabeled trader episodes appear across series.
 - **100% Full-Length .vtt Subtitles:** Zero .vtt caption tracks across 127,000+ MP3 files.
 - **Schema.org RadioEpisode JSON-LD:** Zero Schema.org JSON-LD markup or canonical recording UUIDs.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Aggregated collector hard drives including US, UK, Australian, and South African OTR transfers
@@ -70,4 +71,4 @@ One of the largest independent collector-run OTR streaming sites, notable for it
 - **[WARNING] No Transcripts, RSS Feeds, or Programmatic API:** Cannot subscribe to series in a podcast player or query metadata via JSON.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

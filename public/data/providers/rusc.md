@@ -38,6 +38,7 @@ Long-running commercial OTR membership site with warm community curation, themed
 - **100% Free Catalog ($0/mo):** Requires paid subscription ($6.95/mo or $59.95/yr) to stream or download full catalog.
 - **16" ET Disc / Lossless FLAC Streams:** Files are uniformly down-sampled to 32–56 kbps mono MP3 (22.05 kHz); no FLAC or high-bitrate 16" ET masters.
 - **100% Full-Length .vtt Subtitles:** Zero .vtt subtitle tracks.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Legacy collector sets & OTRR public-domain transfers normalized to compact 32–64 kbps mono MP3
@@ -71,4 +72,4 @@ Long-running commercial OTR membership site with warm community curation, themed
 - **[WARNING] Zero Programmatic or Agent Access:** Closed behind member session cookies with no public RSS feeds per series, no JSON endpoints, and no transcripts.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

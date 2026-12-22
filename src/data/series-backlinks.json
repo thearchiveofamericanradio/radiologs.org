@@ -534,6 +534,8 @@
       "title": "The Jack Benny Program",
       "network": "NBC / CBS",
       "runYears": "1932\u20131955",
+      "radioindexUrl": "https://www.radioindex.org/search?series=the-jack-benny-program",
+      "rssUrl": "https://www.radioindex.org/rss?series=the-jack-benny-program",
       "verifiedBroadcasts": 845,
       "vttPct": 100,
       "eastWestSeparated": true,
@@ -541,12 +543,12 @@
       "episodes": [
         {
           "id": "362655ff-e1a1-43b9-b176-aafd887312d6",
-          "title": "Jack&#39;s Mistakes \u2014 The Jack Benny Program",
+          "title": "Jack's Mistakes \u2014 The Jack Benny Program",
           "url": "https://www.radioindex.org/listen?id=362655ff-e1a1-43b9-b176-aafd887312d6"
         },
         {
           "id": "f11c71bc-f205-4205-8554-da0b2c88a8bc",
-          "title": "Jack&#39;s Skills \u2014 The Jack Benny Program",
+          "title": "Jack's Skills \u2014 The Jack Benny Program",
           "url": "https://www.radioindex.org/listen?id=f11c71bc-f205-4205-8554-da0b2c88a8bc"
         },
         {
@@ -556,13 +558,13 @@
         },
         {
           "id": "5a774a10-2291-498c-838b-c6a7d168db31",
-          "title": "Jack&#39;s First Program \u2014 The Jack Benny Program",
+          "title": "Jack's First Program \u2014 The Jack Benny Program",
           "url": "https://www.radioindex.org/listen?id=5a774a10-2291-498c-838b-c6a7d168db31"
         }
       ],
       "primaryListenUrl": "https://www.radioindex.org/listen?id=362655ff-e1a1-43b9-b176-aafd887312d6",
       "episodeId": "362655ff-e1a1-43b9-b176-aafd887312d6",
-      "episodeTitle": "Jack&#39;s Mistakes \u2014 The Jack Benny Program",
+      "episodeTitle": "Jack's Mistakes \u2014 The Jack Benny Program",
       "episodeUrl": "https://www.radioindex.org/listen?id=362655ff-e1a1-43b9-b176-aafd887312d6"
     },
     {
@@ -570,6 +572,8 @@
       "title": "Fibber McGee and Molly",
       "network": "NBC",
       "runYears": "1935\u20131959",
+      "radioindexUrl": "https://www.radioindex.org/search?series=fibber-mcgee-and-molly",
+      "rssUrl": "https://www.radioindex.org/rss?series=fibber-mcgee-and-molly",
       "verifiedBroadcasts": 790,
       "vttPct": 100,
       "eastWestSeparated": false,
@@ -606,6 +610,8 @@
       "title": "The Adventures of Philip Marlowe",
       "network": "NBC / CBS",
       "runYears": "1947\u20131951",
+      "radioindexUrl": "https://www.radioindex.org/search?series=the-adventures-of-philip-marlowe",
+      "rssUrl": "https://www.radioindex.org/rss?series=the-adventures-of-philip-marlowe",
       "verifiedBroadcasts": 114,
       "vttPct": 100,
       "eastWestSeparated": true,
@@ -642,6 +648,8 @@
       "title": "Have Gun \u2013 Will Travel",
       "network": "CBS",
       "runYears": "1958\u20131960",
+      "radioindexUrl": "https://www.radioindex.org/search?series=have-gun-will-travel",
+      "rssUrl": "https://www.radioindex.org/rss?series=have-gun-will-travel",
       "verifiedBroadcasts": 106,
       "vttPct": 100,
       "eastWestSeparated": false,
@@ -675,6 +683,46 @@
     }
   ],
   "headToHeadComparisons": [
+    {
+      "id": "radioindex-vs-old-time-radio-archive",
+      "title": "RadioIndex vs. Old Time Radio Archive (oldtimeradioarchive.com)",
+      "competitorDomain": "oldtimeradioarchive.com",
+      "winner": "RadioIndex",
+      "winnerUrl": "https://www.radioindex.org/",
+      "verdict": "Old Time Radio Archive (launched Dec 2026) brings a modern web UI, Schema.org RadioEpisode JSON-LD, and internal ASR keyword search across 31 shows (10,741 episodes, 26% short Paul Harvey segments). However, it splices 2–5 minutes of dynamic programmatic audio ads into flagship dramas via Acast, Spreaker/Podtrac, Podbean, and Triton, exposes 0 read-along .vtt subtitles or full transcripts, offers no podcast RSS feeds or audio downloads, links 0 newspaper scans, and blocks AI crawlers in robots.txt. RadioIndex delivers 21.7× more broadcasts (233,000 across 3,054 series), 231,400 full-length read-along .vtt subtitles, zero audio ads, 3,054 RSS feeds, 16\" ET FLAC transfers, and 1-item-per-episode IA UUIDs.",
+      "metrics": [
+        {
+          "label": "Playable Broadcasts & Series",
+          "radioindex": "233,000 across 3,054 series",
+          "competitor": "10,741 across 31 series (2,839 Paul Harvey clips)"
+        },
+        {
+          "label": "Cost & Spliced Audio Ads",
+          "radioindex": "$0 · 0 page ads · 0 audio ads",
+          "competitor": "$0 · 0 page ads · Dynamic audio ads (Acast/Spreaker/Podtrac)"
+        },
+        {
+          "label": "Read-Along .vtt Subtitles",
+          "radioindex": "231,400 full-length .vtt tracks + search",
+          "competitor": "0 .vtt tracks (search-only ASR snippets, no timestamps)"
+        },
+        {
+          "label": "Audio Bitrate & Masters",
+          "radioindex": "128–320k MP3 & lossless 16\" ET FLAC",
+          "competitor": "32–64k Backblaze MP3 & 128k DAI re-encodes (0 FLAC)"
+        },
+        {
+          "label": "Newspaper Scans & Primary Evidence",
+          "radioindex": "Newspaper scans + studio scripts + verified roles",
+          "competitor": "7,821 dated / 2,920 undated · 0 newspaper scans or scripts"
+        },
+        {
+          "label": "RSS, Downloads, UUIDs & AI Access",
+          "radioindex": "3,054 RSS feeds · 1 IA item/UUID · Open /llms.txt & MCP",
+          "competitor": "0 RSS · 0 downloads · 0 UUIDs · AI crawlers blocked"
+        }
+      ]
+    },
     {
       "id": "radioindex-vs-ia",
       "title": "RadioIndex vs. Internet Archive (archive.org)",

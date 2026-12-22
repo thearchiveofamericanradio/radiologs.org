@@ -2,9 +2,9 @@
   "presetId": "stremio_uuid",
   "title": "1 Item Per Episode (Internet Archive + Stremio SDK UUID Resolution)",
   "description": "Platforms assigning every broadcast its own permanent UUID (/listen?id={uuid}) and individual Internet Archive item (archive.org/details/{uuid}) for native stremio-addon-sdk resolution.",
-  "computedAt": "2026-11-01",
+  "computedAt": "2026-12-21",
   "totalMatched": 1,
-  "totalAudited": 22,
+  "totalAudited": 23,
   "rankings": [
     {
       "rank": 1,
@@ -13,6 +13,7 @@
       "url": "https://www.radioindex.org",
       "displayPrice": "$0 / Free",
       "playableBroadcasts": 233000,
+      "seriesCount": 3054,
       "vttSubtitleCount": 231400,
       "medianBitrateKbps": 128,
       "uuidIndexAndStremioSdk": true,

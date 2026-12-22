@@ -3055,5 +3055,168 @@
       "ttfaMs": 1100,
       "highCutoffHz": 4000
     }
+  },
+  {
+    "id": "old-time-radio-archive",
+    "name": "Old Time Radio Archive (oldtimeradioarchive.com)",
+    "shortName": "Old Time Radio Archive",
+    "domain": "oldtimeradioarchive.com",
+    "url": "https://oldtimeradioarchive.com",
+    "category": "Modern Curated Web App",
+    "operator": "Old Time Radio Archive",
+    "foundedYear": 2026,
+    "pricing": {
+      "model": "ad-supported",
+      "monthlyUsd": 0,
+      "annualUsd": 0,
+      "displayPrice": "$0 (Audio Ads)",
+      "billingNote": "Zero display banner ads on web pages, but flagship drama shows splice dynamic programmatic audio ads via Acast, Spreaker/Podtrac, Podbean, and Triton (cdnstream1).",
+      "freeTierNote": "Free instant browser playback with no account login; no MP3 downloads and no podcast RSS feeds."
+    },
+    "catalog": {
+      "broadcastCount": 10741,
+      "seriesCount": 31,
+      "distinctRecordings": 10741,
+      "dateSpan": "1928–2005",
+      "onlineStreamablePct": 100
+    },
+    "audio": {
+      "formats": [
+        "MP3 (32–64 kbps Backblaze B2)",
+        "MP3 (128 kbps Podcast DAI)"
+      ],
+      "primaryContainer": "MP3 (Mixed Backblaze B2 & Podcast DAI)",
+      "streamingAvailable": true,
+      "batchDownloadAvailable": false,
+      "rssFeedsAvailable": false
+    },
+    "provenance": {
+      "primaryMasterSource": "Mixed 32–64 kbps mono collector MP3s on Backblaze B2 plus third-party podcast ad networks (Acast, Spreaker/Podtrac, Podbean, Triton/cdnstream1)",
+      "airdateMethodology": "Chronological air dates where known (7,821 of 10,741); estimates or 'Date unknown' for 2,920 episodes (27%); zero linked newspaper log scans",
+      "castAttributionMethod": "Per-episode cast & crew credits across 7,777 people with partial character role mapping; no linked primary studio scripts or newspaper scans",
+      "captionEngine": "34.7M machine-transcribed (ASR) words indexed internally for keyword search snippets ('Said on air') only; 0 read-along .vtt subtitles and no full transcript viewer"
+    },
+    "badges": [
+      "31 Shows / 10.7k Eps",
+      "Dynamic Audio Ads",
+      "Search-Only ASR (0 .vtt)",
+      "JSON-LD Schema",
+      "Blocks AI Crawlers"
+    ],
+    "summary": "Modern Next.js web app (launched Dec 2026) with clean dark/light UI, Schema.org RadioEpisode JSON-LD, per-episode cast credits, and internal ASR keyword search across 31 shows (10,741 episodes, 26% short Paul Harvey segments). Splices dynamic programmatic audio ads on flagship dramas via Acast, Spreaker/Podtrac, Podbean, and Triton, exposes zero read-along .vtt subtitles or full transcripts, offers no RSS feeds or audio downloads, links zero newspaper scans, and blocks AI crawlers in robots.txt.",
+    "capabilities": {
+      "primary_source_verification": {
+        "level": "partial",
+        "score": 48,
+        "summary": "Lists known air dates for 7,821 of 10,741 broadcasts (72.8%) and flags unknown dates, but links zero primary newspaper log scans and carries show-level network/span errors (e.g., Lux Radio Theatre labeled NBC Red; Barrie Craig marked Unknown).",
+        "evidenceQuote": "\"Where the original date is not known we give our best estimate, and say that it is one. Air dates known: 7,821 of 10,741.\""
+      },
+      "cast_credit_accuracy": {
+        "level": "partial",
+        "score": 68,
+        "summary": "Links 7,777 credited actors, writers, directors, and musicians to per-episode pages with partial character role credits, though supporting cast often omit character bindings and lack studio script citations.",
+        "evidenceQuote": "\"7,777 actors, announcers, writers and musicians are credited along the way. Every show, every broadcast and every person has a page of their own.\""
+      },
+      "vtt_transcripts": {
+        "level": "none",
+        "score": 25,
+        "summary": "Machine-transcribes 34.7M spoken words for internal 'Said on air' keyword search snippets, but provides zero time-synced read-along .vtt subtitle tracks, no full transcript view on episode pages, and no clickable timestamps.",
+        "evidenceQuote": "\"Those words were taken down by a machine, and it sometimes mishears one. The first 2,643 say it word for word. The rest come close.\""
+      },
+      "master_provenance": {
+        "level": "none",
+        "score": 30,
+        "summary": "Streams 32–64 kbps mono MP3s from Backblaze B2 (Paul Harvey 32k/22kHz, This Is Your FBI 32k, Dragnet 64k/16kHz, Cavalcade 64k) alongside 128k DAI podcast re-encodes with zero lossless 16\" ET FLAC transfers or SHA-256 stream digests.",
+        "evidenceQuote": "\"Many are in our own storage at Backblaze, and may reach you by way of Cloudflare. Recordings that carry advertisements come from podcast hosting and measurement services, among them Acast, Podbean and Podtrac.\""
+      },
+      "serial_continuity": {
+        "level": "verified",
+        "score": 82,
+        "summary": "Lists episodes in chronological air-date order per show and year (preserving multi-part Yours Truly, Johnny Dollar arcs) with continuous next-episode playback.",
+        "evidenceQuote": "\"Broadcasts are listed in the order they first went out, by air date. When a broadcast ends the next one from that show follows.\""
+      },
+      "open_api_export": {
+        "level": "partial",
+        "score": 30,
+        "summary": "Emits Schema.org RadioEpisode, RadioSeries, and Person JSON-LD on HTML pages, but has zero podcast RSS feeds, zero MP3 downloads, zero public JSON API, 404 on /llms.txt and MCP, and blocks AI crawlers in robots.txt.",
+        "evidenceQuote": "\"robots.txt: Content-Signal: search=yes,ai-train=no,use=reference; Disallow: /api/; Disallow: / for GPTBot, ClaudeBot, anthropic-ai, Google-Extended, CCBot.\""
+      },
+      "ad_free_playback": {
+        "level": "none",
+        "score": 35,
+        "summary": "Zero display banner ads on web pages, but splices 2–5 minutes of dynamic programmatic audio ads into flagship drama streams via Acast, Spreaker/Podtrac, Podbean, and Triton/cdnstream1 with IP/location ad targeting.",
+        "evidenceQuote": "\"Some recordings carry advertisements, placed there by the podcast service that delivers them... Podcast services use that to count how often a recording is heard, and may use your rough location to choose which advertisement you hear.\""
+      },
+      "dedup_integrity": {
+        "level": "partial",
+        "score": 62,
+        "summary": "Curates a clean 31-show catalog without raw collector zip duplicates, but lacks SHA-256 stream fingerprinting, canonical recording UUIDs, or documented East/West coast variant tracking.",
+        "evidenceQuote": "\"The collection is still growing. A show is added once its broadcasts have been checked and catalogued, so new ones arrive a show at a time.\""
+      }
+    },
+    "gotchas": [
+      {
+        "severity": "critical",
+        "title": "Dynamic Programmatic Audio Ads & Listener Tracking on Flagship Shows",
+        "detail": "Although web pages have zero banner ads, flagship dramas (Gunsmoke, Suspense, Yours Truly Johnny Dollar, The Whistler, The Lux Radio Theatre, The Great Gildersleeve, Box 13, 2000 Plus) stream through third-party podcast ad networks (Acast, Spreaker/Podtrac, Podbean, Triton/cdnstream1) that splice 2–5 minutes of modern programmatic audio ads, forward listener IP/location to ad-measurement services, and introduce up to ~2.4s redirect latency."
+      },
+      {
+        "severity": "warning",
+        "title": "Search-Only ASR Snippets — Zero Read-Along .vtt Subtitles or Full Transcripts",
+        "detail": "Despite transcribing 34.7M words internally for 'Said on air' keyword search, episode pages do not display full transcripts, expose zero downloadable or synced .vtt subtitle tracks, and offer no clickable timestamps to jump from a search match to that spoken line."
+      },
+      {
+        "severity": "warning",
+        "title": "Narrow 31-Show Catalog (26% Short Paul Harvey Clips) & Missing Classics",
+        "detail": "Only 31 shows total — and 2,839 of the 10,741 episodes (26.4%) are ~4-minute Paul Harvey segments at 32 kbps mono. Includes just 1 Sci-Fi show (2000 Plus, 18 episodes) and 1 Western (Gunsmoke), with zero Dimension X, X Minus One, Escape, The Shadow, Lights Out, Inner Sanctum, Jack Benny, or CBS Radio Mystery Theater."
+      },
+      {
+        "severity": "warning",
+        "title": "No Podcast RSS, No Downloads, No Public API, and AI Crawlers Blocked",
+        "detail": "Provides no per-series podcast RSS feeds, no MP3 download links, no per-episode canonical UUIDs or Internet Archive items, 404 on /llms.txt and MCP endpoints, and explicitly disallows /api/ and major AI crawlers (GPTBot, ClaudeBot, anthropic-ai, Google-Extended, CCBot) in robots.txt."
+      },
+      {
+        "severity": "note",
+        "title": "Zero Linked Newspaper Scans or Studio Scripts (27% Undated + Network Errors)",
+        "detail": "2,920 of 10,741 broadcasts lack known air dates; no primary newspaper clippings or studio scripts are cited; show tables include historical inaccuracies such as labeling The Lux Radio Theatre 'NBC Red' and Barrie Craig 'Unknown', and /contact still notes the archive email address is not yet set up."
+      }
+    ],
+    "specs": {
+      "free_no_paywall": true,
+      "no_login_required": true,
+      "ad_free": false,
+      "uuid_index": false,
+      "sha256_dedup": false,
+      "schema_jsonld": true,
+      "podcast_rss": false,
+      "open_json_api": false,
+      "vtt_subtitles": false,
+      "newspaper_scans": false,
+      "studio_scripts": false,
+      "character_roles": true,
+      "lossless_et": false,
+      "serial_arcs": true
+    },
+    "specNotes": {
+      "ad_free": "Zero page banner ads, but flagship shows splice dynamic programmatic audio ads via Acast, Spreaker/Podtrac, Podbean, and Triton/cdnstream1.",
+      "schema_jsonld": "Emits Schema.org RadioEpisode, RadioSeries, Person, BreadcrumbList, and WebSite JSON-LD across show, episode, and person routes.",
+      "vtt_subtitles": "34.7M ASR words indexed internally for 'Said on air' search snippets only; 0 read-along .vtt tracks, no full transcript reader, and no clickable timestamps.",
+      "character_roles": "Links 7,777 people with partial per-episode character role credits across 31 shows, without primary studio script citations.",
+      "open_json_api": "No public JSON API, 404 on /llms.txt and MCP; robots.txt blocks /api/ and AI crawlers (GPTBot, ClaudeBot, anthropic-ai, Google-Extended).",
+      "lossless_et": "Backblaze B2 streams measure 32–64 kbps mono MP3 (16–44.1 kHz); podcast DAI streams are 128 kbps MP3 re-encodes; 0 FLAC or 16\" ET preservation masters.",
+      "serial_arcs": "Chronological air-date ordering per show/year with continuous next-episode playback."
+    },
+    "metrics": {
+      "playableBroadcasts": 10741,
+      "catalogBroadcasts": 10741,
+      "seriesCount": 31,
+      "vttSubtitleCount": 0,
+      "specCount": 5,
+      "totalSpecs": 14,
+      "medianBitrateKbps": 64,
+      "maxBitrateKbps": 128,
+      "ttfaMs": 740,
+      "highCutoffHz": 6800
+    }
   }
 ]

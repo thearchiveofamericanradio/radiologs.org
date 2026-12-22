@@ -36,6 +36,7 @@ Thousands of OTR episodes are uploaded to unofficial YouTube 'sleep/relaxation' 
 ## Verified Specification Evidence
 
 - **Zero Mid-Roll or Display Ads:** Injects loud programmatic pre-roll and mid-roll video ads unless paying $13.99/mo ($167.88/yr) for YouTube Premium.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Re-encoded collector MP3s muxed with AI-generated static images and heavy loudness normalization
@@ -69,4 +70,4 @@ Thousands of OTR episodes are uploaded to unofficial YouTube 'sleep/relaxation' 
 - **[WARNING] Mobile Background Playback Paywalled:** Turning off your phone screen to listen to a radio show stops playback on mobile unless paying for YouTube Premium.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

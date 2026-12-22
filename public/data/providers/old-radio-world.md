@@ -37,6 +37,7 @@ Minimalist, fast-loading web directory covering ~195 popular OTR series. While e
 
 - **Zero Mid-Roll or Display Ads:** Serves third-party display ads alongside 32 kbps MP3 links.
 - **100% Full-Length .vtt Subtitles:** Zero .vtt subtitles or episode-level cast verification.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Legacy collector MP3 sets (mostly 32–48 kbps mono)
@@ -69,4 +70,4 @@ Minimalist, fast-loading web directory covering ~195 popular OTR series. While e
 - **[CRITICAL] No Searchable Episode Synopses or Credits:** Users cannot search by guest actor, writer, sponsor, or plot keyword — only by series title and episode title.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

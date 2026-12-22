@@ -36,6 +36,7 @@ Commercial website that repackages ~26,000 public-domain collector MP3 files beh
 ## Verified Specification Evidence
 
 - **100% Free Catalog ($0/mo):** Charges $4.95/mo or $29.95/yr for unimproved 24–64 kbps public-domain trader MP3s.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Repackaged public-domain collector MP3 sets
@@ -68,4 +69,4 @@ Commercial website that repackages ~26,000 public-domain collector MP3 files beh
 - **[CRITICAL] Zero Archival Value-Add:** Adds no newspaper date verification, no audio remastering, no cast credits, and no `.vtt` transcripts.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

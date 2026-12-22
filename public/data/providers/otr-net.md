@@ -36,6 +36,7 @@ One of the earliest late-1990s OTR websites (~5,200 episodes), still serving dia
 ## Verified Specification Evidence
 
 - **16" ET Disc / Lossless FLAC Streams:** 1990s dial-up era 16–32 kbps MP3 files with 4 kHz frequency ceiling.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** 1990s dial-up era RealAudio-to-MP3 transcodes
@@ -46,25 +47,17 @@ One of the earliest late-1990s OTR websites (~5,200 episodes), still serving dia
 ## Capability Scores & Quoted Evidence
 
 - **primary_source_verification** (none, score 15/100): Abbreviated 1990s filenames.
-  - Evidence: undefined
 - **cast_credit_accuracy** (none, score 0/100): Zero cast credits.
-  - Evidence: undefined
 - **vtt_transcripts** (none, score 0/100): Zero captions.
-  - Evidence: undefined
 - **master_provenance** (none, score 10/100): Dial-up era 16–32 kbps transcodes.
-  - Evidence: undefined
 - **serial_continuity** (none, score 25/100): Broken alphabetical/filename order.
-  - Evidence: undefined
 - **open_api_export** (none, score 5/100): Zero structured data.
-  - Evidence: undefined
 - **ad_free_playback** (none, score 30/100): Banner ads.
-  - Evidence: undefined
 - **dedup_integrity** (none, score 15/100): Unreconciled legacy files.
-  - Evidence: undefined
 
 ## Limitations, Trade-Offs & Gotchas
 
 - **[CRITICAL] Dial-Up Era 16–32 kbps Audio & Cryptic Abbreviations:** Severely muffled audio transcoded from 1990s RealAudio files with zero metadata.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

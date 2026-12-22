@@ -36,6 +36,7 @@ The physical institutional repository housing J. David Goldin's legendary 16-inc
 ## Verified Specification Evidence
 
 - **100% Free Catalog ($0/mo):** Only ~1,250 of 18,000 holdings stream online; remainder requires Kansas City reading-room visit.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Physical home of the J. David Goldin 16" ET Collection, CBS/KMOX discs, and Raymond R. Wile Collection
@@ -67,4 +68,4 @@ The physical institutional repository housing J. David Goldin's legendary 16-inc
 - **[CRITICAL] 93% of Holdings Require On-Site Kansas City Research Visit:** While UMKC holds the physical 16" discs behind RadioGOLDINdex, copyright policy restricts online streaming to a small subset of digitized exhibits.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

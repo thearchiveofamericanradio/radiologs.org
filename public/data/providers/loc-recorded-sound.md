@@ -36,6 +36,7 @@ The ultimate physical vault of American broadcast history at the Packard Campus 
 ## Verified Specification Evidence
 
 - **100% Free Catalog ($0/mo):** 91% of the 52,000 cataloged NBC/AFRS discs require an in-person appointment at the Packard Campus / Madison Building reading room; ~4,800 stream online.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Original NBC Radio Collection 16" lacquer discs, AFRS master library, CBS/WOR/MBS archival deposits
@@ -68,4 +69,4 @@ The ultimate physical vault of American broadcast history at the Packard Campus 
 - **[NOTE] SONIC Catalog vs. Digital Audio Split:** Finding a record in the SONIC inventory (`sonic.loc.gov`) usually returns a physical shelf number (`RWA / LWO`) rather than a playable audio stream.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*
