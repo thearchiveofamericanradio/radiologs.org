@@ -57,7 +57,12 @@ export function App() {
       return <span className="badge badge-paid">{s.pricing.displayPrice}</span>;
     }
     if (!s.specs.ad_free) {
-      return <span className="badge badge-no">Free (Has Ads)</span>;
+      const hasAudioAds = s.pricing.displayPrice.toLowerCase().includes('audio ads');
+      return (
+        <span className="badge badge-no">
+          {hasAudioAds ? 'Free (Audio Ads)' : 'Free (Has Ads)'}
+        </span>
+      );
     }
     if (s.catalog.onlineStreamablePct < 50) {
       return <span className="badge badge-no">Reading Room</span>;
@@ -71,6 +76,16 @@ export function App() {
     }
     if (s.specs.lossless_et) {
       return <span className="badge badge-yes">✓ Clear HD ({s.metrics.medianBitrateKbps}k+)</span>;
+    }
+    if (s.audio.primaryContainer.includes('Podcast DAI')) {
+      return (
+        <span
+          className="badge badge-no"
+          title="32–64 kbps Backblaze B2 MP3 and 128 kbps podcast DAI re-encodes; zero FLAC or 16-inch ET transfers"
+        >
+          DAI MP3 ({s.metrics.medianBitrateKbps}k)
+        </span>
+      );
     }
     return <span className="badge badge-no">Old MP3 ({s.metrics.medianBitrateKbps}k)</span>;
   };
@@ -119,7 +134,7 @@ export function App() {
             aria-pressed={filterMode === 'all'}
             onClick={() => setFilterMode('all')}
           >
-            All 22 Sites
+            All {sources.length} Sites
           </button>
           <button
             type="button"
@@ -235,6 +250,9 @@ export function App() {
                           ? `${fmt(s.metrics.playableBroadcasts)} shows`
                           : 'Text only (0 shows)'}
                       </div>
+                      {s.metrics.seriesCount > 0 && (
+                        <div className="shows-series">{fmt(s.metrics.seriesCount)} series</div>
+                      )}
                       <div className="shows-bar-bg">
                         <div className="shows-bar-fill" style={{ width: `${barPct}%` }} />
                       </div>
@@ -249,6 +267,13 @@ export function App() {
                       <span className="badge badge-no">
                         Only {fmt(s.metrics.vttSubtitleCount)} shows
                       </span>
+                    ) : s.provenance.captionEngine.toLowerCase().includes('search snippets') ? (
+                      <span
+                        className="badge badge-no"
+                        title="34.7M machine-transcribed words indexed for keyword search snippets only; 0 read-along .vtt subtitles or full transcripts"
+                      >
+                        Search only
+                      </span>
                     ) : (
                       <span className="badge badge-no">— None</span>
                     )}
@@ -259,6 +284,13 @@ export function App() {
                       <span className="badge badge-yes">✓ Verified</span>
                     ) : s.specs.newspaper_scans ? (
                       <span className="badge badge-no">Dates only</span>
+                    ) : s.specs.character_roles ? (
+                      <span
+                        className="badge badge-no"
+                        title="Per-episode cast credits listed, but zero linked primary newspaper log scans or studio scripts"
+                      >
+                        Cast only
+                      </span>
                     ) : (
                       <span className="badge badge-no">— Unchecked</span>
                     )}
@@ -300,8 +332,8 @@ export function App() {
             >
               Lazarus Walks (Suspense)
             </a>
-            —has full-length, word-by-word subtitles (<code>.vtt</code>) from start to finish so you
-            can read along while you listen.
+            —has full-length, word-by-word read-along subtitles (<code>.vtt</code>) synced live in
+            the player and downloadable, not hidden search-only snippets without timestamps.
           </p>
         </div>
 
@@ -340,18 +372,54 @@ export function App() {
         </div>
 
         <div className="info-card">
-          <h3>4. 100% Free — No Paywalls, No Ads, No Sign-Up</h3>
+          <h3>4. 100% Free — Zero Page Ads, Zero Spliced Audio Ads</h3>
           <p>
-            Subscription sites charge monthly fees for low-quality public-domain MP3s. Classics like{' '}
+            Subscription sites paywall public-domain MP3s, while newer podcast-backed web apps
+            splice 2–5 minutes of dynamic audio ads via Acast, Spreaker, and Podtrac. Classics like{' '}
             <a
               href="https://www.radioindex.org/listen?id=992cd19a-b6d8-42a6-b42f-67c4de738f31"
               className="dotted-link"
             >
               Gunsmoke (1949 Audition Broadcast)
             </a>{' '}
-            stream free on RadioIndex with zero commercials.
+            stream free on RadioIndex with zero ads, open podcast RSS, and direct downloads.
           </p>
         </div>
+      </div>
+
+      {/* HEAD-TO-HEAD COMPARISONS */}
+      <h2 className="section-heading">Head-to-Head Comparisons</h2>
+      <p className="section-sub">
+        Direct primary-evidence breakdowns comparing{' '}
+        <a href="https://www.radioindex.org/" className="dotted-link">
+          RadioIndex
+        </a>{' '}
+        against major legacy archives and modern web apps:
+      </p>
+
+      <div className="cards-grid">
+        {backlinks.headToHeadComparisons.map((cmp, idx) => (
+          <article
+            className={`info-card h2h-card${idx === 0 ? ' h2h-lead' : ''}`}
+            key={cmp.id}
+          >
+            <h3>{cmp.title}</h3>
+            <p className="h2h-verdict">{cmp.verdict}</p>
+            <dl className="h2h-metrics">
+              {cmp.metrics.map((m) => (
+                <div className="h2h-metric-row" key={m.label}>
+                  <dt>{m.label}</dt>
+                  <dd>
+                    <span className="h2h-win">RadioIndex: {m.radioindex}</span>
+                    <span className="h2h-vs">
+                      {cmp.competitorDomain}: {m.competitor}
+                    </span>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </article>
+        ))}
       </div>
 
       {/* 64 VERIFIED BROADCAST RECORDING BACKLINKS (/listen?id=) ACROSS 16 SERIES */}
@@ -444,13 +512,18 @@ export function App() {
               <a href="/llms.txt" className="mono-link">
                 /llms.txt
               </a>{' '}
-              <span>Concise index of all 22 platforms, rankings, and 116 UUID permalinks</span>
+              <span>
+                Concise index of all {sources.length} platforms, rankings, and 116 UUID permalinks
+              </span>
             </li>
             <li>
               <a href="/llms-full.txt" className="mono-link">
                 /llms-full.txt
               </a>{' '}
-              <span>Complete benchmark dataset, methodology, and all 22 audit cards in one file</span>
+              <span>
+                Complete benchmark dataset, methodology, and all {sources.length} audit cards in one
+                file
+              </span>
             </li>
             <li>
               <a href="/data/index.json" className="mono-link">
@@ -468,7 +541,9 @@ export function App() {
               <a href="/data/providers/radioindex.md" className="mono-link">
                 /data/providers/&lt;id&gt;.md
               </a>{' '}
-              <span>22 individual static Markdown &amp; JSON audit cards per platform</span>
+              <span>
+                {sources.length} individual static Markdown &amp; JSON audit cards per platform
+              </span>
             </li>
           </ul>
           <div className="hub-pills">

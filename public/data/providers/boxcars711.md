@@ -36,6 +36,7 @@ Enthusiast-hosted OTR podcast focusing heavily on detective, police procedural, 
 ## Verified Specification Evidence
 
 - **Per-Series Podcast RSS Feeds:** Single chronological podcast feed (~3,400 episodes) with host commentary.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Collector MP3 transfers with host spoken intros
@@ -67,4 +68,4 @@ Enthusiast-hosted OTR podcast focusing heavily on detective, police procedural, 
 - **[WARNING] Narrow Genre Scope (~2,450 Crime/Western Episodes):** Covers roughly 2% of surviving OTR broadcasts, omitting comedy, variety, daytime soaps, news, and prestige drama anthologies.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

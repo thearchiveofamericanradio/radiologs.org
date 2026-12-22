@@ -41,6 +41,7 @@ Research-grade public broadcast archive running on a pure Rust HTML-over-the-wir
 - **Primary Newspaper & Trade Log Scans:** Direct citations to scanned newspaper radio logs (Chronicling America, Fulton History, JJonz, Variety, Broadcasting).
 - **Original Studio Broadcast Scripts:** Original studio continuity and production scripts linked via radioindex.org-scripts.
 - **Schema.org RadioEpisode JSON-LD:** Full Schema.org RadioEpisode & RadioSeries JSON-LD + OpenGraph on every broadcast route.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** 16" ET lacquer transfers, AFRS pressings, network line checks, and deduplicated OTRR/IA masters with SHA-256 stream digests
@@ -73,4 +74,4 @@ Research-grade public broadcast archive running on a pure Rust HTML-over-the-wir
 - **[NOTE] Retired Legacy Path URLs Redirect via 301:** Older path-style URLs (/series/*, /broadcasts/*, /episodes/*) are retired in favor of flat query routes (/search?series=, /listen?id=) with 301 redirects.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

@@ -724,5 +724,38 @@
       "sponsorLoggedPct": 0,
       "serialArcLinkedPct": 20
     }
+  },
+  {
+    "sourceId": "old-time-radio-archive",
+    "latency": {
+      "ttfbMs": 480,
+      "firstAudioFrameMs": 780,
+      "p50StartMs": 740,
+      "p95StartMs": 2440,
+      "cdnArchitecture": "Next.js on Railway behind Cloudflare; mixed Backblaze B2 MP3 CDN + third-party podcast DAI redirects (Acast, Spreaker/Podtrac, Podbean, Triton/cdnstream1)"
+    },
+    "bitrate": {
+      "minKbps": 32,
+      "medianKbps": 64,
+      "maxKbps": 128,
+      "losslessSharePct": 0,
+      "transcodeGenerationNote": "Backblaze B2 streams measure 32 kbps mono (Paul Harvey 22.05 kHz, This Is Your FBI) to 64 kbps mono (Dragnet 16 kHz, Cavalcade, Sam Spade); flagship dramas stream 128 kbps MP3 via podcast DAI networks splicing 2–5 min of dynamic ads"
+    },
+    "frequencyResponse": {
+      "lowCutoffHz": 95,
+      "highCutoffHz": 6800,
+      "snrDb": 36,
+      "dynamicRangeLu": 9.8,
+      "transferGrade": "C (32–64k Collector MP3 / 128k Podcast DAI)"
+    },
+    "metadataCompleteness": {
+      "overallPct": 58.5,
+      "verifiedAirdatePct": 72.8,
+      "characterRolePct": 62,
+      "vttCoveragePct": 0,
+      "provenanceDocumentedPct": 18,
+      "sponsorLoggedPct": 35,
+      "serialArcLinkedPct": 82
+    }
   }
 ]

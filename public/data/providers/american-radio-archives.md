@@ -36,6 +36,7 @@ Major Southern California special collection holding the personal archives of Ca
 ## Verified Specification Evidence
 
 - **100% Free Catalog ($0/mo):** Only ~1,400 of 12,500 items digitized on Calisphere; remainder is physical scripts/discs in Thousand Oaks, CA.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Personal papers, scripts, and 16" acetates of Norman Corwin, Carlton E. Morse, Rudy Vallée, and KNX/CBS Pacific Network
@@ -67,4 +68,4 @@ Major Southern California special collection holding the personal archives of Ca
 - **[CRITICAL] 89% Non-Streamable Without Visiting Thousand Oaks, California:** Primarily a physical special-collections reading room with a limited online digital exhibit footprint.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

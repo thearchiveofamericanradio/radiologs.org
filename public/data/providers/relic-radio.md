@@ -36,6 +36,7 @@ Beloved, long-running independent OTR podcast network organizing classic horror,
 ## Verified Specification Evidence
 
 - **Per-Series Podcast RSS Feeds:** Curated weekly genre podcast feeds (~3,200 total episodes across 5 feeds), not a complete series archive.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Hand-selected, loudness-normalized transfers from OTRR and collector archives
@@ -68,4 +69,4 @@ Beloved, long-running independent OTR podcast network organizing classic horror,
 - **[NOTE] Covers ~4,850 Episodes (~4% of Known Surviving Broadcasts):** Excludes daytime serials, variety/music programs, news broadcasts, and deep-catalog drama runs.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

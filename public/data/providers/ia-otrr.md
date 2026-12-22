@@ -25,7 +25,7 @@ The foundational raw storage commons of the OTR ecosystem. Hosts nearly 100,000 
 - **Online Streamable Share:** 100%
 - **Median / Max Bitrate:** 64 kbps / 1411 kbps
 - **Audio Formats:** MP3 (32–320 kbps), FLAC, Ogg Vorbis, WAV
-- **1 Item / Episode (IA + Stremio SDK UUID):** No
+- **1 Item / Episode (IA + Stremio SDK UUID):** No (500+ MP3s zipped per folder)
 
 ## Features (14 Audited Capabilities)
 
@@ -39,6 +39,7 @@ The foundational raw storage commons of the OTR ecosystem. Hosts nearly 100,000 
 - **SHA-256 Audio Stream Deduplication:** File-level MD5/SHA1 per upload bucket, but identical broadcasts are duplicated across dozens of overlapping uploader items.
 - **100% Full-Length .vtt Subtitles:** Over 95% of OTR audio files have no .vtt caption track.
 - **Schema.org RadioEpisode JSON-LD:** No Schema.org RadioEpisode JSON-LD markup on item pages.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Crowdsourced uploads ranging from pristine 16" ET FLAC rips to 5th-gen 32 kbps MP3 cassette dubs
@@ -72,4 +73,4 @@ The foundational raw storage commons of the OTR ecosystem. Hosts nearly 100,000 
 - **[CRITICAL] Derivative Re-Encoding Artifacts:** IA's automated derivative pipeline historically generated 64k VBR MP3 and Ogg derivatives from already-lossy 32k–64k MP3 uploads, compounding generational artifacts if users stream the derivative instead of the original.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

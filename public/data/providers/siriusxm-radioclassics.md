@@ -37,6 +37,7 @@ Curated 24/7 linear satellite/app radio channel hosted by OTR historian Greg Bel
 
 - **100% Free Catalog ($0/mo):** Requires $10.99–$23.99/mo SiriusXM subscription; linear Channel 148 + rotating on-demand buffer (~2,800 episodes).
 - **Public JSON API & /llms.txt:** Closed DRM app stream; no public URLs, no RSS, and no permanent archive.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Restored broadcast transcription discs and curated collector masters with professional EQ/noise restoration
@@ -69,4 +70,4 @@ Curated 24/7 linear satellite/app radio channel hosted by OTR historian Greg Bel
 - **[CRITICAL] Highest Annual Cost ($120–$280/yr) + DRM Lock-In:** Requires an ongoing SiriusXM subscription with notorious cancellation friction and zero offline file ownership.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

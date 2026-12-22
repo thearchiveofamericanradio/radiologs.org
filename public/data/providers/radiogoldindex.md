@@ -36,6 +36,7 @@ Compiled over 40+ years by former CBS/NBC engineer J. David Goldin from his pers
 ## Verified Specification Evidence
 
 - **16" ET Disc / Lossless FLAC Streams:** Text-only discography (0 playable audio streams hosted online).
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Direct physical inspection of 95,000+ 16" ET discs and master tapes in the J. David Goldin Collection (now at UMKC Marr)
@@ -68,4 +69,4 @@ Compiled over 40+ years by former CBS/NBC engineer J. David Goldin from his pers
 - **[WARNING] Static Alphabetical HTML Frames Without Query Engine:** Cannot run compound queries (e.g., 'all CBS broadcasts from October 1948 featuring William Conrad') without downloading and parsing thousands of static HTML files.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

@@ -38,6 +38,7 @@ Casual hobbyist web directory offering quick click-to-play access to popular det
 - **16" ET Disc / Lossless FLAC Streams:** Serves 24–32 kbps legacy MP3 transcodes only.
 - **100% Full-Length .vtt Subtitles:** Zero .vtt subtitles, zero cast credits, and zero newspaper log citations.
 - **Public Recording UUID / RID Index:** Static HTML links to raw MP3 filenames; no recording UUIDs or API.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Unattributed mirror of early-2000s MP3 trading discs and IA hotlinks
@@ -70,4 +71,4 @@ Casual hobbyist web directory offering quick click-to-play access to popular det
 - **[WARNING] 6% Link Rot & Unbuffered External Mirrors:** Several older series pages hotlink to moved or throttled third-party storage buckets, resulting in stalled audio players.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

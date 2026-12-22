@@ -38,6 +38,7 @@ The direct HTTP distribution server of the Old Time Radio Researchers (OTRR) gro
 - **Public Recording UUID / RID Index:** Files are addressed by mutable filename strings (e.g. SERIES_YY-MM-DD_ep_title.mp3) rather than permanent recording UUIDs.
 - **100% Full-Length .vtt Subtitles:** Zero synchronized .vtt caption tracks hosted.
 - **Schema.org RadioEpisode JSON-LD:** Legacy static HTML directory tables with zero Schema.org JSON-LD or OpenGraph tags.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Community-pooled transcription disc transfers, reel-to-reel upgrades, and OTRR Certified series sets
@@ -70,4 +71,4 @@ The direct HTTP distribution server of the Old Time Radio Researchers (OTRR) gro
 - **[NOTE] Split Between Audio Server (`otrrlib.org`) and Metadata (`otrr.org`):** Historical magazines, scripts, and research logs live on separate sub-sites rather than being unified on a single broadcast resource page.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

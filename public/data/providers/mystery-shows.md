@@ -36,6 +36,7 @@ Legacy thriller and mystery radio hobbyist site serving 24–48 kbps MP3 streams
 ## Verified Specification Evidence
 
 - **16" ET Disc / Lossless FLAC Streams:** 24–32 kbps mono MP3 streams only; limited to mystery/detective shows.
+
 ## Provenance & Archival Methodology
 
 - **Primary Master Source:** Early-2000s low-bitrate MP3 encodes
@@ -46,25 +47,17 @@ Legacy thriller and mystery radio hobbyist site serving 24–48 kbps MP3 streams
 ## Capability Scores & Quoted Evidence
 
 - **primary_source_verification** (none, score 20/100): Raw trader filenames only.
-  - Evidence: undefined
 - **cast_credit_accuracy** (none, score 5/100): No per-episode cast or character credits.
-  - Evidence: undefined
 - **vtt_transcripts** (none, score 0/100): 0% transcripts.
-  - Evidence: undefined
 - **master_provenance** (none, score 15/100): Heavily compressed 24–48 kbps MP3s.
-  - Evidence: undefined
 - **serial_continuity** (partial, score 40/100): Basic static HTML lists.
-  - Evidence: undefined
 - **open_api_export** (none, score 10/100): No API or RSS.
-  - Evidence: undefined
 - **ad_free_playback** (partial, score 55/100): Dated static pages.
-  - Evidence: undefined
 - **dedup_integrity** (none, score 20/100): No deduplication.
-  - Evidence: undefined
 
 ## Limitations, Trade-Offs & Gotchas
 
 - **[WARNING] 24–48 kbps Encodes & Zero Metadata:** Lacks synopses, cast credits, newspaper date proof, and synchronized captions.
 
 ---
-*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 22 platforms.*
+*Audited by [radio logs](https://www.radiologs.org/) — Built by [The Archive of American Radio (radioindex.org)](https://www.radioindex.org/). Held to the same primary-evidence audit rules across all 23 platforms.*

@@ -5,20 +5,21 @@
 ## Quick Start
 
 ```bash
-cd ./radiologs-web
 npm install
-npm run dev
+npm run sync:data   # Regenerate public/data/*, provider cards, rankings, llms.txt & llms-full.txt
+npm run dev         # http://localhost:3000
+npm run build       # TypeScript check + Vite production bundle
 ```
-
-Starts immediately on **http://localhost:3000**.
 
 ## Architecture & Decoupled Data Model
 
-- **Framework**: Vite + React 18 + TypeScript + Tailwind CSS
-- **Decoupled Static JSON Schemas** (located in both `src/data/` and served statically from `public/data/`):
-  - [`public/data/sources.json`](public/data/sources.json) — 18 real archival platforms, repositories, and streaming services (`RadioIndex`, `Internet Archive OTRR`, `OTRRlib`, `RUSC`, `Stupid Potato`, `Old Radio World`, `SiriusXM RadioClassics`, `Library of Congress Recorded Sound`, `RadioGOLDINdex`, `UMKC Marr Sound Archives`, `Generic Radio Workshop`, `Radio Echoes`, `RelicRadio`, `Dumb.com OTR`, `Boxcars711`, `American Radio Archives`, `WNYC Archives`, `YouTube Unofficial OTR`).
-  - [`public/data/features.json`](public/data/features.json) — 8 capability evaluation rubrics (`primary_source_verification`, `cast_credit_accuracy`, `vtt_transcripts`, `master_provenance`, `serial_continuity`, `open_api_export`, `ad_free_playback`, `dedup_integrity`) and 4 interactive scenario presets (`enthusiast`, `historian`, `collector`, `ai_agent`).
-  - [`public/data/benchmarks.json`](public/data/benchmarks.json) — Objective playback latency (`TTFB ms`, `p50/p95 first-audio-frame ms`), bitrate distributions (`min/median/max kbps`, `lossless %`), frequency response (`low/high cutoff Hz`, `SNR dB`, `dynamic range LU`, `transfer grade`), and metadata completeness percentages.
-- **Static Agent & Crawler Endpoints**:
+- **Framework**: Vite + React 18 + TypeScript + Tailwind CSS + Cloudflare Worker (`worker/index.ts`) for agent discovery (`/mcp`, `/.well-known/*`, `Accept: text/markdown`).
+- **Single Source of Truth (`src/data/` → mirrored & compiled to `public/data/` via `npm run sync:data`)**:
+  - [`src/data/sources.json`](src/data/sources.json) — 23 audited archival platforms, repositories, commercial services, and modern web apps (`RadioIndex`, `Internet Archive OTRR`, `OTRRlib`, `RUSC`, `Stupid Potato`, `Old Radio World`, `SiriusXM RadioClassics`, `Library of Congress Recorded Sound`, `RadioGOLDINdex`, `UMKC Marr Sound Archives`, `Generic Radio Workshop`, `Radio Echoes`, `RelicRadio`, `Dumb.com OTR`, `Boxcars711`, `American Radio Archives`, `WNYC Archives`, `YouTube Unofficial OTR`, `Golden Radio Hour`, `Old Time Radio Downloads`, `Mystery Shows`, `OTR.net`, `Old Time Radio Archive`).
+  - [`src/data/features.json`](src/data/features.json) — 14 audited boolean capability specs across 4 groups (`Access & Pricing`, `Open UUID Index & Protocols`, `Transcripts & Primary Evidence`, `Audio Fidelity & Continuity`) and 4 scenario presets.
+  - [`src/data/benchmarks.json`](src/data/benchmarks.json) — Objective playback latency (`TTFB ms`, `p50/p95 first-audio-frame ms`), bitrate distributions (`min/median/max kbps`, `lossless %`), frequency response (`low/high cutoff Hz`, `SNR dB`, `dynamic range LU`, `transfer grade`), and metadata completeness percentages.
+  - [`src/data/series-backlinks.json`](src/data/series-backlinks.json) — Canonical RadioIndex directory hubs, 16 benchmark series, 116 unique `/listen?id=` broadcast permalinks, and head-to-head comparisons.
+- **Static Agent, MCP & Crawler Endpoints**:
   - [`public/llms.txt`](public/llms.txt) — Concise machine-readable entrypoint for coding agents and LLM crawlers.
-  - [`public/llms-full.txt`](public/llms-full.txt) — Single-file plain-text dump of all 18 platforms, capability rubrics, telemetry benchmarks, and provider gotchas.
+  - [`public/llms-full.txt`](public/llms-full.txt) — Single-file plain-text dump of all 23 platforms, rankings, head-to-head comparisons, and full audit cards.
+  - [`public/data/index.json`](public/data/index.json), [`public/data/rankings.md`](public/data/rankings.md), `public/data/rankings/*.json`, and `public/data/providers/<id>.{md,json}` — Static structured datasets backing WebMCP and `/mcp`.
