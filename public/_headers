@@ -1,9 +1,6 @@
 /data/*.md
   Content-Type: text/markdown; charset=utf-8
 
-/data/providers/*.md
-  Content-Type: text/markdown; charset=utf-8
-
 /llms.txt
   Content-Type: text/plain; charset=utf-8
 
