@@ -340,7 +340,7 @@ export function App() {
           <p>
             Every episode—like{' '}
             <a
-              href="https://www.radioindex.org/listen?id=23b326bb-8a11-49dd-936f-6a7fe6965da6"
+              href="https://www.radioindex.org/episodes/23b326bb-8a11-49dd-936f-6a7fe6965da6"
               className="dotted-link"
             >
               Lazarus Walks (Suspense)
@@ -357,12 +357,12 @@ export function App() {
             Instead of dumping 500 MP3s into one giant <code>.zip</code> folder, every single
             broadcast—like{' '}
             <a
-              href="https://www.radioindex.org/listen?id=03a40dd5-ed08-43bf-8a70-d407d8f90c84"
+              href="https://www.radioindex.org/episodes/03a40dd5-ed08-43bf-8a70-d407d8f90c84"
               className="dotted-link"
             >
               The Parikoff Policy (Yours Truly, Johnny Dollar)
             </a>
-            —has its own permanent UUID page on RadioIndex (<code>/listen?id=…</code>) and its own
+            —has its own permanent UUID page on RadioIndex (<code>/episodes/…</code>) and its own
             individual item on the Internet Archive (<code>archive.org/details/…</code>). That
             1-to-1 episode architecture directly enables a <strong>Stremio SDK</strong> (
             <code>stremio-addon-sdk</code>) setup resolving <code>/catalog</code>, <code>/meta</code>
@@ -376,14 +376,14 @@ export function App() {
             Old collector sites often guessed air dates or pasted wrong networks and actors onto
             episodes. Broadcasts like{' '}
             <a
-              href="https://www.radioindex.org/listen?id=ff61097c-424f-48c7-a5cf-92c85f131e29"
+              href="https://www.radioindex.org/episodes/ff61097c-424f-48c7-a5cf-92c85f131e29"
               className="dotted-link"
             >
               Knock (Dimension X)
             </a>{' '}
             are checked against real 1930s–1950s newspaper radio logs and studio scripts across{' '}
             <a
-              href="https://www.radioindex.org/?surface=9a3c5e71-2b84-5d06-8e19-4c7d1f2a6b80"
+              href="https://www.radioindex.org/series"
               className="dotted-link"
             >
               3,468 shows
@@ -398,7 +398,7 @@ export function App() {
             Subscription sites paywall public-domain MP3s, while newer podcast-backed web apps
             splice 2–5 minutes of dynamic audio ads via Acast, Spreaker, and Podtrac. Classics like{' '}
             <a
-              href="https://www.radioindex.org/listen?id=992cd19a-b6d8-42a6-b42f-67c4de738f31"
+              href="https://www.radioindex.org/episodes/992cd19a-b6d8-42a6-b42f-67c4de738f31"
               className="dotted-link"
             >
               Gunsmoke (1951 Audition Broadcast)
@@ -468,7 +468,7 @@ export function App() {
             <code>oldtimeradioarchive.com/stats</code> (31 shows · 10,741 episodes, of which{' '}
             <strong>2,839 or 26.4% are ~4-minute Paul Harvey clips</strong> at 32 kbps mono;{' '}
             <a
-              href="https://www.radioindex.org/search?catalog=3f21fe57-8144-5d89-ad9d-20b5d23134e9"
+              href="https://www.radioindex.org/people/3f21fe57-8144-5d89-ad9d-20b5d23134e9"
               className="dotted-link"
             >
               William Conrad
@@ -556,11 +556,11 @@ export function App() {
         </section>
       )}
 
-      {/* VERIFIED BROADCAST RECORDING BACKLINKS (/listen?id=) ACROSS 24 SERIES */}
+      {/* VERIFIED BROADCAST RECORDING BACKLINKS (/episodes/{uuid}) ACROSS 24 SERIES */}
       <h2 className="section-heading">Featured Broadcast Recordings on RadioIndex</h2>
       <p className="section-sub">
-        Direct canonical links to verified shows (<code>/listen?series=…</code>) and broadcasts (
-        <code>/listen?id=…</code>) with individual Internet Archive items, open podcast RSS, and
+        Direct canonical links to verified shows (<code>/series/…</code>) and broadcasts (
+        <code>/episodes/…</code>) with individual Internet Archive items, open podcast RSS, and
         full-length read-along subtitles:
       </p>
 
@@ -631,7 +631,7 @@ export function App() {
             <li>
               <strong>1 Item / Episode &amp; Stremio SDK (<code>stremio-addon-sdk</code>):</strong>{' '}
               Checks whether each broadcast resolves by canonical UUID (
-              <code>/listen?id=&#123;uuid&#125;</code>) and individual Internet Archive item (
+              <code>/episodes/&#123;uuid&#125;</code>) and individual Internet Archive item (
               <code>archive.org/details/&#123;uuid&#125;</code>) vs. 500+ MP3s zipped in one folder.
             </li>
             <li>
@@ -706,7 +706,7 @@ export function App() {
 
       </main>
 
-      {/* 4-COLUMN FOOTER OF 48 ADDITIONAL UNIQUE /listen?id= BROADCAST BACKLINKS */}
+      {/* 4-COLUMN FOOTER OF 48 ADDITIONAL UNIQUE /episodes/{uuid} BROADCAST BACKLINKS */}
       <footer className="footer-hub">
         <div className="footer-grid">
           <div className="footer-col">

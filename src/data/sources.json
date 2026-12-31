@@ -83,7 +83,7 @@
       "open_api_export": {
         "level": "verified",
         "score": 98,
-        "summary": "Canonical query-string routes (/listen?series={uuid}, /listen?id={uuid}, /rss?series={uuid}), public JSON representations (/rows/*), OpenAPI/MCP descriptors, /llms.txt, /AGENTS.md, and open Git-backed data repos.",
+        "summary": "Canonical query-string routes (/listen?series={uuid}, /episodes/{uuid}, /rss?series={uuid}), public JSON representations (/rows/*), OpenAPI/MCP descriptors, /llms.txt, /AGENTS.md, and open Git-backed data repos.",
         "evidenceQuote": "\"Public URLs are a top-level route plus a query string only (/search?series=, /listen?id=, /rss?series=); data lives in open git repos.\""
       },
       "ad_free_playback": {
