@@ -1,7 +1,7 @@
 {
   "presetId": "stremio_uuid",
   "title": "1 Item Per Episode (Internet Archive + Stremio SDK UUID Resolution)",
-  "description": "Platforms assigning every broadcast its own permanent UUID (/listen?id={uuid}) and individual Internet Archive item (archive.org/details/{uuid}) for native stremio-addon-sdk resolution.",
+  "description": "Platforms assigning every broadcast its own permanent UUID (/episodes/{uuid}) and individual Internet Archive item (archive.org/details/{uuid}) for native stremio-addon-sdk resolution.",
   "computedAt": "2026-12-21",
   "totalMatched": 1,
   "totalAudited": 23,

@@ -25,7 +25,7 @@ Research-grade public broadcast archive running on a pure Rust origin (:8889) be
 - **Online Streamable Share:** 100%
 - **Median / Max Bitrate:** 128 kbps / 1411 kbps
 - **Audio Formats:** FLAC, MP3 (128–320 kbps), Opus, WebVTT (.vtt)
-- **1 Item / Episode (IA + Stremio SDK UUID):** Yes (1:1 archive.org/details/{uuid} + /listen?id={uuid} + stremio-addon-sdk)
+- **1 Item / Episode (IA + Stremio SDK UUID):** Yes (1:1 archive.org/details/{uuid} + /episodes/{uuid} + stremio-addon-sdk)
 
 ## Features (14 Audited Capabilities)
 
@@ -63,7 +63,7 @@ Research-grade public broadcast archive running on a pure Rust origin (:8889) be
   - Evidence: "Stream records store cryptographic digests, source transfer lineage, and blocked-stream-digests to purge corrupt or mislabeled encodes."
 - **serial_continuity** (verified, score 95/100): Contiguous multi-part story arcs (Johnny Dollar 5-parters, I Love a Mystery, CBSRMT) ordered chronologically with verified broadcast numbers.
   - Evidence: "Series listings (/search?series=) and curated shelves preserve chronological broadcast sequence and multi-part serial continuity."
-- **open_api_export** (verified, score 98/100): Canonical query-string routes (/listen?series={uuid}, /listen?id={uuid}, /rss?series={uuid}), public JSON representations (/rows/*), OpenAPI/MCP descriptors, /llms.txt, /AGENTS.md, and open Git-backed data repos.
+- **open_api_export** (verified, score 98/100): Canonical query-string routes (/listen?series={uuid}, /episodes/{uuid}, /rss?series={uuid}), public JSON representations (/rows/*), OpenAPI/MCP descriptors, /llms.txt, /AGENTS.md, and open Git-backed data repos.
   - Evidence: "Public URLs are a top-level route plus a query string only (/search?series=, /listen?id=, /rss?series=); data lives in open git repos."
 - **ad_free_playback** (verified, score 100/100): Zero commercial interruptions, zero banner ads, and zero paywalls; original 1930s–1950s sponsor announcements preserved intact.
   - Evidence: "Free public access served directly from OVH Rust origin with persistent mini-player and expanded Now Playing queue."
