@@ -177,6 +177,8 @@ export function App() {
 
         <div className="search-box">
           <input
+            id="site-search"
+            name="q"
             type="search"
             placeholder="Search sites…"
             aria-label="Search sites"
