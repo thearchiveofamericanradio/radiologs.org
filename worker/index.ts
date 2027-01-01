@@ -84,6 +84,35 @@ Full matrix in one file: ${ORIGIN}/llms-full.txt`,
   };
 }
 
+async function weakSha256Etag(bytes: ArrayBuffer): Promise<string> {
+  const digest = await crypto.subtle.digest('SHA-256', bytes);
+  const hex = Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, '0')).join('');
+  return `W/"${hex.slice(0, 24)}"`;
+}
+
+function etagMatches(ifNoneMatch: string | null, etag: string): boolean {
+  const raw = (ifNoneMatch || '').trim();
+  if (!raw || !etag) return false;
+  if (raw === '*') return true;
+  const target = etag.replace(/^W\//, '');
+  return raw.split(',').some((p) => p.trim().replace(/^W\//, '') === target);
+}
+
+function appendVary(headers: Headers, tokens: string[]): void {
+  const existing = (headers.get('Vary') || '')
+    .split(',')
+    .map((s) => s.trim())
+    .filter(Boolean);
+  const lower = new Set(existing.map((s) => s.toLowerCase()));
+  for (const t of tokens) {
+    if (!lower.has(t.toLowerCase())) {
+      existing.push(t);
+      lower.add(t.toLowerCase());
+    }
+  }
+  if (existing.length) headers.set('Vary', existing.join(', '));
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const s = site(env);
@@ -91,7 +120,8 @@ export default {
     if (hit) return hit;
 
     const path = new URL(request.url).pathname;
-    const read = request.method === 'GET' || request.method === 'HEAD';
+    const isHead = request.method === 'HEAD';
+    const read = request.method === 'GET' || isHead;
     if (read && (path === '/' || path === '/index.html') && wantsMarkdown(request.headers.get('accept'))) {
       // The home page is a client-rendered app, so its Markdown twin is the
       // same agent guide published at /llms.txt.
@@ -99,11 +129,27 @@ export default {
       if (res.ok) return markdown(await res.text(), request.method);
     }
 
-    const res = await env.ASSETS.fetch(request);
-    if (!(res.headers.get('content-type') || '').includes('text/html')) return res;
-    const out = new Response(res.body, res);
-    out.headers.append('Link', linkHeader());
-    out.headers.append('Vary', 'Accept');
-    return out;
+    const assetReq = isHead ? new Request(request.url, { method: 'GET', headers: request.headers }) : request;
+    const res = await env.ASSETS.fetch(assetReq);
+    if (!read || res.status !== 200 || !(res.headers.get('content-type') || '').includes('text/html')) return res;
+    const buf = await res.arrayBuffer();
+    const etag = await weakSha256Etag(buf);
+    const headers = new Headers(res.headers);
+    headers.set('ETag', etag);
+    // no-transform prevents Cloudflare RUM auto_install from injecting beacon.min.js and stripping ETags.
+    headers.set('Cache-Control', 'public, max-age=300, no-transform');
+    headers.append('Link', linkHeader());
+    appendVary(headers, ['Accept', 'Accept-Encoding']);
+    if (etagMatches(request.headers.get('if-none-match'), etag)) {
+      headers.delete('Content-Length');
+      return new Response(null, { status: 304, headers });
+    }
+    if (!headers.has('Content-Encoding')) {
+      const cf = (request as { cf?: { clientAcceptEncoding?: string } }).cf;
+      const accept = cf?.clientAcceptEncoding ?? request.headers.get('accept-encoding') ?? '';
+      const encoding = /\bbr\b/.test(accept) ? 'br' : /\bgzip\b/.test(accept) ? 'gzip' : '';
+      if (encoding) headers.set('Content-Encoding', encoding);
+    }
+    return new Response(isHead ? null : buf, { status: 200, headers });
   },
 };
